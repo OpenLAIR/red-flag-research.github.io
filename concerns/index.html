@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flagged · Red-flag Research</title>
+<link rel="canonical" href="https://red-flag-research.org/concerns/">
+<meta name="description" content="ICLR 2027 submissions in which our screening found overlap with an earlier paper. Search by title, author, OpenReview id or arXiv id. Counts only, no grades.">
+<link rel="icon" type="image/png" sizes="32x32" href="../icons/favicon-32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="../icons/favicon-48.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="concerns.css">
+<link rel="stylesheet" href="../cases/fp-cards.css">
+<script src="concerns.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="flagw" viewBox="0 0 32 32"><path d="M10 5v23" stroke="#fff4f2" stroke-width="2.6" stroke-linecap="round" fill="none"/><path fill="#fff4f2" d="M11 6.5c3.5-1.8 6.5 1.6 10 0s4.5-.8 4.5-.8v10.3s-1.4 1-4.5.8-6.5-2.4-10 0z"/></symbol>
+</svg>
+
+<header class="top">
+  <div class="wrap topbar">
+    <div class="lockup">
+      <a class="brand" href="../" aria-label="Red-flag Research home"><span class="tile"><svg class="mark wave" width="26" height="26" aria-hidden="true"><use href="#flagw"/></svg></span><span data-bind="productName">Red-flag Research</span></a>
+      <span class="sep" aria-hidden="true"></span>
+      <p class="by"><span>by</span> <a class="org" data-href="orgUrl" href="https://openlair.github.io/"><span class="otile"><img src="../icons/openlair-logo.png" width="24" height="24" alt=""></span><span>OpenLAIR</span></a><span aria-hidden="true">·</span><a class="org" data-href="authorUrl" href="https://leozz04.github.io/" target="_blank" rel="noopener"><span data-bind="author">Ziqian Zhang</span></a></p>
+    </div>
+    <nav class="nav" aria-label="Site"><a class="nv" href="../" aria-label="Back to the project page"><span aria-hidden="true">←</span><span class="long">Back to the project page</span><span class="short">Home</span></a><a class="nv" href="../feedback.html?page=concerns/">Feedback</a></nav>
+  </div>
+</header>
+
+<main class="wrap idx" id="main">
+  <div class="topcol">
+    <h1 class="rise">Flagged</h1>
+    <p class="lead rise" style="--d:80ms">ICLR 2027 submissions in which our screening found overlap with an earlier paper, or a problem in one paper's own figures or data. A submission with overlap is listed with the earlier paper or papers it overlaps with; each pair has counts of what is the same. We give counts, not grades. Each entry carries marks: the name of a kind of finding and how to recompute it yourself. <a href="#marks">All marks</a> are listed at the bottom of this page.</p>
+    <div class="listnote" id="listnote" hidden>
+      <p><b>About the entries on this page.</b> They are automated matches from our screening. A person has read an entry only if it is marked Reviewed. We do not characterise any entry. The screening can also flag overlap that is entirely legitimate, such as shared descriptions of a benchmark or dataset, evaluation prompts or scoring rubrics, standard definitions, or a submission's own earlier preprint.</p>
+      <p>Pairs where the two papers share authors have not all been excluded: we can compare authors only where OpenReview shows them, and each pair page says whether it does. If you are an author of either paper and a pair should not be here, tell us as described just below.</p>
+    </div>
+    <section class="how how-top" id="how" aria-labelledby="how-h">
+      <h2 id="how-h">How removal works</h2>
+      <ol>
+        <li>Find the pair in the list below and choose <b>Pair page</b>.</li>
+        <li>On the pair page, choose <b>I am an author of the earlier paper</b> or <b>I am an author of the submission</b>, and fill in the short claim form. Authors of either paper can claim.</li>
+        <li>The form opens an e-mail to <span class="mail">red.flag.autoresearch@gmail.com</span> with the subject <b>Authorship claim: &lt;pair id&gt;</b>. Nothing is sent from this site.</li>
+        <li>Send that e-mail from your institutional address (for example a .edu address), so that we can verify it. The claim also counts as the check that you are an author.</li>
+        <li>A claim alone does not remove a pair. We remove it from this list once we have verified that the overlap is not improper reuse, or that both papers are by the same authors. We do not publish the claim or your e-mail.</li>
+      </ol>
+      <p><b>Public discussion.</b> When the authors of one paper keep a concern and the authors of the other paper want to clarify, we offer both sides a public discussion on the pair page. Taking part is voluntary. Submission authors who have sent an authorship claim do not need to post anything on OpenReview. If the discussion ends as Resolved (the authors of the earlier paper no longer have a concern) or Corrected (the submission adds a citation or changes its text, and they accept that), the pair is taken off the Flagged list, and its page stays public with the state Closed, together with the statements and any correction.</p>
+    </section>
+  </div>
+
+  <div class="filters" id="filters" role="group" aria-label="Choose a list"></div>
+  <div class="tools">
+    <div class="srch"><label class="sr" for="q">Search</label><input id="q" type="search" placeholder="Search by title, author, OpenReview or arXiv id" autocomplete="off" spellcheck="false"></div>
+    <div class="sortc" id="sortc"><label for="sort">Sort by</label><select id="sort"><option value="pub">Published first</option><option value="words">Identical words in all</option><option value="longest">Longest identical run</option><option value="ideas">Places with the same specific approach</option><option value="number">Submission number</option></select></div>
+    <div class="sortc" id="pubc"><label for="pub">Earlier paper</label><select id="pub"></select></div>
+    <div class="sortc" id="markc"><label for="mark">Mark</label><select id="mark"></select></div>
+  </div>
+  <div class="oc" id="oc" role="group" aria-label="Filter by status"></div>
+  <div class="oc oc2" id="kc" role="group" aria-label="Filter Reviewed pairs by kind" hidden></div>
+  <p class="vnote">Publication venues come from conference proceedings lists and Semantic Scholar. "No published version found" means neither lists one; the paper may still be published elsewhere.</p>
+  <p class="state" id="state" role="status" aria-live="polite">Loading…</p>
+  <ol class="list" id="list" hidden></ol>
+  <div class="more" id="pager" hidden><button class="btn btn-ghost" type="button" id="prev">Previous</button><button class="btn btn-ghost" type="button" id="next">Next</button></div>
+  <noscript><p class="nojs">This list needs JavaScript to load.</p></noscript>
+  <section class="fpsec" id="marks" aria-labelledby="marks-h"><h2 id="marks-h">Marks</h2>
+    <p>A mark is the name of a kind of finding. Under each mark: how to recompute it yourself on a paper that carries it, and the number of entries above that carry it. Choose a mark in the filter above to list them.</p>
+    <div data-fp-cards data-base="../"></div><noscript><p class="fpnote">The marks need JavaScript to load.</p></noscript>
+  </section>
+</main>
+<script src="../cases/fp-cards.js" defer></script>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div class="c-fine">
+        <a class="brand" href="../"><span class="tile sm"><svg class="mark" width="20" height="20" aria-hidden="true"><use href="#flagw"/></svg></span><span data-bind="productName">Red-flag Research</span></a>
+        <p class="fine">Submission metadata is public on OpenReview. This site does not host papers or the benchmark.</p>
+      </div>
+      <div>
+        <p class="fh">Project</p>
+        <ul>
+          <li><a href="../">Project page</a></li>
+          <li><a href="../cases/">Case pages</a></li>
+          <li><a href="./" aria-current="page">Flagged</a></li>
+          <li><a href="../feedback.html">Send feedback</a></li>
+          <li><a href="../privacy.html">Privacy policy</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="fh">A research project of</p>
+        <div class="credit"><a data-href="orgUrl" href="https://openlair.github.io/" tabindex="-1" aria-hidden="true"><span class="otile lg"><img src="../icons/openlair-logo.png" width="40" height="40" alt=""></span></a><span><a data-href="orgUrl" href="https://openlair.github.io/"><b>OpenLAIR</b></a><small>By <a data-href="authorUrl" href="https://leozz04.github.io/" target="_blank" rel="noopener" data-bind="author">Ziqian Zhang</a></small></span></div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+(async () => {
+  const PAGE = 40;   // submissions per page
+  const $ = (id) => document.getElementById(id);
+  const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+  const ext = (a) => { a.target = '_blank'; a.rel = 'noopener'; return a; };
+  const num = (n) => n.toLocaleString('en-US');
+  const one = (n, w, ws) => num(n) + ' ' + (n === 1 ? w : (ws || w + 's'));
+  const CITES = { 'in text': 'Cites it in the text', 'reference list only': 'Cites it in the reference list only', no: 'Does not cite it' };
+  let D;
+  try { D = await RF.load(); } catch (e) { $('state').textContent = 'Could not load the list (' + e.message + ').'; $('state').classList.add('err'); return; }
+  // One list of pairs, filtered by status (Flagged, Reviewed, In discussion, Closed). A case page whose pair is not among the pairs file stands in as a row of its own.
+  // Until data/site.json has pairsPublic: true the list is only the case pages, and there is no same-author note.
+  const lists = {};
+  if (D.pairsPublic) lists.pairs = { name: 'Flagged', rows: [...D.pairs, ...D.cases.filter((c) => !c.matched)], blurb: D.sample || '' };
+  else lists.cases = { name: 'Case pages', rows: D.cases };
+  const params = new URLSearchParams(location.search);
+  let cur = D.pairsPublic ? 'pairs' : 'cases', page = 0, q = params.get('q') || '';
+  let st = ['flagged', 'reviewed', 'checked', 'discussion', 'closed'].includes(params.get('state')) ? params.get('state') : 'all';   // All does not include Closed
+  let kd = RF.KINDS[params.get('kind')] ? params.get('kind') : '';   // under Reviewed only
+  const inView = (r) => (st === 'all' ? !r.closed : st === 'closed' ? !!r.closed : !r.closed && RF.statusOf(r) === st && (st !== 'reviewed' || !kd || RF.kindOf(r) === kd));
+  let sort = ['pub', 'words', 'longest', 'ideas', 'number'].includes(params.get('sort')) ? params.get('sort') : 'pub';
+  let pubF = ['published', 'none'].includes(params.get('pub')) ? params.get('pub') : 'all';
+  let mk = params.get('mark') || '';
+  $('q').value = q; $('sort').value = sort;
+  const pairHref = (r) => 'pair.html?id=' + encodeURIComponent(r.id);
+  const key = (r) => sort === 'longest' ? r.n.longest : sort === 'ideas' ? r.n.ideas : r.n.words;
+  // One entry per submission, its pairs under it. Best pair first; submissions ordered by their best pair (or by number).
+  function group(rows) {
+    const by = new Map();
+    rows.forEach((r) => { const k = r.subId || r.id; if (!by.has(k)) by.set(k, []); by.get(k).push(r); });
+    const gs = [...by.values()];
+    // "Published first": published earlier papers before the rest, the usual order (identical words) inside each part.
+    const pf = (r) => sort === 'pub' && r.pub ? 1 : 0;
+    gs.forEach((g) => g.sort((a, b) => pf(b) - pf(a) || key(b) - key(a) || b.n.words - a.n.words || a.id.localeCompare(b.id)));
+    if (sort === 'number') gs.sort((a, b) => (a[0].subNumber ?? 1e12) - (b[0].subNumber ?? 1e12));
+    else gs.sort((a, b) => pf(b[0]) - pf(a[0]) || key(b[0]) - key(a[0]) || b[0].n.words - a[0].n.words || a[0].id.localeCompare(b[0].id));
+    return gs;
+  }
+  const chip = (t, href) => { const c = href ? el('a', 'chip', t) : el('span', 'chip', t); if (href) c.href = href; return c; };
+  function counts(r) {
+    const n = r.n, box = el('div', 'cnt'), p = el('p', 'big');
+    const sec = [];
+    if (n.words) { p.appendChild(el('b', null, num(n.words))); p.appendChild(document.createTextNode(n.words === 1 ? ' identical word' : ' identical words')); if (n.longest) sec.push('longest run ' + one(n.longest, 'word')); if (n.runs) sec.push(one(n.runs, 'identical run') + ' of 12 or more words'); if (n.ideas) sec.push(one(n.ideas, 'place') + ' with the same specific approach'); }
+    else if (n.ideas) { p.appendChild(el('b', null, num(n.ideas))); p.appendChild(document.createTextNode(n.ideas === 1 ? ' place with the same specific approach' : ' places with the same specific approach')); }
+    else if (n.pack) { p.appendChild(el('b', null, num(n.pack))); p.appendChild(document.createTextNode(n.pack === 1 ? ' place in the list of what corresponds' : ' places in the list of what corresponds')); }
+    else if (n.points) { p.appendChild(el('b', null, num(n.points))); p.appendChild(document.createTextNode(n.points === 1 ? ' point in this paper' : ' points in this paper')); }
+    else return null;
+    box.appendChild(p); sec.forEach((t) => box.appendChild(el('p', 'm', t))); return box;
+  }
+  function pairRow(r) {
+    const li = el('div', 'pr'), left = el('div', 'pl'), m = el('p', 'm');
+    if (r.single) m.appendChild(document.createTextNode(r.note));
+    else { m.appendChild(document.createTextNode('Earlier paper: ')); const t = r.srcUrl ? ext(Object.assign(el('a'), { href: r.srcUrl })) : el('span'); t.appendChild(RF.tex(r.srcTitle)); m.appendChild(t); }
+    if (!r.single && r.srcAuthors.length) m.appendChild(document.createTextNode(' · ' + r.srcAuthors.join(', ')));
+    left.appendChild(m); if (r.closedNote) left.appendChild(el('p', 'm', r.closedNote));
+    const tags = el('p', 'tags'); if (CITES[r.cites]) tags.appendChild(chip(CITES[r.cites])); if (r.discussion) tags.appendChild(chip(RF.STATUS[RF.statusOf(r)].label)); if (r.casePage) tags.appendChild(chip('Case page', '../' + r.casePage)); if (r.single) tags.appendChild(chip('One paper')); else tags.appendChild(chip(RF.venueLabel(r))); if (tags.childNodes.length) left.appendChild(tags); if ((r.labels || []).length) { const mk = el('p', 'tags marks'); mk.appendChild(el('span', 'ml', 'Marks')); r.labels.forEach((l) => mk.appendChild(chip(l.name, '?mark=' + encodeURIComponent(l.name)))); left.appendChild(mk); const d = el('details', 'rc'); d.appendChild(el('summary', null, 'Recompute the marks')); const ul = el('ul'); r.labels.forEach((l) => { const li = el('li'); li.appendChild(el('b', null, l.name)); li.appendChild(document.createTextNode(' · ' + l.recheck)); ul.appendChild(li); }); d.appendChild(ul); left.appendChild(d); }
+    const right = el('div', 'pc'); const c = counts(r); if (c) right.appendChild(c);
+    const flagsOnly = r.single && !r.casePage;   // a one-paper entry with marks only: no case page, the button goes to OpenReview
+    const go = el('a', 'go', flagsOnly ? 'OpenReview' : r.single ? 'Case page' : 'Pair page'); go.href = flagsOnly ? RF.orUrl(r.subId) : r.single ? '../' + r.casePage : pairHref(r); go.setAttribute('aria-label', (flagsOnly ? 'OpenReview: ' : r.single ? 'Case page: ' : 'Pair page: ') + RF.plain(r.title) + (r.single ? '' : ' and ' + RF.plain(r.srcTitle))); right.appendChild(go);
+    li.append(RF.dot(RF.statusOf(r)), left, right); return li;
+  }
+  // The counts in the filter are of pairs in the list shown, from the data.
+  function markOpts(rows) {
+    const c = {}; rows.forEach((r) => (r.labels || []).forEach((l) => { c[l.name] = (c[l.name] || 0) + 1; }));
+    $('markc').hidden = !Object.keys(c).length; $('mark').textContent = '';
+    const o0 = el('option', null, 'All marks'); o0.value = ''; $('mark').appendChild(o0);
+    Object.keys(c).sort((a, b) => c[b] - c[a] || (a < b ? -1 : 1)).forEach((k) => { const o = el('option', null, k + ' (' + num(c[k]) + ')'); o.value = k; $('mark').appendChild(o); });
+    if (mk && !c[mk]) { const o = el('option', null, mk + ' (0)'); o.value = mk; $('mark').appendChild(o); }
+    $('mark').value = mk;
+  }
+  function pubOpts(rows) {
+    const p = rows.filter((r) => r.pub).length;
+    $('pub').textContent = '';
+    [['all', 'All (' + num(rows.length) + ')'], ['published', 'Published (' + num(p) + ')'], ['none', 'No published version found (' + num(rows.length - p) + ')']].forEach(([v, t]) => { const o = el('option', null, t); o.value = v; $('pub').appendChild(o); });
+    $('pub').value = pubF;
+  }
+  // Status filter: All, Open, Reviewed, Checked by program (one-paper case pages), In discussion, Closed, each with its count; a filter with nothing in it is not shown. All leaves out Closed.
+  const FILTERS = [['all', 'All', ''], ['flagged', 'Open', 'flagged'], ['reviewed', 'Reviewed', 'reviewed'], ['checked', 'Checked by program', 'checked'], ['discussion', 'In discussion', 'discussion'], ['closed', 'Closed', 'resolved']];
+  function statusBar(n) {
+    $('oc').textContent = '';
+    FILTERS.filter(([k]) => k === 'all' || n[k]).forEach(([k, label, ic]) => {
+      const b = el('button'); b.type = 'button'; b.setAttribute('aria-pressed', String(st === k)); if (ic) b.appendChild(RF.icon(ic)); b.appendChild(document.createTextNode(label)); b.appendChild(el('b', null, num(n[k])));
+      b.addEventListener('click', () => { st = k; page = 0; draw(); });
+      $('oc').appendChild(b);
+    });
+  }
+  // Under Reviewed: Identical content, Same approach (a kind with nothing in it is not shown); a second click on the pressed one shows all Reviewed again.
+  function kindBar(n) {
+    $('kc').textContent = '';
+    $('kc').hidden = st !== 'reviewed' || !Object.values(n).some(Boolean);
+    Object.keys(RF.KINDS).filter((k) => n[k]).forEach((k) => {
+      const b = el('button'); b.type = 'button'; b.title = RF.KINDS[k].text; b.setAttribute('aria-pressed', String(kd === k)); b.appendChild(document.createTextNode(RF.KINDS[k].label)); b.appendChild(el('b', null, num(n[k])));
+      b.addEventListener('click', () => { kd = kd === k ? '' : k; page = 0; draw(); });
+      $('kc').appendChild(b);
+    });
+  }
+  function draw() {
+    $('listnote').hidden = !(D.pairsPublic && cur === 'pairs');
+    const L = lists[cur], ts = RF.terms(q);
+    const found = RF.search(L.rows, ts).filter((r) => (pubF === 'all' || (pubF === 'published') === r.pub) && (!mk || (r.labels || []).some((l) => l.name === mk)));
+    const n = { all: 0, flagged: 0, reviewed: 0, checked: 0, discussion: 0, closed: 0 };
+    found.forEach((r) => { if (r.closed) n.closed++; else { n.all++; n[RF.statusOf(r)]++; } });
+    if (st !== 'all' && !n[st]) st = 'all';
+    const nk = { copied: 0, approach: 0 };
+    found.forEach((r) => { if (!r.closed && RF.kindOf(r)) nk[RF.kindOf(r)]++; });
+    if (kd && !nk[kd]) kd = '';
+    const hits = found.filter(inView);
+    statusBar(n); kindBar(nk);
+    pubOpts(L.rows.filter(inView)); markOpts(L.rows.filter(inView));
+    const isCases = cur === 'cases';
+    $('sortc').hidden = isCases;
+    const gs = isCases ? hits.map((r) => [r]) : group(hits);
+    const pages = Math.max(1, Math.ceil(gs.length / PAGE)); page = Math.min(page, pages - 1);
+    const from = page * PAGE, shown = gs.slice(from, from + PAGE);
+    $('list').textContent = '';
+    shown.forEach((g) => {
+      const li = el('li', 'grp'), r0 = g[0], head = el('div', 'gh'), t = el('h2', 't');
+      if (isCases) {
+        // A case row opens its case page; the claim form is on the pair page, one link away.
+        const a = el('a'); a.appendChild(RF.tex(r0.title)); a.href = '../' + r0.casePage; t.appendChild(a); head.appendChild(t);
+        if (r0.note) head.appendChild(el('p', 'm', r0.note));
+        const m = el('p', 'm', 'Submission ' + [r0.subNumber != null ? '#' + r0.subNumber : '', r0.subId].filter(Boolean).join(' · ')); if (r0.subId || r0.subNumber != null) head.appendChild(m);
+        li.appendChild(head);
+        const row = el('div', 'pr'), left = el('div', 'pl'), mm = el('p', 'm'); mm.appendChild(document.createTextNode('Earlier paper: '));
+        const tt = r0.srcUrl ? ext(Object.assign(el('a'), { href: r0.srcUrl })) : el('span'); tt.appendChild(RF.tex(r0.srcTitle)); mm.appendChild(tt); if (r0.srcAuthors.length) mm.appendChild(document.createTextNode(' · ' + r0.srcAuthors.join(', '))); left.appendChild(mm);
+        const right = el('div', 'pc'), go = el('a', 'go', 'Case page'); go.href = '../' + r0.casePage; const cl = el('a', 'txt', 'Authorship claim'); cl.href = pairHref(r0) + '#claim'; right.append(go, cl); const vt = el('p', 'tags'); vt.appendChild(chip(RF.venueLabel(r0))); left.appendChild(vt); row.append(RF.dot(RF.statusOf(r0)), left, right); li.appendChild(row);
+      } else {
+        if (g.length === 1) { const a = el('a'); a.appendChild(RF.tex(r0.title)); a.href = r0.single ? (r0.casePage ? '../' + r0.casePage : RF.orUrl(r0.subId)) : pairHref(r0); t.appendChild(a); } else t.appendChild(RF.tex(r0.title));
+        head.appendChild(t);
+        const m = el('p', 'm', 'Submission ' + [r0.subNumber != null ? '#' + r0.subNumber : '', r0.subId].filter(Boolean).join(' · ') + (r0.status && r0.status !== 'submitted' ? ' · Submission: ' + r0.status : '') + (g.length > 1 ? ' · ' + g.length + ' earlier papers' : '') + (r0.subAuthors.length ? ' · ' + r0.subAuthors.join(', ') : '')); head.appendChild(m);
+        li.appendChild(head); g.forEach((r) => li.appendChild(pairRow(r)));
+      }
+      $('list').appendChild(li);
+    });
+    $('list').hidden = !shown.length;
+    const other = lists[cur === 'pairs' ? 'cases' : 'pairs'], oh = ts.length && other ? RF.search(other.rows, ts).length : 0;
+    const unit = isCases ? 'pairs' : 'submissions';
+    $('state').textContent = (L.blurb ? L.blurb + ' ' : '') + (gs.length ? 'Showing ' + (from + 1) + '–' + (from + shown.length) + ' of ' + num(gs.length) + ' ' + unit + (isCases ? '' : ' (' + one(hits.filter((r) => !r.single).length, 'pair') + (hits.some((r) => r.single) ? ', ' + one(hits.filter((r) => r.single).length, 'single-paper entry', 'single-paper entries') : '') + ')') + (ts.length ? ' matching' : '') + '.' : 'No rows match.') + (!gs.length && oh ? ' ' + oh + ' match in "' + other.name + '".' : '');
+    $('pager').hidden = pages < 2; $('prev').disabled = page === 0; $('next').disabled = page >= pages - 1;
+    const u = new URL(location.href); q ? u.searchParams.set('q', q) : u.searchParams.delete('q'); u.searchParams.set('list', cur); st === 'all' ? u.searchParams.delete('state') : u.searchParams.set('state', st); st === 'reviewed' && kd ? u.searchParams.set('kind', kd) : u.searchParams.delete('kind'); sort === 'pub' ? u.searchParams.delete('sort') : u.searchParams.set('sort', sort); pubF === 'all' ? u.searchParams.delete('pub') : u.searchParams.set('pub', pubF);
+    history.replaceState(null, '', u); try { sessionStorage.setItem('concernsBack', u.pathname + u.search); } catch {}
+  }
+  function filters() {
+    $('filters').textContent = '';
+    if (Object.keys(lists).length < 2) { $('filters').hidden = true; return; }
+    Object.entries(lists).forEach(([k, L]) => {
+      const b = el('button', 'f tab'); b.type = 'button'; b.setAttribute('aria-pressed', String(cur === k));
+      b.appendChild(el('span', 'tt', L.name + ' (' + num(L.rows.filter((r) => !r.closed).length) + ')')); b.appendChild(el('span', 'td', L.sub));
+      b.addEventListener('click', () => { cur = k; page = 0; filters(); draw(); });
+      $('filters').appendChild(b);
+    });
+  }
+  $('q').addEventListener('input', (e) => { q = e.target.value.trim(); page = 0; draw(); });
+  $('sort').addEventListener('change', (e) => { sort = e.target.value; page = 0; draw(); });
+  $('pub').addEventListener('change', (e) => { pubF = e.target.value; page = 0; draw(); });
+  $('mark').addEventListener('change', (e) => { mk = e.target.value; page = 0; draw(); });
+  $('prev').addEventListener('click', () => { page--; draw(); $('filters').scrollIntoView(); });
+  $('next').addEventListener('click', () => { page++; draw(); $('filters').scrollIntoView(); });
+  filters(); draw();
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "fe75552b59814ce9bebdbb30fa772231", "spa": false}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

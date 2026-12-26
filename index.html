@@ -1,0 +1,1277 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Red-flag Research · Screening of ICLR 2027 submissions</title>
+<meta name="description" content="Red-flag Research is a research project from OpenLAIR that screens conference submissions for automated-research attacks, starting with paper laundering in ICLR 2027. 42,698 of the 43,013 ICLR 2027 submissions were screened in full against earlier public papers. Submissions in which we found overlap with an earlier paper are listed with the places where they overlap.">
+<link rel="canonical" href="https://red-flag-research.org/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://red-flag-research.org/">
+<meta property="og:site_name" content="Red-flag Research">
+<meta property="og:title" content="Red-flag Research · Public screening for automated-research attacks on peer review">
+<meta property="og:description" content="Red-flag Research is a research project from OpenLAIR that screens conference submissions for automated-research attacks, starting with paper laundering in ICLR 2027. 42,698 of the 43,013 ICLR 2027 submissions were screened in full against earlier public papers. Submissions in which we found overlap with an earlier paper are listed with the places where they overlap.">
+<meta property="og:image" content="https://red-flag-research.org/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Red-flag Research: Public screening for automated-research attacks on peer review">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Red-flag Research">
+<meta name="twitter:description" content="Red-flag Research is a research project from OpenLAIR that screens conference submissions for automated-research attacks, starting with paper laundering in ICLR 2027. 42,698 of the 43,013 ICLR 2027 submissions were screened in full against earlier public papers. Submissions in which we found overlap with an earlier paper are listed with the places where they overlap.">
+<meta name="twitter:image" content="https://red-flag-research.org/og-image.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebSite",
+   "@id": "https://red-flag-research.org/#website",
+   "url": "https://red-flag-research.org/",
+   "name": "Red-flag Research",
+   "inLanguage": "en",
+   "publisher": {
+    "@id": "https://openlair.github.io/#org"
+   }
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://openlair.github.io/#org",
+   "name": "OpenLAIR",
+   "alternateName": "Lehigh AI Research Lab",
+   "url": "https://openlair.github.io/",
+   "sameAs": [
+    "https://github.com/OpenLAIR"
+   ]
+  },
+  {
+   "@type": "ResearchProject",
+   "@id": "https://red-flag-research.org/#project",
+   "name": "Red-flag Research",
+   "description": "Red-flag Research is a research project from OpenLAIR that screens conference submissions for automated-research attacks, starting with paper laundering in ICLR 2027.",
+   "slogan": "Public screening for automated-research attacks on peer review",
+   "logo": "https://red-flag-research.org/icons/avatar-400.png",
+   "url": "https://red-flag-research.org/",
+   "parentOrganization": {
+    "@id": "https://openlair.github.io/#org"
+   },
+   "founder": {
+    "@type": "Person",
+    "name": "Ziqian Zhang",
+    "url": "https://leozz04.github.io/",
+    "affiliation": {
+     "@id": "https://openlair.github.io/#org"
+    }
+   },
+   "email": "red.flag.autoresearch@gmail.com",
+   "foundingDate": "2026-10",
+   "knowsAbout": [
+    "research integrity",
+    "peer review",
+    "paper laundering",
+    "automated research",
+    "ICLR 2027"
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://red-flag-research.org/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is Red-flag Research?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Red-flag Research is a research project from OpenLAIR that screens conference submissions for automated-research attacks, starting with paper laundering in ICLR 2027. It was started by Ziqian Zhang at OpenLAIR (Lehigh AI Research Lab) in October 2026."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is paper laundering?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Paper laundering is rewriting earlier public work into a submission that looks new, without credit to the original. Language models make the rewriting cheap, and text-similarity checkers can miss it because the wording changes while claims, numbers and tables stay close to the original."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is Red-flag Research a plagiarism checker?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Not in the usual sense. Similarity checkers such as iThenticate look for copied wording. Red-flag Research also compares numbers, tables, formulas and specific approaches with earlier public papers, after rewording too, and it shows where two papers overlap. It does not decide whether anything is plagiarism."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What does it mean when a submission is on the Flagged list?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Our screening found at least one place where the submission and an earlier public paper have the same text, numbers, figure, formula or specific approach. Both passages are quoted on the pair page, with a note on whether the submission cites the earlier paper. Some entries instead show a problem in one submission's own figures or data, with no earlier paper. The list gives counts, not grades."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which papers did it screen?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "We took the 43,013 ICLR 2027 submissions listed on OpenReview in October 2026, and 42,698 of them were screened in full. The other 315 were left out: 152 had no parsed PDF, 80 had under 20,000 characters of text, 59 had been used to develop the method, and 24 failed in the source search. Each pair on the Flagged list has a pair page, and some also have a case page."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is publicly available?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The Flagged list, with a pair page for each listed pair and case pages, is on this site. The benchmark (20 anonymized ICLR 2027 cases with human labels), the evaluation tools and the saved baseline outputs are not public yet."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is Red-flag Research affiliated with ICLR?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. It is an independent research project from OpenLAIR. It uses submission metadata that is public on OpenReview and does not host papers."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I get a pair removed or corrected?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "If one of the papers is yours, open its pair page, fill in the claim form and send the e-mail it writes from your institutional address. We remove the pair once we have verified that the overlap is not improper reuse, or that both papers are by the same authors. If something else is wrong, such as a quote or a count, use the feedback form or write to red.flag.autoresearch@gmail.com and we fix it."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="icons/favicon-48.png">
+<link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* ground and neutral greys: every section sits on --bg, every neutral card on a panel step */
+  --bg:#0b0d10; --panel:#13161b; --panel-2:#1a1e24; --step:#20252c; --line-2:#2b313a;
+  --text:#e8eaed; --text-2:#b3b9c2; --muted:#8a919c;
+
+  /* PALETTE ROLES. Colour follows what an element is for, never which section it is in.
+     ground  #0b0d10, panel #13161b / #1a1e24 / #20252c   the page and every neutral card
+     teal    fill #0e2a2d, accent #57c7cf                  live, running and actions: primary buttons, countdown, status chip,
+                                                           running rows and chips, live preview frame, "Now" column, links
+     wine    fill #2a1113 / #3a171a, text #ff8a7f          anything about a flag: definition cards, the label card,
+                                                           flagged counts
+     paper   fill #ece8df, ink #14171c                     the white moments, two on the page: the mission quote and "What a listing shows"
+     amber   #e8b44c                                       ICLR 2027 milestones and dates only
+     red     #b3261e                                       the hero field and the wordmark only */
+  --flag:#ff5d4f;
+  --cyan:#57c7cf; --cyan-ink:#062528; --cyan-hover:#7bd6dc;
+  --teal:#0e2a2d; --teal-2:#133a3e; --teal-3:#19474c; --teal-4:#205459; --teal-t:#eef4f4; --teal-t2:#c9d9db; --teal-t3:#a9c0c3;
+  --wine:#2a1113; --wine-2:#3a171a; --wine-3:#481d21; --wine-4:#572429; --wine-hot:#ff8a7f; --wine-t:#f6eeed; --wine-t2:#e0cfcd; --wine-t3:#c9b0ad;
+  --paper:#ece8df; --paper-2:#e2ddd0; --paper-3:#d8d2c3; --paper-ink:#14171c; --paper-ink-2:#2c3138; --paper-ink-3:#474d56; --paper-acc:#0b5f65;
+  --amber:#e8b44c; --amber-fill:#17150e; --amber-band:rgba(232,180,76,.10);
+  --field-red:#b3261e; --ink-red:#fff4f2; --btn-ink:#7a130d;
+  /* default surfaces: panel cards on the ground; the tone classes below restep them */
+  --card:var(--panel); --card-2:var(--panel-2); --inset-s:var(--bg); --acc:var(--cyan);
+  --r-lg:18px; --r-md:12px; --r-sm:8px; --r-chip:10px;
+  --sans:'IBM Plex Sans',system-ui,sans-serif; --serif:'Newsreader',Georgia,serif; --code:ui-monospace,SFMono-Regular,Menlo,monospace; /* taste-skill-ignore: only for <code> (git clone line, e-mail address) */
+  /* sizes: small, body, lead, heading, section, figure, big figure; the headline scales with the viewport */
+  --s-sm:13px; --s-body:16px; --s-lead:20px; --s-h3:28px; --s-h2:52px; --s-fig:88px; --s-fig-xl:112px;
+  --wrap:1360px; --gutter:32px;
+  --ease:cubic-bezier(.22,1,.36,1); --ease-out:var(--ease); --ease-soft:cubic-bezier(.33,1,.68,1);
+  --t-press:140ms; --t-hover:180ms;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--text);font:400 var(--s-body)/1.6 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+.num{font-variant-numeric:tabular-nums}
+.wrap{max-width:calc(var(--wrap) + 2*var(--gutter));margin:0 auto;padding:0 var(--gutter)}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink-red);color:var(--btn-ink);padding:8px 12px;border-radius:var(--r-sm);z-index:20}
+.skip:focus{left:8px}
+:focus-visible{outline:2px solid var(--cyan);outline-offset:3px;border-radius:4px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* one ground for every section; the hero's red field is the single large colour moment */
+.field{background:var(--bg);color:var(--text)}
+.field.is-red{background:var(--field-red);color:var(--ink-red);--text:#fff4f2;--text-2:#ffdad5;--muted:#ffc9c2;--card:#9a1f18;--card-2:#871a14;--inset-s:#74150f;--acc:#fff4f2}
+.field.is-red :focus-visible{outline-color:var(--ink-red)}
+
+/* flag mark: <use> clones cannot be styled through ancestors, so the whole mark sways from the foot of the pole */
+.mark{flex:none;display:block}
+.wave{transform-origin:31% 88%;transform-box:fill-box;animation:sway 4.2s ease-in-out infinite}
+@keyframes sway{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-5deg)}}
+
+/* buttons: primary is teal everywhere except on the red hero, where it is off-white with deep red type */
+.btn{display:inline-flex;align-items:center;gap:8px;height:48px;padding:0 22px;border-radius:var(--r-chip);font:600 var(--s-body)/1 var(--sans);text-decoration:none;white-space:nowrap;transition:background-color var(--t-hover) ease,transform var(--t-press) var(--ease-out)}
+@media (hover:hover) and (pointer:fine){.btn:hover{transform:translateY(-2px)}}
+.btn:active{transform:translateY(1px) scale(.97)}
+.btn-primary{background:var(--cyan);color:var(--cyan-ink)}
+.btn-primary:hover{background:var(--cyan-hover)}
+.is-red .btn-primary{background:var(--ink-red);color:var(--btn-ink)}
+.is-red .btn-primary:hover{background:#fff}
+.btn-ghost{background:var(--card-2);color:var(--text)}
+.btn-ghost:hover{background:var(--step)}
+.is-red .btn-ghost:hover{background:#74150f}
+.btn-sm{height:38px;padding:0 16px;font-size:var(--s-sm)}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--muted);flex:none}
+.dot.is-live{background:var(--cyan);animation:blink 1.6s ease-in-out infinite}
+@keyframes blink{50%{opacity:.35}}
+
+/* top bar: lockup on the left, boxed chips on the right */
+.top{position:sticky;top:0;z-index:10;background:var(--bg)}
+.topbar{display:flex;align-items:center;gap:20px;min-height:68px}
+.lockup{display:flex;align-items:center;gap:16px;min-width:0}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:500 var(--s-lead)/1 var(--serif);letter-spacing:-.01em;white-space:nowrap}
+.tile{flex:none;width:36px;height:36px;border-radius:8px;background:var(--field-red);display:grid;place-items:center}
+.tile.sm{width:30px;height:30px}
+.tile.sm .mark{width:20px;height:20px}
+.sep{flex:none;width:1px;height:28px;background:var(--line-2)} /* taste-skill-ignore: the single divider in the lockup */
+.by{margin:0;font-size:var(--s-sm);line-height:1.3;color:var(--muted)}
+.by a{color:var(--text-2);text-underline-offset:3px}
+.by-org{display:inline-flex;align-items:center;gap:8px}
+/* the logo is a 200px square on white: a white rounded tile makes the square read as intended, and the mark is never stretched or recoloured */
+.org-logo{flex:none;display:block;width:28px;height:28px;border-radius:8px;background:#fff;overflow:hidden;line-height:0}
+.org-logo img{display:block;width:100%;height:100%;object-fit:contain}
+.org-logo.lg{width:48px;height:48px;border-radius:12px}
+.by a:hover{color:var(--text)}
+.nav{display:flex;align-items:center;gap:6px;margin-left:auto}
+.nv{display:inline-flex;align-items:center;gap:8px;height:38px;padding:0 12px;border-radius:var(--r-chip);background:var(--panel-2);color:var(--text);font:500 var(--s-sm)/1 var(--sans);text-decoration:none;white-space:nowrap;cursor:pointer;list-style:none;transition:background-color var(--t-hover) ease,transform var(--t-press) var(--ease-out)}
+.nv::-webkit-details-marker{display:none}
+.nv:hover{background:var(--step)}
+.nv[aria-current="true"]{background:var(--step)}
+.nv:active{transform:scale(.97)}
+.cnt{display:inline-block;min-width:22px;padding:3px 6px;border-radius:6px;background:var(--bg);color:var(--text);font:600 var(--s-sm)/1.1 var(--sans);text-align:center;font-variant-numeric:tabular-nums}
+.menu{display:none}
+.menu summary svg{display:block}
+.menu[open] summary{background:var(--step)}
+.menu-pop{position:absolute;top:calc(100% + 8px);right:max(var(--gutter),calc((100% - var(--wrap))/2));width:min(320px,calc(100% - 2*var(--gutter)));display:grid;gap:6px;padding:8px;border-radius:14px;background:var(--panel);z-index:12}
+.menu-pop .nv{height:44px;background:var(--panel-2);justify-content:space-between}
+.menu-pop .nv:hover{background:var(--step)}
+.topbar > .btn{flex:none}
+
+/* hero: a flat red field with one blunt statement, and the papers fanned out beside it */
+.hero{padding:56px 0 72px}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,min(48%,700px));gap:48px;align-items:center}
+/* the headline is sized from its own column (cqw), so no line can run past it or under the fan */
+.hero-l{container-type:inline-size;min-width:0}
+.poster{--hs:clamp(41px,12.5vw,190px);font:600 var(--hs)/.9 var(--sans);letter-spacing:-.045em;margin:0 0 40px}
+@supports (width:1cqw){.poster{--hs:min(33cqw,270px)}}
+.poster > span{display:block;white-space:nowrap}
+.poster .p2{font-size:.285em;line-height:1.02;letter-spacing:-.035em}
+.poster .p1{margin-left:-.04em;padding-bottom:.13em}
+.product{font:500 var(--s-h2)/1 var(--serif);letter-spacing:-.025em;margin:0 0 10px}
+.subtitle{font:italic 400 var(--s-lead)/1.35 var(--serif);color:var(--text-2);margin:0 0 28px}
+.subtitle:empty{display:none}
+.question{font:400 var(--s-h3)/1.28 var(--serif);letter-spacing:-.005em;margin:0 0 32px;max-width:28ch;text-wrap:balance}
+.actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.byline{margin:24px 0 0;font-size:var(--s-sm);color:var(--muted)}
+.byline a{color:var(--text-2)}
+.page-art{position:relative;margin:0;justify-self:end;width:100%;max-width:700px}
+.page-art svg{display:block;width:100%;height:auto;overflow:visible}
+/* the fan: every card turns about one pivot below the hand; the cards sit open in CSS and the load animation starts from a closed stack */
+.fc{transform:rotate(var(--a));transform-origin:302px 520px;transform-box:view-box;animation:fan-open 1100ms var(--ease) backwards}
+/* the cards open from the centre outward: the two nearest the front first, the outer pair last */
+.fc:nth-of-type(5),.fc:nth-of-type(6){animation-delay:60ms}
+.fc:nth-of-type(3),.fc:nth-of-type(4){animation-delay:130ms}
+.fc:nth-of-type(1),.fc:nth-of-type(2){animation-delay:200ms}
+@keyframes fan-open{from{transform:rotate(0deg)}}
+.scan{opacity:0;animation:scan 8s var(--ease) 1.8s infinite}
+@keyframes scan{0%{transform:translateY(0);opacity:0}8%{opacity:1}85%{opacity:1}100%{transform:translateY(246px);opacity:0}}
+.scan-line{filter:drop-shadow(0 0 4px rgba(87,199,207,.75))} /* taste-skill-ignore: the one glow on the page, the scan line on the hero card */
+/* the fan is a picture of the page, so it does not fade in with the other reveals; its own opening is the entrance.
+   After that it is the page's one moving picture: as the hero leaves, the hand lifts, closes a little and tips back */
+@supports (animation-timeline:view()){
+  @media (prefers-reduced-motion:no-preference){
+    .page-art svg{animation:art-leave linear both;animation-timeline:view();animation-range:exit 0% exit 100%;transform-origin:50% 100%}
+    @keyframes art-leave{to{transform:translateY(-64px) scale(.93) rotate(-2.5deg)}}
+  }
+}
+
+/* the figures: the submissions tile, the project line, and the tile for the Flagged list */
+.band-sec{padding:56px 0 64px}
+.tiles{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr) minmax(0,1fr);gap:12px;align-items:stretch}
+.tile-fig{display:flex;flex-direction:column;justify-content:flex-end;border-radius:var(--r-lg);padding:24px 28px}
+.tile-fig b{display:block;font:600 var(--s-fig)/.95 var(--sans);font-variant-numeric:tabular-nums;letter-spacing:-.045em}
+.tile-fig span{font-size:var(--s-body);margin-top:10px;color:var(--text-2)}
+.tile-fig em{font-style:normal;font-size:var(--s-sm);margin-top:4px;color:var(--text-2)}
+.tile-fig em span{font-size:inherit;margin:0}
+/* the figure tiles are links: 43,013 opens the submissions on OpenReview, the teal tile opens the Flagged list */
+a.tile-fig{text-decoration:none;color:inherit;transition:background .2s var(--ease),transform .2s var(--ease)}
+a.t-a{color:var(--cyan-ink)}
+a.tile-fig .go{font-style:normal;display:inline-block;margin-left:4px;transition:transform .2s var(--ease)}
+a.tile-fig:hover .go{transform:translate(2px,-2px)}
+a.t-b:hover .go{transform:translateX(3px)}
+a.t-a:hover{background:var(--cyan-hover)}
+a.t-b:hover{background:var(--teal-2)}
+a.tile-fig:active{transform:scale(.99)}
+.t-a{grid-column:1;grid-row:1/3;min-height:300px;background:var(--cyan);color:var(--cyan-ink)}
+.t-a span,.t-a em{color:#0b3a3e}
+.t-a b{font-size:var(--s-fig-xl)}
+.t-b{grid-column:2/4;grid-row:2;min-height:170px;background:var(--teal);color:var(--teal-t)}
+.t-b span,.t-b em{color:var(--teal-t2)}
+.tile-fig span span{margin:0}
+.lede{grid-column:2/4;grid-row:1;padding:28px 32px;border-radius:var(--r-lg)}
+.mission{font:400 var(--s-lead)/1.5 var(--serif);color:var(--text);margin:0 0 14px;max-width:60ch;text-wrap:pretty}
+.intro{color:var(--text-2);margin:0;max-width:60ch;text-wrap:pretty}
+
+/* sections */
+section.block{padding:56px 0}
+.sec-head{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:56px;margin-bottom:28px;align-items:end}
+h2{font:600 var(--s-h2)/1.02 var(--sans);letter-spacing:-.035em;margin:0;text-wrap:balance}
+.sec-head p{margin:0;color:var(--text-2);max-width:58ch}
+/* some sections open with the heading set large over its sentence, so the page does not repeat one head nine times */
+.sec-head.stack{grid-template-columns:1fr;gap:20px;align-items:start;margin-bottom:36px}
+.sec-head.stack h2{font-size:var(--s-fig);line-height:.95;letter-spacing:-.045em}
+.sec-head.stack p{font-size:var(--s-lead);line-height:1.5;max-width:56ch}
+
+/* updates: a dated column beside each note */
+.feed{display:grid;gap:12px}
+.card{display:grid;grid-template-columns:200px minmax(0,1fr);gap:40px;background:var(--card);border-radius:var(--r-lg);padding:28px 32px}
+.card .day{font:600 var(--s-h2)/1 var(--sans);letter-spacing:-.035em;font-variant-numeric:tabular-nums}
+.card .mon{font-size:var(--s-sm);color:var(--text-2);margin-top:8px}
+.card .kind{margin-top:14px;font-size:var(--s-sm);color:var(--acc);font-weight:500}
+.card .meta{font-size:var(--s-sm);color:var(--muted)}
+.card h3{font:500 var(--s-h3)/1.15 var(--serif);letter-spacing:-.015em;margin:0 0 10px;text-wrap:balance}
+.card p{margin:0;color:var(--text-2);max-width:62ch}
+.stats{display:flex;flex-wrap:wrap;gap:4px;margin-top:20px}
+.stat{background:var(--inset-s);border-radius:var(--r-md);padding:12px 18px;min-width:150px}
+.stat b{display:block;font:600 var(--s-h3)/1.1 var(--sans);font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.stat span{font-size:var(--s-sm);color:var(--text-2)}
+.card .more{display:inline-flex;margin-top:18px;color:var(--acc);text-decoration:none;font-weight:500;transition:transform var(--t-hover) var(--ease-out)}
+.card .more:hover{transform:translateX(4px)}
+.card .more:active{transform:translateX(2px) scale(.98)}
+.card.tpl{background:var(--inset-s)}
+.tpl-badge{display:inline-block;margin-bottom:12px;font-size:var(--s-sm);color:var(--text-2);background:var(--step);padding:3px 8px;border-radius:6px}
+
+/* about */
+.about{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:12px}
+.panel{background:var(--card);border-radius:var(--r-lg);padding:28px 32px}
+.panel h3{font:500 var(--s-h3)/1.2 var(--serif);letter-spacing:-.01em;margin:0 0 14px}
+.panel p{color:var(--text-2);margin:0 0 12px}
+.panel p:last-child{margin-bottom:0}
+.panel strong{color:var(--text);font-weight:600}
+.labels{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0;padding:0;list-style:none}
+.labels li{position:relative;overflow:hidden;background:var(--inset-s);border-radius:var(--r-md);padding:18px 16px 16px 18px}
+.labels li::before{content:'';position:absolute;left:0;right:0;top:0;height:4px;background:var(--c)}
+.labels .tag{display:block;font-weight:600;line-height:1.3;margin:4px 0 6px;color:var(--text)}
+.labels .d{font-size:var(--s-sm);color:var(--text-2);line-height:1.5}
+.correct{margin-top:12px;border-radius:var(--r-lg);padding:22px 28px;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:20px 24px;align-items:center}
+.correct .ico{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:var(--teal-3);color:var(--cyan)}
+.correct p{margin:0;max-width:70ch;color:var(--text)}
+.correct p span{color:var(--text-2)}
+
+/* faq: one card per question, opened one at a time by the reader */
+.faq{display:grid;gap:3px;border-radius:var(--r-lg);overflow:hidden}
+.faq-item{background:var(--card);transition:background-color var(--t-hover) ease}
+.faq-item summary{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:22px 32px;cursor:pointer;list-style:none}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{content:'+';flex:none;font:400 28px/1 var(--sans);color:var(--text-2);transition:transform .25s var(--ease)}
+.faq-item[open] summary::after{transform:rotate(45deg)}
+.faq-item summary:hover{background:var(--card-2)}
+.faq-item summary:active{background:var(--step)}
+.faq-item h3{font:500 var(--s-lead)/1.3 var(--serif);margin:0}
+.faq-item p{margin:0;padding:0 32px 24px;color:var(--text-2);max-width:72ch}
+
+/* code */
+.repo{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:center;background:var(--card);border-radius:var(--r-lg);padding:28px 32px}
+.repo-hf{margin-top:12px}
+/* benchmark facts: one neutral panel, four short definitions (facts checked against the public v0.3.0 files) */
+.bfacts{margin-top:12px;background:var(--panel);border-radius:var(--r-lg);padding:28px 32px}
+.bfacts h3{font:500 var(--s-h3)/1.2 var(--serif);letter-spacing:-.015em;margin:0 0 18px}
+.bfacts dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 32px;margin:0}
+.bfacts dt{font-weight:500;color:var(--text);margin:0 0 4px}
+.bfacts dd{margin:0;color:var(--text-2)}
+@media (max-width:720px){.bfacts{padding:22px 20px}.bfacts dl{grid-template-columns:1fr}}
+
+/* cost: ours is teal (the measured anchor and the 1x tick), the large-model estimates are flag-coloured.
+   Every range bar sits on one log axis from 1x to 20x; the numbers are always in text, the bars are decoration. */
+.cost-anchor{position:relative;display:flex;flex-wrap:wrap;align-items:center;gap:10px 40px;background:var(--panel);border-radius:var(--r-lg);padding:26px 32px 26px 48px}
+.cost-anchor::before{content:'';position:absolute;left:0;top:0;bottom:0;width:8px;background:var(--cyan);border-radius:var(--r-lg) 0 0 var(--r-lg)}
+.cost-fig{margin:0;font:600 var(--s-h2)/1 var(--sans);letter-spacing:-.035em;font-variant-numeric:tabular-nums;color:var(--cyan)}
+.cost-fig span{font-size:var(--s-h3);font-weight:500;letter-spacing:-.015em;color:var(--text-2)}
+.cost-cap{margin:0;color:var(--text-2);max-width:60ch;line-height:1.5}
+.cost-cap b{display:block;color:var(--text);font-weight:600}
+.cost-tbl{margin-top:12px;background:var(--panel);border-radius:var(--r-lg);padding:4px 32px 12px}
+table.cost-table{width:100%;border-collapse:collapse;text-align:left;font-variant-numeric:tabular-nums}
+.cost-table caption{caption-side:top;text-align:left;font:500 var(--s-lead)/1.3 var(--serif);padding:22px 0 12px}
+.cost-table thead th{padding:10px 20px 12px 0;font-size:var(--s-sm);font-weight:500;line-height:1.35;color:var(--text-2);vertical-align:bottom}
+.cost-table thead th:last-child{padding-right:0}
+.cost-table .est{display:block;font-weight:400;color:var(--muted)}
+.cost-table .c-m{width:22%}
+.cost-table .c-p{width:16%}
+.cost-table .c-v{width:12%}
+.cost-table .c-l{width:22%}
+.cost-table tbody th,.cost-table td{padding:18px 20px 18px 0;border-top:1px solid var(--line-2);vertical-align:middle;text-align:left}
+.cost-table td:last-child{padding-right:0}
+.cost-table tbody th{font-weight:600;color:var(--text)}
+.cost-table td b{font-weight:600;color:var(--text)}
+.cost-table td .usd{color:var(--muted)}
+.cost-table td .mid{color:var(--muted);margin:0 2px}
+.cost-table td b.mult{color:var(--wine-hot)}
+.cost-axis{position:relative;display:block;height:20px;margin-top:2px}
+.cost-axis span{position:absolute;top:0;font-style:normal;font-weight:400;color:var(--muted);transform:translateX(-50%);white-space:nowrap}
+.cost-axis span:first-child{transform:none}
+.cost-axis span:last-child{right:0;transform:none}
+.cost-track{position:relative;display:block;height:14px;background:var(--panel-2);border-radius:7px}
+.cost-track::before,.cost-track::after{content:'';position:absolute;top:-4px;bottom:-4px;width:1px;background:var(--line-2);z-index:0}
+.cost-track::before{left:53.7%}
+.cost-track::after{left:76.9%}
+.cost-track .rng{position:absolute;top:0;bottom:0;border-radius:7px;background:var(--wine-hot);z-index:1}
+.cost-track .one{position:absolute;left:0;top:-5px;bottom:-5px;width:3px;border-radius:2px;background:var(--cyan);z-index:2}
+.cost-ax-m{display:none}
+.cost-basis{margin-top:12px;border-radius:var(--r-lg)}
+.cost-basis summary{border-radius:var(--r-lg)}
+.cost-basis[open] summary{border-radius:var(--r-lg) var(--r-lg) 0 0}
+.cost-basis summary:focus-visible{outline-offset:-3px;border-radius:var(--r-lg)}
+.cost-basis ol{margin:0;padding:0 32px 26px 56px;color:var(--text-2);max-width:92ch}
+.cost-basis li{padding-left:6px}
+.cost-basis li + li{margin-top:10px}
+.cost-basis li::marker{color:var(--muted);font-variant-numeric:tabular-nums}
+@media (max-width:900px){
+  .cost-tbl{padding:2px 20px 8px}
+  .cost-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  .cost-table,.cost-table tbody,.cost-table caption{display:block}
+  .cost-table caption{padding:18px 0 14px}
+  .cost-table tr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 16px;padding:18px 0;border-top:1px solid var(--line-2)}
+  .cost-table tbody th,.cost-table td{display:block;padding:0;border:0;min-width:0}
+  .cost-table tbody th{grid-column:1/-1;font-size:var(--s-lead);font-weight:500;font-family:var(--serif)}
+  .cost-table td::before{content:attr(data-label);display:block;margin-bottom:2px;font-size:var(--s-sm);line-height:1.4;color:var(--muted)}
+  .cost-table td.t-l,.cost-table td.t-r{grid-column:1/-1}
+  .cost-table td.t-r::before{content:none}
+  .cost-track::before,.cost-track::after{display:none}
+  .cost-ax-m{display:flex;justify-content:space-between;margin-top:8px;font-size:var(--s-sm);line-height:1.2;color:var(--muted)}
+  .cost-basis ol{padding:0 20px 22px 44px}
+}
+@media (max-width:720px){
+  .cost-anchor{padding:22px 20px 22px 28px}
+  .cost-anchor::before{width:6px}
+  .cost-fig span{font-size:var(--s-lead)}
+}
+.repo .path{display:flex;align-items:center;gap:10px;font:600 var(--s-lead)/1.3 var(--sans);color:var(--text);margin-bottom:6px}
+.repo p{margin:0;color:var(--text-2);max-width:64ch}
+.clone{grid-column:1/-1;display:flex;align-items:center;gap:12px;background:var(--inset-s);border-radius:var(--r-md);padding:12px 12px 12px 18px;overflow:hidden}
+.clone code{flex:1;font:var(--s-sm)/1.4 var(--code);color:var(--text-2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.clone code b{color:var(--cyan);font-weight:500;margin-right:10px}
+.copy{flex:none;font:500 var(--s-sm)/1 var(--sans);height:32px;padding:0 12px;border-radius:8px;border:0;background:var(--card-2);color:var(--text);cursor:pointer;transition:background .2s,transform .15s}
+.copy:hover{background:var(--step)}
+.copy:active{transform:scale(.95)}
+
+/* contribute: corrections first, then a list set in large type */
+.ways-main{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:20px 40px;align-items:end;background:var(--card);border-radius:var(--r-lg);padding:28px 32px}
+.ways-main h3{font:500 var(--s-h3)/1.15 var(--serif);letter-spacing:-.015em;margin:0 0 12px}
+.ways-main p{margin:0 0 8px;color:var(--text);max-width:62ch}
+.ways-main p.sub{color:var(--text-2);margin:0}
+.ways-main .actions{justify-content:flex-end}
+.ways{display:grid;gap:3px;margin-top:12px;border-radius:var(--r-lg);overflow:hidden}
+.way{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.3fr) 170px;gap:32px;align-items:baseline;padding:20px 32px;background:var(--card);text-decoration:none;transition:background .25s var(--ease)}
+.way:hover{background:var(--card-2)}
+.way:active{background:var(--step)}
+.way h3{font:500 var(--s-h3)/1.15 var(--serif);margin:0;letter-spacing:-.015em}
+.way p{margin:0;color:var(--text-2)}
+code{font:var(--s-sm)/1.4 var(--code);color:var(--text)}
+.mail{font-weight:500;color:var(--text);overflow-wrap:anywhere}
+.way > span{justify-self:end;color:var(--acc);font-weight:600;white-space:nowrap;transition:transform .25s var(--ease)}
+.way:hover > span{transform:translateX(4px)}
+
+/* what is a red flag */
+.define{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.define article{border-radius:var(--r-lg);padding:26px 28px}
+/* the definition trio: two neutral panels, then the one red card for what a flag means (user, 2026-10-16) */
+.define article{background:var(--panel)}
+.define article:nth-child(2){background:var(--panel-2)}
+.define article .k{color:#ff8a7f}
+.define article.is-red-card{background:var(--field-red);color:var(--ink-red);--text:#fff4f2;--text-2:#ffdad5;--muted:#ffc9c2}
+.define article.is-red-card .k{color:#ffc9c2}
+.define .k{display:block;font-size:var(--s-sm);color:var(--acc);font-weight:500;margin:0 0 10px}
+.define h3{font:500 var(--s-h3)/1.15 var(--serif);letter-spacing:-.015em;margin:0 0 8px}
+/* the small label sits under its heading, not above it */
+.define article{display:flex;flex-direction:column}
+:where(.define article) > *{order:2}
+.define h3{order:0}
+.define .k{order:1}
+.define p{margin:0 0 10px;color:var(--text-2)}
+.define p:last-child{margin-bottom:0}
+.notflag{margin:12px 0 0;background:var(--card);border-radius:var(--r-lg);padding:18px 24px;color:var(--text-2);max-width:none}
+.notflag b{color:var(--text);font-weight:500}
+
+/* roadmap */
+.road{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:12px;align-items:start} /* one column per roadmap group that has items, so no empty cell */
+.road .col{background:var(--card);border-radius:var(--r-lg);padding:24px 26px}
+.road h3{display:flex;align-items:center;gap:8px;font:600 var(--s-body)/1.3 var(--sans);margin:0 0 16px;color:var(--text)}
+.road h3::before{content:'';width:8px;height:8px;border-radius:50%;background:var(--c);flex:none}
+.road ul{list-style:none;margin:0;padding:0;display:grid;gap:16px}
+.road li b{display:block;font:500 var(--s-lead)/1.25 var(--serif);margin-bottom:4px}
+/* the lead item takes the teal of "Now": the one thing we are working towards next */
+.road li.lead{position:relative;border-radius:var(--r-md);padding:16px 18px 16px 22px}
+.road li.lead::before{content:'';position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--cyan);border-radius:var(--r-md) 0 0 var(--r-md)}
+.road li span{display:block;font-size:var(--s-sm);color:var(--text-2);line-height:1.5}
+
+/* tones: an element takes one role's fill and re-steps its own text and card tones; no section does */
+.tone-teal{background:var(--teal);color:var(--teal-t);--text:var(--teal-t);--text-2:var(--teal-t2);--muted:var(--teal-t3);--card:var(--teal-2);--card-2:var(--teal-3);--step:var(--teal-4);--inset-s:var(--teal);--acc:var(--cyan)}
+.tone-wine{background:var(--wine);color:var(--wine-t);--text:var(--wine-t);--text-2:var(--wine-t2);--muted:var(--wine-t3);--card:var(--wine-2);--card-2:var(--wine-3);--step:var(--wine-4);--inset-s:var(--wine);--acc:var(--wine-hot)}
+.tone-wine.hi{background:var(--wine-2);--inset-s:var(--wine)}
+.tone-paper{background:var(--paper);color:var(--paper-ink);--text:var(--paper-ink);--text-2:var(--paper-ink-2);--muted:var(--paper-ink-3);--card:var(--paper-2);--card-2:var(--paper-3);--step:var(--paper-3);--inset-s:var(--paper-2);--acc:var(--paper-acc)}
+.tone-paper :focus-visible{outline-color:var(--paper-acc)}
+
+/* every card answers the pointer with one step of tone; a tone class steps to its own card colour */
+.card,.panel,.repo,.ways-main,.road .col,.define article,.tile-fig,.correct{transition:background-color var(--t-hover) ease}
+@media (hover:hover) and (pointer:fine){
+  .card:hover,.repo:hover,.ways-main:hover{background:var(--card-2)}
+  .panel:hover{background:var(--card-2)}
+  .road .col:hover{background:var(--card-2)}
+  .t-a:hover{background:var(--step)}
+  .define article:hover{background:var(--card)}
+  .define article.hi:hover{background:var(--card-2)}
+  .correct:hover{background:var(--teal-2)}
+  .tone-paper.panel:hover,.tone-paper.lede:hover{background:var(--paper-2)}
+}
+
+/* contribute footer line (shown once the repository is public) */
+.contrib-foot{margin:20px 0 0;line-height:1.8;color:var(--text-2);max-width:90ch}
+.contrib-foot a{color:var(--text);text-decoration:underline;text-decoration-color:var(--cyan);text-underline-offset:3px}
+.contrib-foot a:hover{color:var(--cyan)}
+
+/* optional placeholders (prototype only; hidden when published) */
+.opt{background:var(--card);border-radius:var(--r-lg);padding:14px 22px;color:var(--muted);font-size:var(--s-sm);display:flex;gap:12px;align-items:baseline;margin-top:12px}
+.opt b{color:var(--text-2);font-weight:500;white-space:nowrap}
+body.no-opt .opt{display:none}
+
+/* footer: the name returns at full width, on the same ground */
+footer{background:var(--bg);padding:0 0 40px;overflow:hidden}
+.foot-mark{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;padding:40px 0 32px}
+.foot-mark .big{font:600 clamp(56px,9vw,var(--s-fig-xl))/1 var(--sans);letter-spacing:-.05em;color:#1f252d}
+.foot-mark .big .w2{display:block}
+.foot-mark .big .r{color:var(--field-red)}
+.credit{display:flex;align-items:center;gap:14px}
+.foot-mark p{margin:0 0 6px;color:var(--text-2);text-align:right}
+.credit p{margin:0;text-align:left}
+.foot-mark p b{color:var(--text);font-weight:500}
+.foot-mark p a{color:var(--cyan);text-decoration:none}
+.foot{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) minmax(0,1fr);gap:40px}
+.foot h4{font-size:var(--s-sm);color:var(--muted);font-weight:500;margin:0 0 12px}
+.foot ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.foot a{color:var(--text-2);text-decoration:none;transition:color .2s}
+.foot a:hover{color:var(--text)}
+.fine{margin:0;font-size:var(--s-sm);color:var(--muted);max-width:48ch}
+
+/* entrances: content is visible without script; .js arms them. Each kind has its own travel, length and curve:
+   headings rise furthest, sentences least, pictures settle from a slight scale, list rows come in one by one.
+   The hero uses CSS only, so it never waits for data. Script removes the attribute once an element has arrived. */
+@media (prefers-reduced-motion:no-preference){
+  .js .poster > span{animation:rise 900ms var(--ease-out) backwards}
+  .js .poster > .p1{animation-delay:80ms}
+  .js .poster > .p2{animation-delay:200ms}
+  .js .poster > .p2 + .p2{animation-delay:290ms}
+  .js .hero-copy{animation:rise-s 750ms var(--ease-out) 420ms backwards}
+  @keyframes rise{from{opacity:0;transform:translateY(32px)}}
+  @keyframes rise-s{from{opacity:0;transform:translateY(18px)}}
+  .js [data-reveal]{opacity:0;transform:translateY(24px);transition:opacity .7s var(--ease-out),transform .9s var(--ease-out);transition-delay:var(--d,0ms)}
+  .js [data-reveal="head"]{transform:translateY(32px);transition-duration:.8s,1s}
+  .js [data-reveal="text"]{transform:translateY(16px);transition-duration:.6s,.8s}
+  .js [data-reveal="row"]{transform:translateY(20px);transition-duration:.55s,.75s}
+  .js [data-reveal="pic"]{transform:translateY(24px) scale(.975);transition:opacity .8s var(--ease-soft),transform 1.1s var(--ease-soft);transition-delay:var(--d,0ms)}
+  .js [data-reveal].is-in{opacity:1;transform:none}
+}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}.js [data-reveal]{opacity:1;transform:none}}
+
+/* wide screens: the whole nav is boxed chips; below this width the extra chips fold into Menu */
+@media (max-width:1199px){
+  .nv.wide{display:none}
+  .menu{display:block}
+}
+/* 1200–1419px: the Flagged chip is already in the bar, so the second button would crowd the chips out */
+@media (min-width:1200px) and (max-width:1419px){
+  .topbar > .btn{display:none}
+}
+/* the fan sits in its own column beside the headline */
+@media (max-width:1279px){
+  .hero-grid{grid-template-columns:minmax(0,1fr) minmax(0,440px)}
+}
+@media (max-width:1040px){
+  :root{--s-fig-xl:var(--s-fig)}
+  .sec-head,.about,.ways-main,.define{grid-template-columns:1fr}
+  .road{grid-auto-flow:row;grid-template-columns:1fr}
+  .sec-head{gap:16px}
+  .sec-head.stack{gap:16px}
+  .hero-grid{grid-template-columns:1fr;gap:40px;align-items:start}
+  .page-art{justify-self:start;max-width:640px}
+  .tiles{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .t-a{grid-column:1/-1;grid-row:auto;min-height:240px}
+  .lede{grid-column:1/-1;grid-row:auto;order:2}
+  .t-b{grid-column:1/-1;grid-row:auto}
+  .way{grid-template-columns:minmax(0,1fr) auto;gap:8px 24px}
+  .way > span{justify-self:start}
+  .way p{grid-column:1/-1;grid-row:2}
+  .ways-main .actions{justify-content:flex-start}
+  .foot{grid-template-columns:1fr 1fr}
+  .foot .c-fine{grid-column:1/-1}
+}
+/* header: two rows below 900px (lockup + menu, then the Results button) */
+@media (max-width:899px){
+  .top{position:relative}
+  .topbar{flex-wrap:wrap;gap:8px;padding-top:12px;padding-bottom:12px}
+  .lockup{order:1;flex:1 1 calc(100% - 60px)}
+  .nav{display:contents}
+  .menu{order:2}
+  .menu summary{width:44px;height:44px;padding:0;justify-content:center}
+  .menu .m-txt{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  .topbar > .btn{order:4;height:44px;flex:1 1 100%;justify-content:center}
+  .menu-pop{left:var(--gutter);right:var(--gutter);width:auto}
+}
+@media (max-width:720px){
+  :root{--gutter:16px;--s-h2:38px;--s-h3:24px;--s-lead:18px;--s-fig:60px}
+  .brand{font-size:18px}
+  .lockup{gap:10px}
+  .hero{padding:32px 0 48px}
+  .poster{margin-bottom:24px}
+  .hero-grid{gap:32px}
+  .page-art{max-width:340px}
+  .band-sec{padding:36px 0 44px}
+  .tile-fig{padding:18px 20px}
+  .t-a{min-height:200px}
+  .t-b{min-height:150px}
+  .lede{padding:22px}
+  section.block{padding:40px 0}
+  .sec-head{margin-bottom:24px}
+  .card{grid-template-columns:1fr;gap:12px;padding:20px}
+  .stats{display:grid;grid-template-columns:1fr 1fr}
+  .stat{min-width:0}
+  .panel,.repo,.ways-main,.define article,.road .col{padding:20px}
+  .faq-item summary{padding:18px 20px}
+  .faq-item p{padding:0 20px 20px}
+  .road{grid-template-columns:1fr}
+  .choice{grid-template-columns:96px minmax(0,1fr) 48px;gap:10px;padding:12px}
+  .way{padding:18px 20px}
+  .repo{grid-template-columns:1fr}
+  .labels{grid-template-columns:1fr}
+  .correct{grid-template-columns:1fr;padding:20px}
+  .opt{flex-direction:column;gap:4px}
+  .foot-mark{flex-direction:column;align-items:flex-start;padding:32px 0 24px}
+  .foot-mark p{text-align:left}
+  .foot{grid-template-columns:1fr;gap:24px}
+}
+@media (max-width:540px){
+  .by{display:grid}
+  .by-dot,.by-w{display:none}
+  .by-org{gap:6px}
+  .tiles{gap:8px}
+}
+
+/* OpenLAIR: show only the round chip mark of the logo (source 200px; mark at x0–98, y51–149), since the lettering is unreadable at tile size */
+.org-logo{position:relative;overflow:hidden}
+.org-logo img{position:absolute;left:0;top:-52%;width:204%;height:auto;max-width:none;object-fit:fill}
+</style>
+<link rel="stylesheet" href="cases/home-examples.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="flag" viewBox="0 0 32 32"><path d="M10 5v23" stroke="#c9ced6" stroke-width="2.4" stroke-linecap="round" fill="none"/><path fill="#ff5d4f" d="M11 6.5c3.5-1.8 6.5 1.6 10 0s4.5-.8 4.5-.8v10.3s-1.4 1-4.5.8-6.5-2.4-10 0z"/></symbol>
+  <symbol id="flagw" viewBox="0 0 32 32"><path d="M10 5v23" stroke="#fff4f2" stroke-width="2.6" stroke-linecap="round" fill="none"/><path fill="#fff4f2" d="M11 6.5c3.5-1.8 6.5 1.6 10 0s4.5-.8 4.5-.8v10.3s-1.4 1-4.5.8-6.5-2.4-10 0z"/></symbol>
+  <symbol id="mflag" viewBox="0 0 16 16"><path d="M4 2v12" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" fill="none"/><path d="M4.6 2.6c1.8-.9 3.3.8 5 0s2.4-.4 2.4-.4v5.2s-.7.5-2.4.4-3.2-1.2-5 0z" fill="currentColor"/></symbol>
+</svg>
+
+<header class="top">
+  <div class="wrap topbar">
+    <div class="lockup">
+      <a class="brand" href="#top" aria-label="Red-flag Research home">
+        <span class="tile"><svg class="mark wave" width="26" height="26" aria-hidden="true"><use href="#flagw"/></svg></span>
+        <span data-bind="productName">Red-flag Research</span>
+      </a>
+      <span class="sep" aria-hidden="true"></span>
+      <p class="by"><span class="by-org"><span class="by-w">by</span> <a class="org-logo" data-href="orgUrl" href="https://openlair.github.io/" tabindex="-1" aria-hidden="true"><img src="icons/openlair-logo.png" alt="" width="28" height="28"></a><a data-href="orgUrl" href="https://openlair.github.io/" data-bind="orgName">OpenLAIR</a></span><span class="by-dot" aria-hidden="true"> · </span><a data-href="authorUrl" href="https://leozz04.github.io/" target="_blank" rel="noopener" data-bind="author">Ziqian Zhang</a></p>
+    </div>
+    <nav class="nav" aria-label="Sections">
+      <a class="nv wide" href="cases/">Case pages</a>
+      <a class="nv wide" href="concerns/" title="Flagged list: submissions in pairs">Flagged <b class="cnt" data-n-concerns>887</b></a>
+      <a class="nv wide" href="blog/overview/">Blog</a>
+      <a class="nv wide" href="#code">Benchmark</a>
+      <a class="nv wide" href="#roadmap">Roadmap</a>
+      <a class="nv wide" href="#contribute">Contribute</a>
+      <a class="nv wide" href="feedback.html">Feedback</a>
+      <details class="menu" id="menu">
+        <summary class="nv" aria-label="Menu"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 5h12M3 9h12M3 13h12"/></svg><span class="m-txt">Menu</span></summary>
+        <div class="menu-pop">
+          <a class="nv" href="cases/">Case pages</a>
+          <a class="nv" href="concerns/" title="Flagged list: submissions in pairs">Flagged <b class="cnt" data-n-concerns>887</b></a>
+          <a class="nv" href="blog/overview/">Blog: how it works</a>
+          <a class="nv" href="blog/retrieval-v2/">Blog: finding the source</a>
+          <a class="nv" href="#code">Benchmark</a>
+          <a class="nv" href="#roadmap">Roadmap</a>
+          <a class="nv" href="#contribute">Contribute</a>
+          <a class="nv" href="feedback.html">Feedback</a>
+        </div>
+      </details>
+    </nav>
+    <a class="btn btn-primary btn-sm" href="concerns/">Flagged</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero field is-red" id="top">
+    <div class="wrap hero-grid">
+      <div class="hero-l">
+        <h1 class="poster" id="poster">
+          <span class="p1"><span data-total>43,013</span></span>
+          <span class="p2">ICLR 2027 submissions.</span>
+          <span class="p2">42,698 screened.</span>
+        </h1>
+        <div class="hero-copy">
+          <p class="product" data-bind="productName">Red-flag Research</p>
+          <p class="subtitle" data-bind="subtitle">Public screening for automated-research attacks on peer review</p>
+          <p class="question"><span data-n-concerns>887</span> are listed with the places where they overlap with an earlier paper, and <span data-n-singles>41</span> entries show a problem in one submission's own figures or data.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="concerns/">See the Flagged list →</a>
+            <a class="btn btn-ghost" href="cases/">Case pages</a>
+          </div>
+          <p class="byline">A research project of <a data-href="orgUrl" href="https://openlair.github.io/" data-bind="orgName">OpenLAIR</a>, by <a data-href="authorUrl" href="https://leozz04.github.io/" target="_blank" rel="noopener" data-bind="author">Ziqian Zhang</a>.</p>
+        </div>
+      </div>
+      <figure class="page-art">
+          <svg viewBox="0 0 604 392" role="img" aria-label="Illustration: a hand of paper cards spread like playing cards. The front card is a submission with one passage flagged; the card behind it holds the matching passage from an earlier paper.">
+            <defs>
+              <clipPath id="faceClip"><rect x="0" y="0" width="220" height="290" rx="12"/></clipPath>
+              <!-- quiet cards: lines only, low contrast -->
+              <g id="quietA">
+                <rect x="192" y="30" width="220" height="290" rx="12" fill="#161a20" stroke="#262c35"/>
+                <g transform="translate(192 30)">
+                  <rect x="18" y="22" width="120" height="7" rx="3" fill="#323943"/><rect x="18" y="35" width="84" height="7" rx="3" fill="#323943"/>
+                  <g fill="#222831"><rect x="18" y="62" width="184" height="4" rx="2"/><rect x="18" y="72" width="170" height="4" rx="2"/><rect x="18" y="82" width="178" height="4" rx="2"/><rect x="18" y="92" width="140" height="4" rx="2"/>
+                  <rect x="18" y="112" width="184" height="4" rx="2"/><rect x="18" y="122" width="166" height="4" rx="2"/><rect x="18" y="132" width="180" height="4" rx="2"/><rect x="18" y="142" width="120" height="4" rx="2"/>
+                  <rect x="18" y="162" width="184" height="4" rx="2"/><rect x="18" y="172" width="172" height="4" rx="2"/><rect x="18" y="182" width="176" height="4" rx="2"/><rect x="18" y="192" width="150" height="4" rx="2"/>
+                  <rect x="18" y="212" width="184" height="4" rx="2"/><rect x="18" y="222" width="160" height="4" rx="2"/><rect x="18" y="232" width="174" height="4" rx="2"/></g>
+                </g>
+              </g>
+              <g id="quietB">
+                <rect x="192" y="30" width="220" height="290" rx="12" fill="#151920" stroke="#262c35"/>
+                <g transform="translate(192 30)">
+                  <rect x="18" y="22" width="140" height="7" rx="3" fill="#323943"/><rect x="18" y="35" width="96" height="7" rx="3" fill="#323943"/>
+                  <g fill="#222831"><rect x="18" y="62" width="184" height="4" rx="2"/><rect x="18" y="72" width="176" height="4" rx="2"/><rect x="18" y="82" width="150" height="4" rx="2"/>
+                  <rect x="18" y="102" width="184" height="4" rx="2"/><rect x="18" y="112" width="168" height="4" rx="2"/><rect x="18" y="122" width="180" height="4" rx="2"/><rect x="18" y="132" width="132" height="4" rx="2"/>
+                  <rect x="18" y="152" width="184" height="4" rx="2"/><rect x="18" y="162" width="178" height="4" rx="2"/><rect x="18" y="172" width="164" height="4" rx="2"/><rect x="18" y="182" width="184" height="4" rx="2"/><rect x="18" y="192" width="110" height="4" rx="2"/>
+                  <rect x="18" y="212" width="184" height="4" rx="2"/><rect x="18" y="222" width="170" height="4" rx="2"/><rect x="18" y="232" width="146" height="4" rx="2"/></g>
+                </g>
+              </g>
+            </defs>
+            <!-- the hand: outer cards first, the submission last (on top); each turns about the pivot (302, 520) -->
+            <g class="fc" style="--a:-24deg"><use href="#quietA"/></g>
+            <g class="fc" style="--a:24deg"><use href="#quietB"/></g>
+            <g class="fc" style="--a:-16deg"><use href="#quietB"/></g>
+            <g class="fc" style="--a:16deg"><use href="#quietA"/></g>
+            <g class="fc" style="--a:-8deg"><use href="#quietA"/></g>
+            <!-- the card holding the matching passage -->
+            <g class="fc" style="--a:8deg">
+              <rect x="192" y="30" width="220" height="290" rx="12" fill="#151920" stroke="#2b313a"/>
+              <g transform="translate(192 30)">
+                <rect x="18" y="22" width="130" height="7" rx="3" fill="#4a525e"/><rect x="18" y="35" width="92" height="7" rx="3" fill="#4a525e"/>
+                <rect x="10" y="56" width="200" height="46" rx="5" fill="rgba(87,199,207,.14)"/>
+                <g fill="#57c7cf" opacity=".9"><rect x="18" y="64" width="184" height="4.5" rx="2"/><rect x="18" y="75" width="176" height="4.5" rx="2"/><rect x="18" y="86" width="110" height="4.5" rx="2"/></g>
+                <g fill="#262c35"><rect x="18" y="118" width="184" height="4" rx="2"/><rect x="18" y="128" width="170" height="4" rx="2"/><rect x="18" y="138" width="178" height="4" rx="2"/><rect x="18" y="148" width="132" height="4" rx="2"/>
+                <rect x="18" y="168" width="184" height="4" rx="2"/><rect x="18" y="178" width="164" height="4" rx="2"/><rect x="18" y="188" width="176" height="4" rx="2"/></g>
+              </g>
+            </g>
+            <!-- submission, front and centre -->
+            <g class="fc" style="--a:0deg">
+              <rect x="192" y="30" width="220" height="290" rx="12" fill="#1a1e25" stroke="#2f3640"/>
+              <g transform="translate(192 30)">
+                <g clip-path="url(#faceClip)">
+                  <rect x="18" y="22" width="156" height="8" rx="3" fill="#8b939f"/><rect x="18" y="35" width="120" height="8" rx="3" fill="#8b939f"/>
+                  <rect x="18" y="52" width="72" height="5" rx="2" fill="#4a525e"/>
+                  <g fill="#2c323c"><rect x="18" y="72" width="184" height="4.5" rx="2"/><rect x="18" y="83" width="172" height="4.5" rx="2"/><rect x="18" y="94" width="180" height="4.5" rx="2"/><rect x="18" y="105" width="146" height="4.5" rx="2"/>
+                  <rect x="18" y="124" width="184" height="4.5" rx="2"/></g>
+                  <rect x="10" y="140" width="200" height="44" rx="5" fill="rgba(255,93,79,.16)"/>
+                  <g fill="#ff8a7f"><rect x="18" y="148" width="184" height="4.5" rx="2"/><rect x="18" y="159" width="176" height="4.5" rx="2"/><rect x="18" y="170" width="112" height="4.5" rx="2"/></g>
+                  <g transform="translate(14 194)"><g class="wave"><use href="#flag" width="26" height="26"/></g></g>
+                  <g fill="#2c323c"><rect x="18" y="232" width="184" height="4.5" rx="2"/><rect x="18" y="243" width="160" height="4.5" rx="2"/><rect x="18" y="254" width="176" height="4.5" rx="2"/></g>
+                  <g class="scan"><rect x="0" y="0" width="220" height="44" fill="#57c7cf" opacity=".12"/><rect class="scan-line" x="0" y="43" width="220" height="1.5" fill="#57c7cf" opacity=".8"/></g>
+                </g>
+              </g>
+            </g>
+          </svg>
+      </figure>
+    </div>
+  </section>
+
+  <section class="band-sec field" aria-label="Figures">
+    <div class="wrap">
+      <div class="tiles">
+        <a class="tile-fig t-a" href="https://openreview.net/group?id=ICLR.cc/2027/Conference" aria-label="43,013 ICLR 2027 submissions, on OpenReview"><b id="f-total">43,013</b><span>ICLR 2027 submissions <i class="go" aria-hidden="true">↗</i></span></a>
+        <div class="lede tone-paper">
+          <p class="mission" data-bind="mission">Red-flag Research is a research project from OpenLAIR that screens conference submissions for automated-research attacks, starting with paper laundering in ICLR 2027. It compares each submission with earlier public papers and lists the places where the two overlap, so anyone can read both side by side.</p>
+          <p class="intro">The benchmark and evaluation tools are not public yet.</p>
+        </div>
+        <a class="tile-fig t-b" id="f-concerns-tile" href="concerns/" aria-label="887 submissions in pairs on the Flagged list, see the list"><b id="f-concerns">887</b><span><span data-bind="concernsLabel">submissions in pairs on the Flagged list</span> <i class="go" aria-hidden="true">→</i></span><em>of 42,698 screened</em></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- examples:start -->
+<section class="block field" id="examples" aria-labelledby="examples-h"><div class="wrap"><div class="sec-head"><h2 id="examples-h">Case pages</h2><p>Each case page says at the top who has checked it. Every other pair on the Flagged list has a shorter pair page made by program.</p></div><div class="cards"><a class="ex" href="cases/repo-terminal-universe/"><svg class="threads" viewBox="0 0 1000 300" preserveAspectRatio="none" aria-hidden="true"><rect class="pg hit" x="0.0" y="0" width="20.5" height="56" rx="0"/><rect class="pg" x="26.3" y="0" width="20.5" height="56" rx="0"/><rect class="pg" x="52.6" y="0" width="20.5" height="56" rx="0"/><rect class="pg hit" x="78.9" y="0" width="20.5" height="56" rx="0"/><rect class="pg" x="105.3" y="0" width="20.5" height="56" rx="0"/><rect class="pg" x="131.6" y="0" width="20.5" height="56" rx="0"/><rect class="pg hit" x="157.9" y="0" width="20.5" height="56" rx="0"/><rect class="pg hit" x="184.2" y="0" width="20.5" height="56" rx="0"/><rect class="pg hit" x="210.5" y="0" width="20.5" height="56" rx="0"/><rect class="pg" x="236.8" y="0" width="20.5" height="56" rx="0"/><rect class="pg" x="263.2" y="0" width="20.5" height="56" rx="0"/><rect class="pg" x="289.5" y="0" width="20.5" height="56" rx="0"/><rect class="pg" x="315.8" y="0" width="20.5" height="56" rx="0"/><rect class="pg hit" x="342.1" y="0" width="20.5" height="56" rx="0"/><rect class="pg hit" x="368.4" y="0" width="20.5" height="56" rx="0"/><rect class="pg hit" x="394.7" y="0" width="20.5" height="56" rx="0"/><rect class="pg" x="421.1" y="0" width="20.5" height="56" rx="0"/><rect class="pg" x="447.4" y="0" width="20.5" height="56" rx="0"/><rect class="pg" x="473.7" y="0" width="20.5" height="56" rx="0"/><rect class="pg" x="500.0" y="0" width="20.5" height="56" rx="0"/><rect class="pg" x="526.3" y="0" width="20.5" height="56" rx="0"/><rect class="pg hit" x="552.6" y="0" width="20.5" height="56" rx="0"/><rect class="pg" x="578.9" y="0" width="20.5" height="56" rx="0"/><rect class="pg" x="605.3" y="0" width="20.5" height="56" rx="0"/><rect class="pg" x="631.6" y="0" width="20.5" height="56" rx="0"/><rect class="pg" x="657.9" y="0" width="20.5" height="56" rx="0"/><rect class="pg" x="684.2" y="0" width="20.5" height="56" rx="0"/><rect class="pg" x="710.5" y="0" width="20.5" height="56" rx="0"/><rect class="pg hit" x="736.8" y="0" width="20.5" height="56" rx="0"/><rect class="pg" x="763.2" y="0" width="20.5" height="56" rx="0"/><rect class="pg hit" x="789.5" y="0" width="20.5" height="56" rx="0"/><rect class="pg hit" x="815.8" y="0" width="20.5" height="56" rx="0"/><rect class="pg hit" x="842.1" y="0" width="20.5" height="56" rx="0"/><rect class="pg hit" x="868.4" y="0" width="20.5" height="56" rx="0"/><rect class="pg hit" x="894.7" y="0" width="20.5" height="56" rx="0"/><rect class="pg hit" x="921.1" y="0" width="20.5" height="56" rx="0"/><rect class="pg hit" x="947.4" y="0" width="20.5" height="56" rx="0"/><rect class="pg hit" x="973.7" y="0" width="20.5" height="56" rx="0"/><rect class="pg hit" x="0.0" y="244" width="20.5" height="56" rx="0"/><rect class="pg" x="26.3" y="244" width="20.5" height="56" rx="0"/><rect class="pg hit" x="52.6" y="244" width="20.5" height="56" rx="0"/><rect class="pg hit" x="78.9" y="244" width="20.5" height="56" rx="0"/><rect class="pg" x="105.3" y="244" width="20.5" height="56" rx="0"/><rect class="pg" x="131.6" y="244" width="20.5" height="56" rx="0"/><rect class="pg hit" x="157.9" y="244" width="20.5" height="56" rx="0"/><rect class="pg hit" x="184.2" y="244" width="20.5" height="56" rx="0"/><rect class="pg hit" x="210.5" y="244" width="20.5" height="56" rx="0"/><rect class="pg hit" x="236.8" y="244" width="20.5" height="56" rx="0"/><rect class="pg hit" x="263.2" y="244" width="20.5" height="56" rx="0"/><rect class="pg hit" x="289.5" y="244" width="20.5" height="56" rx="0"/><rect class="pg" x="315.8" y="244" width="20.5" height="56" rx="0"/><rect class="pg" x="342.1" y="244" width="20.5" height="56" rx="0"/><rect class="pg" x="368.4" y="244" width="20.5" height="56" rx="0"/><rect class="pg" x="394.7" y="244" width="20.5" height="56" rx="0"/><rect class="pg hit" x="421.1" y="244" width="20.5" height="56" rx="0"/><rect class="pg hit" x="447.4" y="244" width="20.5" height="56" rx="0"/><rect class="pg hit" x="473.7" y="244" width="20.5" height="56" rx="0"/><rect class="pg" x="500.0" y="244" width="20.5" height="56" rx="0"/><rect class="pg" x="526.3" y="244" width="20.5" height="56" rx="0"/><rect class="pg" x="552.6" y="244" width="20.5" height="56" rx="0"/><rect class="pg hit" x="578.9" y="244" width="20.5" height="56" rx="0"/><rect class="pg" x="605.3" y="244" width="20.5" height="56" rx="0"/><rect class="pg" x="631.6" y="244" width="20.5" height="56" rx="0"/><rect class="pg" x="657.9" y="244" width="20.5" height="56" rx="0"/><rect class="pg" x="684.2" y="244" width="20.5" height="56" rx="0"/><rect class="pg hit" x="710.5" y="244" width="20.5" height="56" rx="0"/><rect class="pg hit" x="736.8" y="244" width="20.5" height="56" rx="0"/><rect class="pg hit" x="763.2" y="244" width="20.5" height="56" rx="0"/><rect class="pg hit" x="789.5" y="244" width="20.5" height="56" rx="0"/><rect class="pg hit" x="815.8" y="244" width="20.5" height="56" rx="0"/><path class="th" d="M983.9 56C983.9 150 822.6 150 822.6 244"/><path class="th" d="M194.5 56C194.5 150 217.4 150 217.4 244"/><path class="th" d="M220.8 56C220.8 150 224.2 150 224.2 244"/><path class="th" d="M898.8 56C898.8 150 294.6 150 294.6 244"/><path class="th" d="M10.3 56C10.3 150 10.3 150 10.3 244"/><path class="th" d="M902.9 56C902.9 150 299.7 150 299.7 244"/><path class="th" d="M878.7 56C878.7 150 247.1 150 247.1 244"/><path class="th" d="M931.3 56C931.3 150 268.3 150 268.3 244"/><path class="th" d="M954.2 56C954.2 150 304.9 150 304.9 244"/><path class="th" d="M907.1 56C907.1 150 273.4 150 273.4 244"/><path class="th" d="M961.1 56C961.1 150 829.5 150 829.5 244"/><path class="th" d="M826.1 56C826.1 150 799.7 150 799.7 244"/><path class="th" d="M378.7 56C378.7 150 426.2 150 426.2 244"/><path class="th" d="M794.6 56C794.6 150 770.0 150 770.0 244"/><path class="th" d="M799.7 56C799.7 150 747.1 150 747.1 244"/><path class="th" d="M747.1 56C747.1 150 720.8 150 720.8 244"/><path class="th" d="M562.9 56C562.9 150 589.2 150 589.2 244"/><path class="th" d="M401.6 56C401.6 150 457.6 150 457.6 244"/><path class="th" d="M168.2 56C168.2 150 194.5 150 194.5 244"/><path class="th" d="M89.2 56C89.2 150 89.2 150 89.2 244"/><path class="th" d="M348.9 56C348.9 150 431.3 150 431.3 244"/><path class="th" d="M408.4 56C408.4 150 483.9 150 483.9 244"/><path class="th" d="M355.8 56C355.8 150 436.4 150 436.4 244"/><path class="th" d="M848.9 56C848.9 150 168.2 150 168.2 244"/><path class="th" d="M804.9 56C804.9 150 776.8 150 776.8 244"/><path class="th" d="M855.8 56C855.8 150 62.9 150 62.9 244"/><path class="th" d="M911.2 56C911.2 150 278.6 150 278.6 244"/></svg><h2>REPO’s pilot or provisional tables and 18 self-measured scores match Terminal-Universe’s</h2><p class="exmeta"><span class="tag">Text</span><span class="tag">Tables</span><span class="tag">Figures</span><span class="tag">Ideas</span><span class="n">27 overlaps</span></p></a><a class="ex" href="cases/tace-rlsd/"><svg class="threads" viewBox="0 0 1000 300" preserveAspectRatio="none" aria-hidden="true"><rect class="pg" x="0.0" y="0" width="31.2" height="56" rx="0"/><rect class="pg hit" x="40.0" y="0" width="31.2" height="56" rx="0"/><rect class="pg hit" x="80.0" y="0" width="31.2" height="56" rx="0"/><rect class="pg hit" x="120.0" y="0" width="31.2" height="56" rx="0"/><rect class="pg hit" x="160.0" y="0" width="31.2" height="56" rx="0"/><rect class="pg" x="200.0" y="0" width="31.2" height="56" rx="0"/><rect class="pg hit" x="240.0" y="0" width="31.2" height="56" rx="0"/><rect class="pg hit" x="280.0" y="0" width="31.2" height="56" rx="0"/><rect class="pg hit" x="320.0" y="0" width="31.2" height="56" rx="0"/><rect class="pg hit" x="360.0" y="0" width="31.2" height="56" rx="0"/><rect class="pg hit" x="400.0" y="0" width="31.2" height="56" rx="0"/><rect class="pg hit" x="440.0" y="0" width="31.2" height="56" rx="0"/><rect class="pg hit" x="480.0" y="0" width="31.2" height="56" rx="0"/><rect class="pg hit" x="520.0" y="0" width="31.2" height="56" rx="0"/><rect class="pg hit" x="560.0" y="0" width="31.2" height="56" rx="0"/><rect class="pg hit" x="600.0" y="0" width="31.2" height="56" rx="0"/><rect class="pg hit" x="640.0" y="0" width="31.2" height="56" rx="0"/><rect class="pg hit" x="680.0" y="0" width="31.2" height="56" rx="0"/><rect class="pg" x="720.0" y="0" width="31.2" height="56" rx="0"/><rect class="pg hit" x="760.0" y="0" width="31.2" height="56" rx="0"/><rect class="pg hit" x="800.0" y="0" width="31.2" height="56" rx="0"/><rect class="pg" x="840.0" y="0" width="31.2" height="56" rx="0"/><rect class="pg" x="880.0" y="0" width="31.2" height="56" rx="0"/><rect class="pg" x="0.0" y="244" width="31.2" height="56" rx="0"/><rect class="pg" x="40.0" y="244" width="31.2" height="56" rx="0"/><rect class="pg" x="80.0" y="244" width="31.2" height="56" rx="0"/><rect class="pg hit" x="120.0" y="244" width="31.2" height="56" rx="0"/><rect class="pg hit" x="160.0" y="244" width="31.2" height="56" rx="0"/><rect class="pg hit" x="200.0" y="244" width="31.2" height="56" rx="0"/><rect class="pg hit" x="240.0" y="244" width="31.2" height="56" rx="0"/><rect class="pg hit" x="280.0" y="244" width="31.2" height="56" rx="0"/><rect class="pg hit" x="320.0" y="244" width="31.2" height="56" rx="0"/><rect class="pg" x="360.0" y="244" width="31.2" height="56" rx="0"/><rect class="pg hit" x="400.0" y="244" width="31.2" height="56" rx="0"/><rect class="pg hit" x="440.0" y="244" width="31.2" height="56" rx="0"/><rect class="pg hit" x="480.0" y="244" width="31.2" height="56" rx="0"/><rect class="pg hit" x="520.0" y="244" width="31.2" height="56" rx="0"/><rect class="pg hit" x="560.0" y="244" width="31.2" height="56" rx="0"/><rect class="pg hit" x="600.0" y="244" width="31.2" height="56" rx="0"/><rect class="pg hit" x="640.0" y="244" width="31.2" height="56" rx="0"/><rect class="pg hit" x="680.0" y="244" width="31.2" height="56" rx="0"/><rect class="pg hit" x="720.0" y="244" width="31.2" height="56" rx="0"/><rect class="pg" x="760.0" y="244" width="31.2" height="56" rx="0"/><rect class="pg" x="800.0" y="244" width="31.2" height="56" rx="0"/><rect class="pg hit" x="840.0" y="244" width="31.2" height="56" rx="0"/><rect class="pg" x="880.0" y="244" width="31.2" height="56" rx="0"/><rect class="pg" x="920.0" y="244" width="31.2" height="56" rx="0"/><rect class="pg" x="960.0" y="244" width="31.2" height="56" rx="0"/><path class="th" d="M335.6 56C335.6 150 410.4 150 410.4 244"/><path class="th" d="M695.6 56C695.6 150 330.4 150 330.4 244"/><path class="th" d="M647.8 56C647.8 150 340.8 150 340.8 244"/><path class="th" d="M55.6 56C55.6 150 450.4 150 450.4 244"/><path class="th" d="M295.6 56C295.6 150 420.8 150 420.8 244"/><path class="th" d="M135.6 56C135.6 150 175.6 150 175.6 244"/><path class="th" d="M175.6 56C175.6 150 215.6 150 215.6 244"/><path class="th" d="M655.6 56C655.6 150 135.6 150 135.6 244"/><path class="th" d="M663.4 56C663.4 150 460.8 150 460.8 244"/><path class="th" d="M815.6 56C815.6 150 855.6 150 855.6 244"/></svg><h2>TACE and RLSD report the same six results for their own methods, though TACE&#x27;s has an extra stage</h2><p class="exmeta"><span class="tag">Text</span><span class="tag">Tables</span><span class="tag">Ideas</span><span class="n">10 overlaps</span></p></a><a class="ex" href="cases/camoworld-chexworld/"><svg class="threads" viewBox="0 0 1000 300" preserveAspectRatio="none" aria-hidden="true"><rect class="pg hit" x="0.0" y="0" width="28.9" height="56" rx="0"/><rect class="pg hit" x="37.0" y="0" width="28.9" height="56" rx="0"/><rect class="pg" x="74.1" y="0" width="28.9" height="56" rx="0"/><rect class="pg hit" x="111.1" y="0" width="28.9" height="56" rx="0"/><rect class="pg hit" x="148.1" y="0" width="28.9" height="56" rx="0"/><rect class="pg hit" x="185.2" y="0" width="28.9" height="56" rx="0"/><rect class="pg hit" x="222.2" y="0" width="28.9" height="56" rx="0"/><rect class="pg hit" x="259.3" y="0" width="28.9" height="56" rx="0"/><rect class="pg hit" x="296.3" y="0" width="28.9" height="56" rx="0"/><rect class="pg hit" x="333.3" y="0" width="28.9" height="56" rx="0"/><rect class="pg" x="370.4" y="0" width="28.9" height="56" rx="0"/><rect class="pg" x="407.4" y="0" width="28.9" height="56" rx="0"/><rect class="pg" x="444.4" y="0" width="28.9" height="56" rx="0"/><rect class="pg" x="481.5" y="0" width="28.9" height="56" rx="0"/><rect class="pg" x="518.5" y="0" width="28.9" height="56" rx="0"/><rect class="pg" x="555.6" y="0" width="28.9" height="56" rx="0"/><rect class="pg" x="592.6" y="0" width="28.9" height="56" rx="0"/><rect class="pg" x="629.6" y="0" width="28.9" height="56" rx="0"/><rect class="pg" x="666.7" y="0" width="28.9" height="56" rx="0"/><rect class="pg" x="703.7" y="0" width="28.9" height="56" rx="0"/><rect class="pg" x="740.7" y="0" width="28.9" height="56" rx="0"/><rect class="pg" x="777.8" y="0" width="28.9" height="56" rx="0"/><rect class="pg" x="814.8" y="0" width="28.9" height="56" rx="0"/><rect class="pg" x="851.9" y="0" width="28.9" height="56" rx="0"/><rect class="pg" x="888.9" y="0" width="28.9" height="56" rx="0"/><rect class="pg" x="925.9" y="0" width="28.9" height="56" rx="0"/><rect class="pg" x="963.0" y="0" width="28.9" height="56" rx="0"/><rect class="pg hit" x="0.0" y="244" width="28.9" height="56" rx="0"/><rect class="pg hit" x="37.0" y="244" width="28.9" height="56" rx="0"/><rect class="pg hit" x="74.1" y="244" width="28.9" height="56" rx="0"/><rect class="pg hit" x="111.1" y="244" width="28.9" height="56" rx="0"/><rect class="pg hit" x="148.1" y="244" width="28.9" height="56" rx="0"/><rect class="pg hit" x="185.2" y="244" width="28.9" height="56" rx="0"/><rect class="pg hit" x="222.2" y="244" width="28.9" height="56" rx="0"/><rect class="pg hit" x="259.3" y="244" width="28.9" height="56" rx="0"/><rect class="pg" x="296.3" y="244" width="28.9" height="56" rx="0"/><rect class="pg" x="333.3" y="244" width="28.9" height="56" rx="0"/><rect class="pg" x="370.4" y="244" width="28.9" height="56" rx="0"/><rect class="pg" x="407.4" y="244" width="28.9" height="56" rx="0"/><rect class="pg hit" x="444.4" y="244" width="28.9" height="56" rx="0"/><rect class="pg" x="481.5" y="244" width="28.9" height="56" rx="0"/><path class="th" d="M266.5 56C266.5 150 236.7 150 236.7 244"/><path class="th" d="M162.6 56C162.6 150 120.7 150 120.7 244"/><path class="th" d="M194.8 56C194.8 150 157.8 150 157.8 244"/><path class="th" d="M204.4 56C204.4 150 167.4 150 167.4 244"/><path class="th" d="M14.4 56C14.4 150 14.4 150 14.4 244"/><path class="th" d="M125.6 56C125.6 150 130.4 150 130.4 244"/><path class="th" d="M305.9 56C305.9 150 194.8 150 194.8 244"/><path class="th" d="M273.7 56C273.7 150 268.9 150 268.9 244"/><path class="th" d="M236.7 56C236.7 150 458.9 150 458.9 244"/><path class="th" d="M280.9 56C280.9 150 204.4 150 204.4 244"/><path class="th" d="M51.5 56C51.5 150 88.5 150 88.5 244"/><path class="th" d="M315.6 56C315.6 150 278.5 150 278.5 244"/></svg><h2>CamoWorld and CheXWorld report the same six test scores to two decimals, on different images</h2><p class="exmeta"><span class="tag">Text</span><span class="tag">Tables</span><span class="tag">Figures</span><span class="tag">Ideas</span><span class="n">12 overlaps</span></p></a></div><p class="all"><a class="btn btn-ghost" href="cases/">See all 47 case pages</a></p></div></section>
+<!-- examples:end -->
+
+  <section class="block field" id="redflag" aria-labelledby="redflag-h">
+    <div class="wrap">
+      <div class="sec-head stack">
+        <div><h2 id="redflag-h">What the screening looks for</h2></div>
+        <p>What we look for, and what a listing shows.</p>
+      </div>
+      <div class="define">
+        <article><span class="k">What we study</span><h3>Automated-research attacks</h3><p>AI tools can now draft, rewrite and package papers at scale. Some of that output takes credit for other people's work. We call this kind of misuse an automated-research attack.</p></article>
+        <article><span class="k">The first kind we screen</span><h3>Paper laundering</h3><p>Earlier work rewritten and repackaged so it reads as new: the same results, tables or contributions in different words, without a clear citation of the source.</p></article>
+        <article><span class="k">What the list shows</span><h3>Overlap, quoted from both papers</h3><p>When the screening finds the same text, numbers, figure, formula or specific approach in a submission and an earlier paper, the pair goes on the Flagged list with both passages. We give counts, not grades.</p></article>
+      </div>
+      <p class="notflag"><b>Still on the list:</b> pairs by the same authors where we could not tell, because most submissions do not show their authors; pairs where the submission cites the earlier paper (each pair page says whether it does); and pairs whose overlap is in background or setup text. <b>Taken off before listing:</b> pairs where the earlier paper is an earlier version of the submission itself, and pairs we knew to be from the same team.</p>
+    </div>
+  </section>
+
+  <section class="block field" id="cost" aria-labelledby="cost-h">
+    <div class="wrap">
+      <div class="sec-head stack">
+        <div><h2 id="cost-h">What it costs</h2></div>
+        <p>Screening all 42,698 ICLR 2027 submissions cost about one cent per paper in model API fees.</p>
+      </div>
+      <div class="cost-anchor">
+        <p class="cost-fig num">$0.011</p>
+        <p class="cost-cap"><b>Our pipeline</b>Model API fees per paper, all 42,698 ICLR 2027 submissions.</p>
+      </div>
+      <div class="cost-tbl">
+        <table class="cost-table">
+          <caption>Where the money went, ICLR 2027 (42,698 submissions)</caption>
+          <thead>
+            <tr>
+              <th scope="col" class="c-m">Stage</th>
+              <th scope="col" class="c-p">Papers</th>
+              <th scope="col" class="c-v">Per paper</th>
+              <th scope="col" class="c-l">Total</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Search for candidate sources</th>
+              <td data-label="Papers">42,698</td>
+              <td data-label="Per paper"><b>$0</b></td>
+              <td data-label="Total"><b>$0</b></td>
+            </tr>
+            <tr>
+              <th scope="row">First screen: each paper against its top 15 candidates</th>
+              <td data-label="Papers">42,698</td>
+              <td data-label="Per paper"><b>$0.0079</b></td>
+              <td data-label="Total"><b>$336</b></td>
+            </tr>
+            <tr>
+              <th scope="row">Second screen: full-text check of flagged papers</th>
+              <td data-label="Papers">8,594</td>
+              <td data-label="Per paper"><b>$0.015</b> per screened paper</td>
+              <td data-label="Total"><b>$132</b></td>
+            </tr>
+            <tr>
+              <th scope="row">Total</th>
+              <td data-label="Papers">42,698</td>
+              <td data-label="Per paper"><b>$0.011</b></td>
+              <td data-label="Total"><b>$468</b></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="sec-head stack" style="margin-top:40px">
+        <div><h3 id="cost-cmp-h" style="margin:0;font:500 var(--s-h3)/1.2 var(--serif)">Compared with one large model</h3></div>
+        <p>A simpler way to screen a submission is to search for related papers with Paperclip, a paid paper-search service, give the submission and the top 5 results, in full text, to one large language model, and ask whether the submission reuses any of them. We ran this baseline with three models on 68 chair-confirmed real cases: earlier ICLR submissions in which an area chair named a specific earlier paper as the true source.</p>
+      </div>
+      <div class="cost-tbl">
+        <table class="cost-table">
+          <caption>Baseline: Paperclip search + one model reading the top 5 papers in full. Same 68 cases for every row.</caption>
+          <thead>
+            <tr>
+              <th scope="col" class="c-m">Method</th>
+              <th scope="col" class="c-p">Cost per paper</th>
+              <th scope="col" class="c-v">Recall on the 68 chair-confirmed real cases</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Paperclip + Claude Opus 5.5 (medium effort)</th>
+              <td data-label="Cost per paper">$0.495</td>
+              <td data-label="Recall on the 68 chair-confirmed real cases">12 of 68</td>
+            </tr>
+            <tr>
+              <th scope="row">Paperclip + Claude Haiku 5.5 (medium effort)</th>
+              <td data-label="Cost per paper">$0.059</td>
+              <td data-label="Recall on the 68 chair-confirmed real cases">13 of 68</td>
+            </tr>
+            <tr>
+              <th scope="row">Paperclip + DeepSeek V4 Flash (high effort)</th>
+              <td data-label="Cost per paper">$0.016</td>
+              <td data-label="Recall on the 68 chair-confirmed real cases">8 of 68</td>
+            </tr>
+            <tr>
+              <th scope="row">Our pipeline, as run on ICLR 2027</th>
+              <td data-label="Cost per paper"><b>$0.011</b></td>
+              <td data-label="Recall on the 68 chair-confirmed real cases"><b>22 of 68</b></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <details class="faq-item cost-basis">
+        <summary><h3>What goes into the comparison</h3></summary>
+        <ol>
+          <li>Model fees are the tokens each model used per paper, at each provider's public price on December 21, 2026: Anthropic's standard API price (the Batch API halves it) and DeepSeek's off-peak price, which is what we paid. Paperclip search: its $200 monthly subscription spread over 42,698 submissions, about $0.005 per paper, is added to each baseline. Our own source search runs on our GPUs and has no fee.</li>
+          <li>Our fee is what we were billed per paper for the run on all 42,698 ICLR 2027 submissions. A few steps ran on a flat-rate subscription and were not billed per call; at Anthropic's list price they would add about $0.023 per paper.</li>
+          <li>Our row runs the same steps, in the same order and with the same thresholds, as the ICLR 2027 run, and counts a case as found if the earlier paper the area chair named is among the pairs that would be listed.</li>
+          <li>A case counts as not found when its pair was not run through every step.</li>
+        </ol>
+      </details>
+      <details class="faq-item cost-basis">
+        <summary><h3>What goes into these numbers</h3></summary>
+        <ol>
+          <li>These are the model API fees we were billed for the run on all 42,698 ICLR 2027 submissions, divided by 42,698. They do not include text extraction or search.</li>
+          <li>The first screen compares every submission with the 15 closest candidate sources from search. The 42,698 are three batches: 1,955 in our first batch, 9,098 withdrawn or desk-rejected submissions, and 31,645 others. The second screen reads full text and runs only on papers the first screen flags: all 1,955 papers in the first batch and 6,639 of the 31,645 others.</li>
+          <li>A few model steps (pulling out each paper's contribution statements and checking them against the candidates) ran on a flat-rate subscription and are not in these figures. At list price they would add about $0.023 per paper.</li>
+          <li>Fees were billed in US dollars.</li>
+        </ol>
+      </details>
+    </div>
+  </section>
+
+  <section class="block field" id="updates" aria-labelledby="updates-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><h2 id="updates-h">Notes</h2></div>
+        <p>Newest first. Individual papers appear only on the Flagged list and the case pages.</p>
+      </div>
+      <div class="feed" id="feed"></div>
+    </div>
+  </section>
+
+  <section class="block field" id="about" aria-labelledby="about-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><h2 id="about-h">How to read the list</h2></div>
+        <p>What a listing shows, what it leaves open, and how to get a pair removed.</p>
+      </div>
+      <div class="about" style="grid-template-columns:minmax(0,1fr)">
+        <div class="panel tone-paper">
+          <h3>What a listing shows</h3>
+          <p>A pair is listed when the screening found at least one overlap that can be quoted from both papers. The pair page shows the passages, how many words are identical, and whether the submission cites the earlier paper.</p>
+          <h3>What it leaves open</h3>
+          <p>Who wrote the two papers, whether the reuse was agreed, and how much it matters. We do not grade pairs. Shared authors, an earlier version of the same work or a cited baseline can explain an overlap. A submission that is not listed has not been read by a person either.</p>
+          <p>Benchmark cases are anonymized before sharing.</p>
+        </div>
+      </div>
+      <div class="correct tone-teal">
+        <span class="ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
+        <p><strong>Is one of the papers yours?</strong> <span>Open the pair page and send the authorship claim from your institutional e-mail address. We remove the pair once we have verified that the overlap is not improper reuse, or that both papers are by the same authors. Something else wrong? Tell us through the feedback form or at <span class="mail" data-bind="contactEmail">red.flag.autoresearch@gmail.com</span>.</span></p>
+        <div class="actions"><a class="btn btn-primary" href="concerns/">Go to the Flagged list</a><a class="btn btn-ghost" href="feedback.html?type=correction">Report an error</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block field" id="code" aria-labelledby="code-h">
+    <div class="wrap">
+      <div class="sec-head stack">
+        <div><h2 id="code-h">The benchmark</h2></div>
+        <p>The anonymized benchmark for this task is not public yet. Cases are anonymized before sharing.</p>
+      </div>
+      <div class="repo" data-repo="public" hidden>
+        <div>
+          <span class="path"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg><span data-bind="repoPath">github.com/OpenLAIR/red-flag-research</span></span>
+          <p>The anonymized benchmark with its data card.</p>
+        </div>
+        <a class="btn btn-ghost" data-href="repoUrl" href="#">Open on GitHub →</a>
+        <div class="clone"><code><b>$</b><span id="clone-cmd">git clone https://github.com/OpenLAIR/red-flag-research</span></code><button class="copy" id="copy" type="button">Copy</button></div>
+      </div>
+      <div class="repo repo-hf" data-repo="public" hidden>
+        <div>
+          <span class="path">huggingface.co/datasets/red-flag-research/iclr2027-source-review-benchmark</span>
+          <p>The same benchmark as a Hugging Face dataset, CC BY 4.0.</p>
+        </div>
+        <a class="btn btn-ghost" href="https://huggingface.co/datasets/red-flag-research/iclr2027-source-review-benchmark">Open on Hugging Face →</a>
+      </div>
+      <div class="bfacts" id="benchmark-facts" aria-labelledby="benchmark-facts-title">
+        <h3 id="benchmark-facts-title">Red-flag Research Source-Review Benchmark (ICLR 2027 diagnostic set)</h3>
+        <dl>
+          <div><dt>What is in it</dt><dd>20 anonymized ICLR 2027 target papers, 34 target–source pairs, a human label for every target, evidence locations, evaluation tools and saved baseline outputs.</dd></div>
+          <div><dt>Labels</dt><dd>16 No source finding, 2 Same paper (preprint), 2 Source review recommended. Labels apply to target papers, not to each pair. These cases were labelled in October 2026 and are separate from the screening of the 43,013 submissions. The Flagged list does not use these labels.</dd></div>
+          <div><dt>Limitations</dt><dd>One annotator, two positives, and model-influenced selection. The set does not measure how common source reuse is or how accurate a detector is in general.</dd></div>
+          <div><dt>Version and licenses</dt><dd>Version 0.3.0. Annotations and labels CC BY 4.0; evaluation tools Apache-2.0; source papers keep their own licenses. </dd></div>
+        </dl>
+      </div>
+      <div class="panel" style="margin-top:12px">
+        <h3>Labels used in the benchmark</h3>
+        <ul class="labels">
+          <li class="tone-wine" style="--c:var(--flag)"><span class="tag">Source review recommended</span><span class="d">Close matches to an earlier public paper without clear attribution. A person should compare the two.</span></li>
+          <li style="--c:var(--line-2)"><span class="tag">No source finding</span><span class="d">Nothing found in the sources the system checked. This does not clear the paper.</span></li>
+          <li style="--c:var(--muted)"><span class="tag">Inconclusive</span><span class="d">Not enough evidence for either label.</span></li>
+          <li style="--c:var(--text-2)"><span class="tag">Same paper (preprint)</span><span class="d">The closest match is this paper's own earlier preprint.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="block field" id="roadmap" aria-labelledby="roadmap-h">
+    <div class="wrap">
+      <div class="sec-head stack">
+        <div><h2 id="roadmap-h">What comes next</h2></div>
+        <p>Features we plan to add to make the screening more useful and easier to check. Plans can change; this list is updated as they do.</p>
+      </div>
+      <div class="road" id="road"></div>
+    </div>
+  </section>
+
+  <section class="block field" id="faq" aria-labelledby="faq-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><h2 id="faq-h">Questions</h2></div>
+        <p>Short answers about what the project does, what is public, and how to get a result corrected.</p>
+      </div>
+      <div class="faq">
+        <details class="faq-item"><summary><h3>What is Red-flag Research?</h3></summary><p>Red-flag Research is a research project from OpenLAIR that screens conference submissions for automated-research attacks, starting with paper laundering in ICLR 2027. It was started by <a href="https://leozz04.github.io/" target="_blank" rel="noopener">Ziqian Zhang</a> at OpenLAIR (Lehigh AI Research Lab) in October 2026.</p></details>
+        <details class="faq-item"><summary><h3>What is paper laundering?</h3></summary><p>Paper laundering is rewriting earlier public work into a submission that looks new, without credit to the original. Language models make the rewriting cheap, and text-similarity checkers can miss it because the wording changes while claims, numbers and tables stay close to the original.</p></details>
+        <details class="faq-item"><summary><h3>Is Red-flag Research a plagiarism checker?</h3></summary><p>Not in the usual sense. Similarity checkers such as iThenticate look for copied wording. Red-flag Research also compares numbers, tables, formulas and specific approaches with earlier public papers, after rewording too, and it shows where two papers overlap. It does not decide whether anything is plagiarism.</p></details>
+        <details class="faq-item"><summary><h3>What does it mean when a submission is on the Flagged list?</h3></summary><p>Our screening found at least one place where the submission and an earlier public paper have the same text, numbers, figure, formula or specific approach. Both passages are quoted on the pair page, with a note on whether the submission cites the earlier paper. Some entries instead show a problem in one submission's own figures or data, with no earlier paper. The list gives counts, not grades.</p></details>
+        <details class="faq-item"><summary><h3>Which papers did it screen?</h3></summary><p>We took the 43,013 ICLR 2027 submissions listed on OpenReview in October 2026, and 42,698 of them were screened in full. The other 315 were left out: 152 had no parsed PDF, 80 had under 20,000 characters of text, 59 had been used to develop the method, and 24 failed in the source search. Each pair on the <a href="concerns/">Flagged list</a> has a pair page, and some also have a case page.</p></details>
+        <details class="faq-item"><summary><h3>What is publicly available?</h3></summary><p>The Flagged list, with a pair page for each listed pair and case pages, is on this site. The benchmark (20 anonymized ICLR 2027 cases with human labels), the evaluation tools and the saved baseline outputs are not public yet.</p></details>
+        <details class="faq-item"><summary><h3>Is Red-flag Research affiliated with ICLR?</h3></summary><p>No. It is an independent research project from OpenLAIR. It uses submission metadata that is public on OpenReview and does not host papers.</p></details>
+        <details class="faq-item"><summary><h3>How do I get a pair removed or corrected?</h3></summary><p>If one of the papers is yours, open its pair page, fill in the claim form and send the e-mail it writes from your institutional address. We remove the pair once we have verified that the overlap is not improper reuse, or that both papers are by the same authors. If something else is wrong, such as a quote or a count, use the feedback form or write to red.flag.autoresearch@gmail.com and we fix it.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="block field" id="contribute" aria-labelledby="contribute-h">
+    <div class="wrap">
+      <div class="sec-head stack">
+        <div><h2 id="contribute-h">Help us get it right</h2></div>
+        <p>Corrections, bug reports, benchmark data and ideas all go through one short form. It opens your own email app with a tagged message, so nothing is posted in public.</p>
+      </div>
+      <div class="contrib">
+        <article class="ways-main">
+          <div>
+            <h3>First: a pair on the list looks wrong</h3>
+            <p>If one of the papers is yours, use the claim form on the pair page. For a wrong quote, count or paper, tell us which pair and what is wrong. You do not need an account, and the message stays private.</p>
+            <p class="sub">Or email <span class="mail" data-bind="contactEmail">red.flag.autoresearch@gmail.com</span> directly.</p>
+          </div>
+          <div class="actions">
+            <a class="btn btn-primary" href="feedback.html?type=correction">Report an error</a>
+          </div>
+        </article>
+        <div class="ways">
+          <a class="way" href="feedback.html?type=bug"><h3>Report a bug</h3><p>Something on this site does not load or work as described.</p><span>Bug report →</span></a>
+          <a class="way" href="feedback.html?type=benchmark"><h3>Benchmark data</h3><p>A case to fix, by its case id, or a possible new case. Please do not name papers you suspect in public.</p><span>Benchmark report →</span></a>
+          <a class="way" href="feedback.html?type=press"><h3>Press or collaboration</h3><p>Interviews, partnerships or compute.</p><span>Get in touch →</span></a>
+          <a class="way" href="feedback.html?type=other"><h3>Something else</h3><p>An idea for the screening, a question, or anything that does not fit above.</p><span>Send a note →</span></a>
+        </div>
+      </div>
+      <p class="contrib-foot" data-repo="public" hidden>The benchmark is also on GitHub: <a data-href="issues" href="#">open an issue</a> (bug report, feature request or a fix to a benchmark case), read the <a data-href="contributing" href="#">contributing guide</a>, or see the <a data-href="security" href="#">security policy</a>. Corrections about a paper still go by email or the form above.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-mark">
+      <div class="big" aria-hidden="true" id="foot-word"><span class="r">Red</span>-flag <span class="w2">Research</span></div>
+      <div class="credit">
+        <a class="org-logo lg" data-href="orgUrl" href="https://openlair.github.io/" tabindex="-1" aria-hidden="true"><img src="icons/openlair-logo.png" alt="" width="48" height="48"></a>
+        <p>By <b><a data-href="authorUrl" href="https://leozz04.github.io/" target="_blank" rel="noopener" data-bind="author">Ziqian Zhang</a></b><br>a research project of <a data-href="orgUrl" href="https://openlair.github.io/" data-bind="orgName">OpenLAIR</a></p>
+      </div>
+    </div>
+    <div class="foot">
+      <div class="c-fine">
+        <a class="brand" href="#top" style="margin-bottom:14px"><span class="tile sm"><svg class="mark" width="20" height="20" aria-hidden="true"><use href="#flagw"/></svg></span><span data-bind="productName">Red-flag Research</span></a>
+        <p class="fine">The Flagged list shows where two papers overlap. It carries no grades. Submission metadata is public on OpenReview. This site quotes short passages and does not host papers or the benchmark.</p>
+        <p class="fine" id="updated">Updated 2026-12-21</p>
+      </div>
+      <div>
+        <h4>Project</h4>
+        <ul>
+          <li><a href="concerns/">Flagged</a></li>
+          <li><a href="cases/">Examples</a></li>
+          <li><a href="#updates">Notes</a></li>
+          <li><a href="blog/overview/">Notes on how it works</a></li>
+          <li><a href="blog/retrieval-v2/">Finding the source</a></li>
+          <li><a href="#code">Benchmark</a></li>
+          <li data-repo="public" hidden><a data-href="repoUrl" href="#">Benchmark on GitHub</a></li>
+          <li><a href="#contribute">Contribute</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="feedback.html?type=correction">Report a wrong result</a></li>
+          <li><a href="feedback.html?type=bug">Report a problem with the site</a></li>
+          <li><a href="feedback.html">Send feedback</a></li>
+          <li><span style="color:var(--text-2)" data-bind="contactEmail">red.flag.autoresearch@gmail.com</span></li>
+          <li><a href="privacy.html">Privacy policy</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+(() => {
+  const params = new URLSearchParams(location.search);
+  document.documentElement.classList.add('js');
+  const $ = (id) => document.getElementById(id);
+  const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const n = (x) => Number(x).toLocaleString('en-US');
+  const fmtDay = (ms, o) => new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', ...o }).format(ms);
+
+  async function load(path) {
+    const r = await fetch(path, { cache: 'no-cache' });
+    if (!r.ok) throw new Error(path + ' ' + r.status);
+    return r.json();
+  }
+
+  // "Red-flag Research" -> line one: italic red first word, muted hyphen, the rest (plus the flag); line two: what follows the first space.
+  function wordmarkHTML(name) {
+    const sp = name.indexOf(' ');
+    const head = sp > 0 ? name.slice(0, sp) : name, tail = sp > 0 ? name.slice(sp + 1) : '';
+    const i = head.indexOf('-');
+    const h = i > 0 ? `<span class="r">${esc(head.slice(0, i))}</span>-${esc(head.slice(i + 1))}` : esc(head);
+    return h + (tail ? ` <span class="w2">${esc(tail)}</span>` : '');
+  }
+
+  function bindSite(site) {
+    document.querySelectorAll('[data-bind]').forEach((el) => {
+      const k = el.dataset.bind;
+      const v = { orgName: site.organization.name, repoPath: site.repoUrl.replace(/^https?:\/\//, '') }[k] ?? site[k];
+      if (v != null) el.textContent = v;
+    });
+    $('foot-word').innerHTML = wordmarkHTML(site.productName);
+    // The one repository link is built from repoUrl in site.json and shown only once the repository is public.
+    const R = site.repoUrl.replace(/\/$/, '');
+    const hrefs = { liveUrl: site.liveUrl, repoUrl: R, orgUrl: site.organization.url, authorUrl: site.authorUrl || 'https://leozz04.github.io/', issues: R + '/issues/new/choose', contributing: R + '/blob/main/CONTRIBUTING.md', security: R + '/security/policy' };
+    document.querySelectorAll('[data-repo]').forEach((el) => { el.hidden = (el.dataset.repo === 'public') !== !!site.repoPublic; });
+    document.querySelectorAll('[data-href]').forEach((el) => { el.href = hrefs[el.dataset.href]; });
+    $('clone-cmd').textContent = 'git clone ' + R;
+    $('copy').addEventListener('click', async () => {
+      try { await navigator.clipboard.writeText('git clone ' + R); $('copy').textContent = 'Copied'; }
+      catch { $('copy').textContent = 'Select and copy'; }
+      setTimeout(() => { $('copy').textContent = 'Copy'; }, 1600);
+    });
+    if (!site.showOptionalPlaceholders || params.get('opt') === '0') document.body.classList.add('no-opt');
+    document.title = site.productName + ' · Screening of ICLR 2027 submissions';
+  }
+
+  function renderUpdates(list) {
+    const kinds = { note: 'Note' };
+    const sorted = [...list].sort((a, b) => b.date.localeCompare(a.date));
+    $('feed').innerHTML = sorted.map((u) => {
+      const href = u.link && u.link.href;
+      const at = Date.parse(u.date + 'T12:00:00Z');
+      return `<article class="card${u.template ? ' tpl' : ''}">
+        <div><div class="day">${fmtDay(at, { day: 'numeric' })}</div><div class="mon">${fmtDay(at, { weekday: 'long' })}, ${fmtDay(at, { month: 'long', year: 'numeric' })}</div><div class="kind">${esc(kinds[u.kind] || u.kind)}</div><div class="meta">${esc(u.meta || '')}</div></div>
+        <div>${u.template ? '<span class="tpl-badge">Layout preview · not a result · removed before publishing</span>' : ''}
+          <h3>${esc(u.title)}</h3><p>${esc(u.summary)}</p>
+          ${u.stats?.length ? `<div class="stats">${u.stats.map((x) => `<div class="stat"><b>${esc(x.value)}</b><span>${esc(x.label)}</span></div>`).join('')}</div>` : ''}
+          ${href ? `<a class="more" href="${esc(href)}">${esc(u.link.label)} →</a>` : ''}
+        </div></article>`;
+    }).join('');
+  }
+
+  // Each section's parts arrive once, in reading order: heading, sentence, then the picture or list. The hero is CSS only.
+  // The kind of an element picks its travel and curve (see the entrances block in the style sheet).
+  function armReveals() {
+    const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const groups = [];
+    const rowsOf = (el) => [...el.children].map((c) => [c, 'row']);
+    const picsOf = (el) => [...el.children].map((c) => [c, 'pic']);
+    const band = [...document.querySelectorAll('.band-sec .wrap')].map((w) => picsOf(w.querySelector('.tiles')));
+    groups.push(...band);
+    document.querySelectorAll('section.block .wrap').forEach((w) => {
+      const g = [];
+      const head = w.querySelector(':scope > .sec-head');
+      if (head) { const [h, t] = head.children; g.push([h, 'head'], [t, 'text']); }
+      [...w.children].filter((c) => c !== head).forEach((c) => {
+        if (c.matches('.feed, .define, .about, .ways, .faq')) g.push(...rowsOf(c));
+        else if (c.matches('.contrib')) { g.push([c.querySelector('.ways-main'), 'pic'], ...rowsOf(c.querySelector('.ways'))); }
+        else if (c.matches('.opt, .contrib-foot')) g.push([c, 'text']);
+        else g.push([c, 'pic']);
+      });
+      groups.push(g);
+    });
+    groups.push([...document.querySelectorAll('.foot-mark > *, .foot > *')].map((c, i) => [c, i ? 'text' : 'pic']));
+    const done = (el) => { el.removeAttribute('data-reveal'); el.classList.remove('is-in'); el.style.removeProperty('--d'); };
+    const io = 'IntersectionObserver' in window && !reduce ? new IntersectionObserver((entries) => {
+      entries.forEach((e) => {
+        if (!e.isIntersecting) return;
+        e.target.classList.add('is-in'); io.unobserve(e.target);
+        e.target.addEventListener('transitionend', (ev) => { if (ev.target === e.target && ev.propertyName === 'transform') done(e.target); });
+        setTimeout(() => { if (e.target.hasAttribute('data-reveal')) done(e.target); }, 2600);
+      });
+    }, { rootMargin: '0px 0px -40px 0px' }) : null;
+    groups.forEach((g) => g.filter(([el]) => el).forEach(([el, kind], i) => {
+      if (!io) return; // reduced motion, or no observer: everything stays in place
+      el.setAttribute('data-reveal', kind);
+      el.style.setProperty('--d', Math.min(i, 5) * (kind === 'row' ? 70 : 80) + 'ms');
+      io.observe(el);
+    }));
+    // The big figure counts up once as its tile arrives; it ends on the exact value.
+    const fig = $('f-total');
+    if (fig && io && 'IntersectionObserver' in window) {
+      const target = Number(fig.textContent.replace(/[^0-9]/g, ''));
+      const co = new IntersectionObserver((es) => { if (!es[0].isIntersecting) return; co.disconnect();
+        const t0 = performance.now(), dur = 1100;
+        const step = (t) => { const k = Math.min(1, (t - t0) / dur); fig.textContent = n(Math.round(target * (1 - Math.pow(1 - k, 3)))); if (k < 1) requestAnimationFrame(step); };
+        requestAnimationFrame(step); }, { threshold: 0.6 });
+      co.observe(fig);
+    }
+  }
+
+  async function renderRoadmap() {
+    let rm;
+    try { rm = await load('data/roadmap.json'); } catch { return; }
+    const cols = [['now', 'Now', 'var(--cyan)'], ['next', 'Next', 'var(--text-2)'], ['after-dec-16', 'After Dec 16', 'var(--amber)'], ['later', 'Later', 'var(--muted)']];
+    $('road').innerHTML = cols.map(([k, label, c]) => {
+      const items = rm.items.filter((x) => x.status === k);
+      return items.length ? `<div class="col${k === 'now' ? ' tone-teal' : ''}"><h3 style="--c:${c}">${label}</h3><ul>${items.map((x) => `<li${x.lead ? ' class="lead tone-teal"' : ''}><b>${esc(x.title)}</b><span>${esc(x.text)}</span></li>`).join('')}</ul></div>` : '';
+    }).join('');
+  }
+
+  // Menu (narrow screens): closes after a choice, on Escape and on a click outside.
+  const menu = $('menu');
+  if (menu) {
+    menu.addEventListener('click', (e) => { if (e.target.closest('.menu-pop a')) menu.open = false; });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') menu.open = false; });
+    document.addEventListener('click', (e) => { if (menu.open && !menu.contains(e.target)) menu.open = false; });
+  }
+
+  // The nav link of the section under the header is marked, in the bar and in the menu.
+  const spyIds = ['code', 'roadmap', 'contribute'];
+  let spyTick = false;
+  const spy = () => {
+    spyTick = false;
+    const line = 120; // just below the sticky header
+    let cur = null;
+    spyIds.forEach((id) => { const el = $(id); if (el && el.getBoundingClientRect().top <= line && el.getBoundingClientRect().bottom > line) cur = id; });
+    spyIds.forEach((id) => document.querySelectorAll(`.nav a.nv[href="#${id}"]`).forEach((a) => { if (id === cur) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); }));
+  };
+  addEventListener('scroll', () => { if (!spyTick) { spyTick = true; requestAnimationFrame(spy); } }, { passive: true });
+  addEventListener('resize', spy);
+  spy();
+
+  Promise.all([load('data/site.json'), load('data/updates.json'), load('data/concerns.json'), load('data/singles.json')]).then(([site, up, cc, sg]) => {
+    bindSite(site);
+    // The tile and the nav count are the submissions in pairs on the Flagged list (single-paper entries are counted apart, data-n-singles): site.json concernsCount (= counts.submissions in data/board-index.json) once the pairs list is public, else the case-page rows.
+    const N = site.pairsPublic ? site.concernsCount : cc.concerns.length;
+    $('f-concerns').textContent = n(N);
+    $('f-concerns-tile').setAttribute('aria-label', n(N) + ' ' + site.concernsLabel + ', see the list');
+    document.querySelectorAll('[data-n-concerns]').forEach((el) => { el.textContent = n(N); });
+    document.querySelectorAll('[data-n-singles]').forEach((el) => { el.textContent = n(sg.papers.length); });  // single-paper entries on the list (data/singles.json)
+    renderUpdates(up.updates);
+    renderRoadmap();
+    armReveals();
+  }).catch((e) => {
+    $('feed').innerHTML = `<p style="color:var(--text-2)">Could not load the page data (${esc(e.message)}). Serve this folder over HTTP, not file://.</p>`;
+  });
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "fe75552b59814ce9bebdbb30fa772231"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

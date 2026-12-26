@@ -1,0 +1,21 @@
+name: Idea or question
+description: A suggestion, a question or anything else about the site.
+title: "[Other] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This ticket is public.** Please do not name papers or people here.
+        Reports about a paper go by e-mail so that no paper is discussed in public before we have checked it: https://red-flag-research.org/feedback.html?type=correction
+  - type: input
+    id: page
+    attributes:
+      label: Page
+      description: Optional. The path on the site, for example /concerns/ (no search words or ids).
+  - type: textarea
+    id: description
+    attributes:
+      label: Your idea or question
+    validations:
+      required: true

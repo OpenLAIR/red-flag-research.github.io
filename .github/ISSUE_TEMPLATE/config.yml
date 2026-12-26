@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: A pair or a case page is wrong
+    url: https://red-flag-research.org/feedback.html?type=correction
+    about: Reports about a paper go by e-mail, so that no paper is discussed in public before we have checked it.
+  - name: One of the two papers is mine
+    url: https://red-flag-research.org/concerns/
+    about: Find the pair on the Flagged list and use the authorship claim form on its page. We verify the claim and remove the pair.

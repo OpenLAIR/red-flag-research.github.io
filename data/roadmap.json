@@ -1,0 +1,27 @@
+{
+  "_comment": "Roadmap items. status: now | next | later. lead: true marks the headline plan of a column. Revised 2026-12-21 from the site wording review.",
+  "items": [
+    {
+      "status": "now",
+      "lead": true,
+      "title": "Author check on the Flagged list",
+      "text": "When ICLR shows the authors of a submission, we compare them with the authors of the earlier paper and take same-author pairs off the list."
+    },
+    {
+      "status": "next",
+      "lead": true,
+      "title": "More kinds of overlap",
+      "text": "Identical result numbers and reused figures, beyond text and ideas."
+    },
+    {
+      "status": "next",
+      "title": "A corrections log",
+      "text": "A public record of pairs removed or corrected."
+    },
+    {
+      "status": "later",
+      "title": "More venues",
+      "text": "Other conferences and journals after ICLR 2027."
+    }
+  ]
+}

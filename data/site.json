@@ -1,0 +1,23 @@
+{
+  "_comment": "repoUrl is the benchmark repository; links to it appear only when repoPublic is true. The site repo is linked only from feedback.html, for public tickets (GitHub Issues); the pipeline and internal repos are never linked. Feedback goes through feedback.html (templated mailto to contactEmail, or a prefilled GitHub issue for bugs and ideas).",
+  "productName": "Red-flag Research",
+  "subtitle": "Public screening for automated-research attacks on peer review",
+  "mission": "Red-flag Research is a research project from OpenLAIR that screens conference submissions for automated-research attacks, starting with paper laundering in ICLR 2027. It compares each submission with earlier public papers and lists the places where the two overlap, so anyone can read both side by side.",
+  "intro": "The benchmark and evaluation tools are not public yet.",
+  "author": "Ziqian Zhang",
+  "authorUrl": "https://leozz04.github.io/",
+  "organization": {
+    "name": "OpenLAIR",
+    "url": "https://openlair.github.io/"
+  },
+  "pairsPublic": true,
+  "concernsCount": 887,
+  "concernsLabel": "submissions in pairs on the Flagged list",
+  "repoUrl": "https://github.com/OpenLAIR/red-flag-research",
+  "contactEmail": "red.flag.autoresearch@gmail.com",
+  "showOptionalPlaceholders": false,
+  "privacyEffective": "2026-12-21",
+  "repoPublic": false,
+  "definition": "Red-flag Research is a research project from OpenLAIR that screens conference submissions for automated-research attacks, starting with paper laundering in ICLR 2027.",
+  "datasetUrl": "https://huggingface.co/datasets/red-flag-research/iclr2027-source-review-benchmark"
+}

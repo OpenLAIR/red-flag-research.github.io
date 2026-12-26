@@ -1,0 +1,45 @@
+{
+  "submission": null,
+  "sample": true,
+  "pairs": [
+    {
+      "pairId": "sample-1",
+      "passages": [
+        {
+          "id": "p1",
+          "kind": "identical text",
+          "words": 41,
+          "submission": {
+            "page": 3,
+            "section": "Sample section",
+            "quote": "Sample quote from the submission. Placeholder text only."
+          },
+          "source": {
+            "page": 2,
+            "section": "Sample section",
+            "quote": "Sample quote from the earlier paper. Placeholder text only."
+          },
+          "truncated": false
+        },
+        {
+          "id": "p2",
+          "kind": "table or figure",
+          "words": 0,
+          "submission": {
+            "page": 6,
+            "section": "Sample table",
+            "quote": "Sample table row. Placeholder text only."
+          },
+          "source": {
+            "page": 5,
+            "section": "Sample table",
+            "quote": "Sample table row. Placeholder text only."
+          },
+          "truncated": true
+        }
+      ],
+      "passagesShown": 2,
+      "passagesTotal": 6
+    }
+  ]
+}

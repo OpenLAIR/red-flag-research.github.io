@@ -1,0 +1,374 @@
+{
+ "_comment": "One row per single-paper case page for the Flagged list; made by Promotion/cases/_template/mk_singles.py.",
+ "papers": [
+  {
+   "slug": "agentfrontier-seed-curves",
+   "caseNo": 45,
+   "title": "AgentFrontier: Stabilizing Learning Frontiers in Reinforcement Learning for Active Reasoning Agents",
+   "submission": "XetdVGr0yh",
+   "summary": "AgentFrontier: the wiggle of the training curves in Figure 3 (p. 8) follows seeded numpy draws",
+   "points": 2,
+   "href": "cases/agentfrontier-seed-curves/"
+  },
+  {
+   "slug": "average-kernels",
+   "caseNo": 15,
+   "title": "Average Kernels are Better Kernels",
+   "submission": "avPQRMfNQS",
+   "summary": "Average Kernels: Figures 17 (specialist) and 18 (balanced), p. 24, show the same image",
+   "points": 1,
+   "href": "cases/average-kernels/"
+  },
+  {
+   "slug": "kar-mamba",
+   "caseNo": 32,
+   "title": "Bridging 2D Observations and Learned 3D Kinematics: Target-Space Anchoring and Refinement for 3D Human Pose Estimation",
+   "submission": "z9CFedUscN",
+   "summary": "KAR-Mamba: Figure 4's embedded image reads \"not measured B-C interactions\", not shown on the page",
+   "points": 1,
+   "href": "cases/kar-mamba/"
+  },
+  {
+   "slug": "castfsr",
+   "caseNo": 43,
+   "title": "CastFSR: A Fast–Slow–Reflect Agentic Reasoning Framework for Context-Aware Time Series Forecasting",
+   "submission": "bsIgbca5RA",
+   "summary": "CastFSR: the file behind Figure 6 says its \"w/o Context values\" were \"scaled proportionally\"",
+   "points": 1,
+   "href": "cases/castfsr/"
+  },
+  {
+   "slug": "causalmotion",
+   "caseNo": 41,
+   "title": "CausalMotion: Structured Physical Reasoning as Keyframe and Trajectory Guidance for Training-Free Video Generation",
+   "submission": "aKI9r8b0he",
+   "summary": "CausalMotion: the files behind Figure 14 say \"not measured original Full performance\"",
+   "points": 1,
+   "href": "cases/causalmotion/"
+  },
+  {
+   "slug": "cope-language-agents",
+   "caseNo": 14,
+   "title": "Co-Evolving Acting and Forecasting for Language Agents",
+   "submission": "cESlRJI2Yk",
+   "summary": "CoPE: the CoPE curve in Figure 3 (p. 9) matches the K=1 curve in Figure 6; text says K=2",
+   "points": 2,
+   "href": "cases/cope-language-agents/"
+  },
+  {
+   "slug": "compass-decentralized",
+   "caseNo": 22,
+   "title": "COMPASS: Decentralized Language Model Post-training",
+   "submission": "X0JPRoPtH9",
+   "summary": "COMPASS: Appendix C (p. 15) calls Table 2's added benchmark entries synthetic draft placeholders",
+   "points": 1,
+   "href": "cases/compass-decentralized/"
+  },
+  {
+   "slug": "crosspo",
+   "caseNo": 38,
+   "title": "CrossPO: Cross-Trajectory Policy Optimization for User-Centric Agents",
+   "submission": "1o1UKIUSG7",
+   "summary": "CrossPO: the file behind Figure 3 says \"Panel B uses edited synthetic data, not measured outcomes\"",
+   "points": 1,
+   "href": "cases/crosspo/"
+  },
+  {
+   "slug": "tsdetector",
+   "caseNo": 36,
+   "title": "Detecting Model Poisoning Attacks in Federated Learning via Joint Spatio-Temporal Inspection",
+   "submission": "TDVvy8Sg7d",
+   "summary": "TSDetector: the file behind Figure 2 says \"expected-result preview\" and \"not empirical evidence\"",
+   "points": 1,
+   "href": "cases/tsdetector/"
+  },
+  {
+   "slug": "secret-avllm",
+   "caseNo": 37,
+   "title": "Devils in Question Relay: Source-Conditioned Relay Steering to Mitigate Hallucinations in Audio-Visual Large Language Models",
+   "submission": "7FvpHpxyo6",
+   "summary": "SECRET: the files behind Figures 9, 10 and 6(a) say \"Synthetic\" and \"not empirical\"",
+   "points": 2,
+   "href": "cases/secret-avllm/"
+  },
+  {
+   "slug": "engrich",
+   "caseNo": 40,
+   "title": "EnGRICH: Enhancing Generative Reward Modeling with Critiques from Humans",
+   "submission": "YMoKcwIb8J",
+   "summary": "EnGRICH: files behind Figures 2 and 4 call both baselines \"placeholders\"; the text compares them",
+   "points": 3,
+   "href": "cases/engrich/"
+  },
+  {
+   "slug": "fathom-autoresearch",
+   "caseNo": 12,
+   "title": "Fathom-AutoResearch: Retrieval Beats Rediscovery, Resource-Aware Look-Ahead Planning for Autonomous Post-Training Agents",
+   "submission": "VQp3jlEBrM",
+   "summary": "Fathom-AutoResearch: Figure 2 plots 89.23% and 37.28%, Table 1 holds \"–\", abstract gain is \"+X.X\"",
+   "points": 3,
+   "href": "cases/fathom-autoresearch/"
+  },
+  {
+   "slug": "kSrpDNrCcZ",
+   "caseNo": null,
+   "title": "Formatting Instructions for ICLR 2027 Conference Submissions",
+   "submission": "kSrpDNrCcZ",
+   "summary": "7-page submission whose title is the unchanged template title and which has no reference list.",
+   "points": 2,
+   "href": ""
+  },
+  {
+   "slug": "gradients-know-best",
+   "caseNo": 21,
+   "title": "Gradients Know Best: Hallucination and Abstention Detection in LLMs",
+   "submission": "eE8gw2fx91",
+   "summary": "Gradients Know Best: Figures 3 (Correct) and 4 (Incorrect reference) show one image as panel (d)",
+   "points": 2,
+   "href": "cases/gradients-know-best/"
+  },
+  {
+   "slug": "deft",
+   "caseNo": 53,
+   "title": "Gradients Must Earn Their Influence: Unifying SFT with Generalized Entropic Objectives",
+   "submission": "rSiOpiyWXX",
+   "summary": "DEFT: Figure 2's Cayley line is at about 0.39 at p = 0 where Equation (11) gives 0",
+   "points": 2,
+   "href": "cases/deft/"
+  },
+  {
+   "slug": "leren",
+   "caseNo": 51,
+   "title": "Implicit Legendre Representation for Physics-Informed Neural Networks",
+   "submission": "B3rE5uFP90",
+   "summary": "LEREN: the Figure 4 file says two points were \"manually exchanged\" and one is \"hypothetical\"",
+   "points": 1,
+   "href": "cases/leren/"
+  },
+  {
+   "slug": "ystewy4vUW",
+   "caseNo": null,
+   "title": "Interpretable Policy Optimization Algorithms",
+   "submission": "ystewy4vUW",
+   "summary": "48-page submission whose reference section is empty.",
+   "points": 1,
+   "href": ""
+  },
+  {
+   "slug": "rcgp",
+   "caseNo": 39,
+   "title": "Learning Role-Context Graph Policies for Adaptive Multi-Agent Collaboration",
+   "submission": "jfq0Rcq97f",
+   "summary": "RCGP: figure files record an \"author-selected repeat\" and a \"+1 correct adjustment\"",
+   "points": 2,
+   "href": "cases/rcgp/"
+  },
+  {
+   "slug": "loce",
+   "caseNo": 16,
+   "title": "Loce: Locality-Aware Lossless Compression for Efficient LLM Inference",
+   "submission": "MUCcGzornM",
+   "summary": "Loce: Figure 2's embedded image says it is \"not evidence from an LLM\"; Figure 12's say \"Adjusted\"",
+   "points": 3,
+   "href": "cases/loce/"
+  },
+  {
+   "slug": "mcd-brats",
+   "caseNo": 24,
+   "title": "Manifold-Constrained Distillation for Missing-Modality Brain Tumor Segmentation",
+   "submission": "Iyf3G75YFJ",
+   "summary": "MCD: Table 1 (p. 7), BraTS 2018 TC: three rows are the RFnet row plus about 0.52, 1.08 and 1.91",
+   "points": 3,
+   "href": "cases/mcd-brats/"
+  },
+  {
+   "slug": "memorbit",
+   "caseNo": 13,
+   "title": "MemOrbit: Traceable Dual-Loop Memory Learning for Lifelong Agents",
+   "submission": "LkD8rlDSUB",
+   "summary": "MemOrbit: p. 8 calls Figure 3(a)'s ablation values illustrative; p. 7 states them as gains",
+   "points": 2,
+   "href": "cases/memorbit/"
+  },
+  {
+   "slug": "meridian-tsne",
+   "caseNo": 31,
+   "title": "MERIDIAN: Bridging Linguistic Heterogeneity in Federated Vision-Language Learning",
+   "submission": "7GkUpXkZQK",
+   "summary": "MERIDIAN: the Figure 4 t-SNE (p. 15) marker positions equal seed-42 random numbers plus offsets",
+   "points": 1,
+   "href": "cases/meridian-tsne/"
+  },
+  {
+   "slug": "moeatlas",
+   "caseNo": 42,
+   "title": "MoEAtlas: Orchestrating Communication in MoE Inference via Pre-Routing, Expert Placement and Migration",
+   "submission": "ZLsVILQZCN",
+   "summary": "MoEAtlas: the file behind Figure 4 says \"Hypothetical stream and outcomes\"",
+   "points": 2,
+   "href": "cases/moeatlas/"
+  },
+  {
+   "slug": "nowhere",
+   "caseNo": 49,
+   "title": "NOWHERE: Evidence-Space Protection for Geolocation Privacy",
+   "submission": "oyE0wlr3hr",
+   "summary": "NOWHERE: the file behind Figure 5 says its Clean curve is \"not measured in this experiment\"",
+   "points": 1,
+   "href": "cases/nowhere/"
+  },
+  {
+   "slug": "vae-color-alignment",
+   "caseNo": 20,
+   "title": "On Color Alignment in VAE Latent Spaces and Its Applications",
+   "submission": "5SlwaJln5M",
+   "summary": "VAE color alignment: Figures 7(a) (own AE) and 11(a) (pretrained VQ-f4) are one image",
+   "points": 1,
+   "href": "cases/vae-color-alignment/"
+  },
+  {
+   "slug": "preso",
+   "caseNo": 34,
+   "title": "PreSO: Privileged Representation Isolation for On-Policy Self-Distillation",
+   "submission": "1fzQJPPIsk",
+   "summary": "PreSO: the file behind Figure 7 says \"Synthetic data; not empirical measurements\"",
+   "points": 1,
+   "href": "cases/preso/"
+  },
+  {
+   "slug": "refcraft",
+   "caseNo": 35,
+   "title": "RefCraft: Benchmarking Visual-Reference-Conditioned Agentic Generation through Web Development",
+   "submission": "qpF9OmZ3Qq",
+   "summary": "RefCraft: the file behind Figure 7 says its +42.3 is \"illustrative\"; the text reports it as a result",
+   "points": 1,
+   "href": "cases/refcraft/"
+  },
+  {
+   "slug": "flexevo",
+   "caseNo": 56,
+   "title": "Robust Biomolecular Complex Design Across Protein Conformational Landscapes",
+   "submission": "oPkskKCc3H",
+   "summary": "FlexEvo: Table 3 is 0.88 to 0.91 times Table 2 in all 108 cells, not consistent with measurement",
+   "points": 4,
+   "href": "cases/flexevo/"
+  },
+  {
+   "slug": "safebridge",
+   "caseNo": 47,
+   "title": "Safe at One Loop, Risky at Another: Aligning Safety Across Recurrent Depths in Looped Language Models",
+   "submission": "EAhhvhCKgs",
+   "summary": "SafeBridge: files behind Figures 3 and 4 say SafeDPO and 2.6B SafeBridge results are \"not measured\"",
+   "points": 2,
+   "href": "cases/safebridge/"
+  },
+  {
+   "slug": "scenewise",
+   "caseNo": 33,
+   "title": "SceneWise: Learning a Decision-Consequence World Model for 3D Indoor Scene Generation",
+   "submission": "xKI2CbEsCU",
+   "summary": "SceneWise: the embedded file behind Figure 5 says \"Not measured per-attempt results\"",
+   "points": 1,
+   "href": "cases/scenewise/"
+  },
+  {
+   "slug": "skilladm",
+   "caseNo": 54,
+   "title": "SkillAdm: Rubric-Guided, Skill-Specific Admission for Online Test-Time Skill Learning",
+   "submission": "5FFW8Vr5S0",
+   "summary": "SkillAdm: files behind Figures 3, 4 and 6 label some series \"simulation\", \"forecasts\", \"Simulated\"",
+   "points": 3,
+   "href": "cases/skilladm/"
+  },
+  {
+   "slug": "smoothop-osr",
+   "caseNo": 18,
+   "title": "SmoothOperator: Enhancing Representations for Fine-grained Open-set Recognition via Modulated Label Smoothing",
+   "submission": "Z93kf7vwlV",
+   "summary": "SmoothOP: Figures 2 (SupCON) and 4 (SpHOR-Lite), p. 17, show the same Easy Split plot",
+   "points": 1,
+   "href": "cases/smoothop-osr/"
+  },
+  {
+   "slug": "sparse-wam",
+   "caseNo": 11,
+   "title": "Sparse-WAM: Decision-Aware Sparse Attention for Efficient World Action Models",
+   "submission": "uWsUyMqt1u",
+   "summary": "Sparse-WAM: speedup and latencies are XXX on pages 1 and 6; the PDF has no results table",
+   "points": 2,
+   "href": "cases/sparse-wam/"
+  },
+  {
+   "slug": "sth-brain",
+   "caseNo": 57,
+   "title": "STH-Brain: A Hierarchical Spatiotemporal Brain Time-Series Foundation Model",
+   "submission": "b7zAXKPh7W",
+   "summary": "STH-Brain: sorted baseline ACC means are evenly spaced in 7 tasks, not consistent with measurement",
+   "points": 2,
+   "href": "cases/sth-brain/"
+  },
+  {
+   "slug": "sti-opd-divergence",
+   "caseNo": 29,
+   "title": "Stochastic Teacher Intervention for Agentic On-Policy Distillation",
+   "submission": "jP1CaRJ03z",
+   "summary": "STI-OPD: the red Divergence curve in Figure 4 (p. 9) follows seed-7 random numbers",
+   "points": 1,
+   "href": "cases/sti-opd-divergence/"
+  },
+  {
+   "slug": "terminalevo",
+   "caseNo": 48,
+   "title": "TerminalEvo: Evolving Environments at the Capability Frontier of Terminal Agents",
+   "submission": "1q3Qd2E7zC",
+   "summary": "TerminalEvo: the files behind Figures 5 and 7 say \"NO MODEL RUNS\" and \"NOT EXPERIMENTAL RESULTS\"",
+   "points": 3,
+   "href": "cases/terminalevo/"
+  },
+  {
+   "slug": "touchscale",
+   "caseNo": 50,
+   "title": "TouchScale: 500 Hours of Human Vision and Touch for Visual-Tactile Learning",
+   "submission": "vRn4HkiKwW",
+   "summary": "TouchScale: the file behind Figure 3 says \"263.6 recorded + 240 planned hours\"",
+   "points": 1,
+   "href": "cases/touchscale/"
+  },
+  {
+   "slug": "escapeguard-tuhr",
+   "caseNo": 25,
+   "title": "Understanding and Mitigating Hallucination Escape in Tool-Using LLM Agents",
+   "submission": "9DiVGvAJki",
+   "summary": "EscapeGuard: the PALADIN and PRISMS rows of Table E.4 (p. 23) hold the same 12 values",
+   "points": 1,
+   "href": "cases/escapeguard-tuhr/"
+  },
+  {
+   "slug": "care-rlvr",
+   "caseNo": 19,
+   "title": "When Self-Belief Misleads: Active Label Acquisition for Reinforcement Learning with Verifiable Rewards",
+   "submission": "gTmAU56bNb",
+   "summary": "CARE: the Left panels of Figures 6 (math) and 8 (K&K), pp. 24–25, show the same curves",
+   "points": 1,
+   "href": "cases/care-rlvr/"
+  },
+  {
+   "slug": "jPe557Grzn",
+   "caseNo": null,
+   "title": "Where to Allocate Gaussians: Learning Semantic Allocation for 3D Occupancy Prediction",
+   "submission": "jPe557Grzn",
+   "summary": "Table 9 (p. 14): the SAGFormer row equals the GaussianFormer3D row + 1.3750986 x numpy default_rng(42).standard_normal(18) + 5.6121437; 17 of 18 cells agree at two decimals.",
+   "points": 2,
+   "href": ""
+  },
+  {
+   "slug": "poolevaluator",
+   "caseNo": 52,
+   "title": "Which Model Should Be Chosen? Joint Performance Estimation and Ranking of Black-Box Models on Unlabeled Data",
+   "submission": "2SXjmolnce",
+   "summary": "PoolEvaluator: the files behind Figures 1, 4, 5 and 6 say \"not measured\" or \"illustrative\"",
+   "points": 4,
+   "href": "cases/poolevaluator/"
+  }
+ ]
+}

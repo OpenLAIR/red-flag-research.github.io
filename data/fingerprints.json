@@ -1,0 +1,413 @@
+{
+ "registrySha256": "c967405deef1b3e0c872d94f9ef91afb5470967076935b15821c05fbe0f08c76",
+ "items": [
+  {
+   "slug": "fig-seed",
+   "name": "Plot noise matches a public random generator",
+   "family": "Figures",
+   "familyKey": "figures",
+   "recheck": "Open the PDF at {loc}; read the points of the named series from the vector drawing and compare their point-to-point jitter with the output of the named public random number generator and seed.",
+   "cases": []
+  },
+  {
+   "slug": "fig-curve",
+   "name": "Same curve under different labels",
+   "family": "Figures",
+   "familyKey": "figures",
+   "recheck": "Open the PDF at {loc}; read the points of the two named series from the vector drawing and check whether they are identical point by point although their labels differ.",
+   "cases": [
+    {
+     "slug": "cope-language-agents",
+     "submission": "cESlRJI2Yk",
+     "no": "Case #014",
+     "title": "CoPE: the CoPE curve in Figure 3 (p. 9) matches the K=1 curve in Figure 6; text says K=2",
+     "href": "../../cases/cope-language-agents/"
+    }
+   ]
+  },
+  {
+   "slug": "fig-img",
+   "name": "Same bitmap used twice under different labels",
+   "family": "Figures",
+   "familyKey": "figures",
+   "recheck": "Open the PDF at {loc}; view or extract the two places and check whether they are the same bitmap under different labels.",
+   "cases": [
+    {
+     "slug": "average-kernels",
+     "submission": "avPQRMfNQS",
+     "no": "Case #015",
+     "title": "Average Kernels: Figures 17 (specialist) and 18 (balanced), p. 24, show the same image",
+     "href": "../../cases/average-kernels/"
+    }
+   ]
+  },
+  {
+   "slug": "fig-pair",
+   "name": "Same curve as the earlier paper, relabelled",
+   "family": "Overlap between papers",
+   "familyKey": "overlap",
+   "recheck": "Open both PDFs; at {loc} read the points of the two series and check whether the later paper's series equals the earlier paper's series point by point while the labels differ.",
+   "cases": []
+  },
+  {
+   "slug": "fig-pairimg",
+   "name": "Same figure",
+   "family": "Overlap between papers",
+   "familyKey": "overlap",
+   "recheck": "Open both PDFs; at {loc} extract the two embedded images and compare them pixel by pixel.",
+   "cases": []
+  },
+  {
+   "slug": "fig-redraw",
+   "name": "Figure redrawn from the earlier paper",
+   "family": "Overlap between papers",
+   "familyKey": "overlap",
+   "recheck": "Open both PDFs; put the figure at {loc} next to the earlier paper's figure and compare layout, curves and caption wording.",
+   "cases": []
+  },
+  {
+   "slug": "hidden-a",
+   "name": "Hidden text in figure",
+   "family": "File traces",
+   "familyKey": "traces",
+   "recheck": "Open the PDF at {loc}; select all text on the page or extract the embedded image and read any text that the page does not display.",
+   "cases": [
+    {
+     "slug": "loce",
+     "submission": "MUCcGzornM",
+     "no": "Case #016",
+     "title": "Loce: Figure 2's embedded image says it is \"not evidence from an LLM\"; Figure 12's say \"Adjusted\"",
+     "href": "../../cases/loce/"
+    }
+   ]
+  },
+  {
+   "slug": "hidden-b",
+   "name": "Figure file name says placeholder or edited",
+   "family": "File traces",
+   "familyKey": "traces",
+   "recheck": "Open the PDF in a PDF library or a text editor and read the embedded image file name of the figure at {loc}; check whether that name appears in the visible text.",
+   "cases": []
+  },
+  {
+   "slug": "hidden-c",
+   "name": "Figure metadata says synthetic",
+   "family": "File traces",
+   "familyKey": "traces",
+   "recheck": "Extract the embedded image of the figure at {loc} from the PDF and read its metadata fields (title, subject, description) with a standard metadata tool.",
+   "cases": []
+  },
+  {
+   "slug": "hidden-e",
+   "name": "Figure bitmap partly cropped",
+   "family": "File traces",
+   "familyKey": "traces",
+   "recheck": "Open the PDF at {loc}; extract the embedded bitmap and compare it with what the page displays to see whether part of it is cropped out.",
+   "cases": []
+  },
+  {
+   "slug": "hidden-f",
+   "name": "Same embedded image placed with different model names",
+   "family": "File traces",
+   "familyKey": "traces",
+   "recheck": "Open the PDF at {loc}; find the places where the same embedded image is used and compare the labels shown at each place.",
+   "cases": []
+  },
+  {
+   "slug": "hidden-g",
+   "name": "Text laid over a figure differs from the figure",
+   "family": "File traces",
+   "familyKey": "traces",
+   "recheck": "Open the PDF at {loc}; extract the embedded image and compare the text inside it with the text laid over it on the page.",
+   "cases": []
+  },
+  {
+   "slug": "tab-rowrename",
+   "name": "Same table row under a different name",
+   "family": "Overlap between papers",
+   "familyKey": "overlap",
+   "recheck": "Open both PDFs; at {loc} compare the row of numbers in the two tables cell by cell and compare the row names.",
+   "cases": []
+  },
+  {
+   "slug": "tab-p4a",
+   "name": "Own-method row equals the earlier paper's own-method row",
+   "family": "Overlap between papers",
+   "familyKey": "overlap",
+   "recheck": "Open both PDFs; at {loc} compare the earlier paper's own-method row with the submission's own-method row cell by cell.",
+   "cases": [
+    {
+     "slug": "tace-rlsd",
+     "submission": "utAuISmDJh",
+     "no": "Case #008",
+     "title": "TACE and RLSD report the same six results for their own methods, though TACE's has an extra stage",
+     "href": "../../cases/tace-rlsd/"
+    }
+   ]
+  },
+  {
+   "slug": "tab-p4b",
+   "name": "Earlier paper's baseline row under a new name",
+   "family": "Overlap between papers",
+   "familyKey": "overlap",
+   "recheck": "Open both PDFs; at {loc} compare the earlier paper's baseline row with the submission's row cell by cell, and compare the row names.",
+   "cases": []
+  },
+  {
+   "slug": "tab-s1a",
+   "name": "Different rows with identical values",
+   "family": "Tables and numbers",
+   "familyKey": "tables",
+   "recheck": "Open the PDF at {loc} and compare the two named rows (or columns) cell by cell.",
+   "cases": []
+  },
+  {
+   "slug": "tab-s3",
+   "name": "Printed average is not the mean",
+   "family": "Tables and numbers",
+   "familyKey": "tables",
+   "recheck": "Open the PDF at {loc}; compute the arithmetic mean of the named row or column (for example python3 -c \"print(sum([x1, x2, x3]) / 3)\") and compare it with the printed average.",
+   "cases": []
+  },
+  {
+   "slug": "tab-s4",
+   "name": "Metrics that cannot hold together",
+   "family": "Tables and numbers",
+   "familyKey": "tables",
+   "recheck": "Open the PDF at {loc}; recompute the metric from the other metrics in the row (for example F1 = 2PR / (P + R)) and compare it with the printed value.",
+   "cases": []
+  },
+  {
+   "slug": "tab-s7",
+   "name": "Bold is not the best value",
+   "family": "Tables and numbers",
+   "familyKey": "tables",
+   "recheck": "Open the PDF at {loc}; for each column of the compared group find the best value and check which cell is in bold.",
+   "cases": []
+  },
+  {
+   "slug": "param-set",
+   "name": "Same unusual settings as the earlier paper",
+   "family": "Overlap between papers",
+   "familyKey": "overlap",
+   "recheck": "Open both PDFs; search both for the parameter names and values at {loc} and check whether the same group of settings appears in both.",
+   "cases": []
+  },
+  {
+   "slug": "param-const",
+   "name": "Same constants as the earlier paper",
+   "family": "Overlap between papers",
+   "familyKey": "overlap",
+   "recheck": "Open both PDFs; compare the named constants and their values at {loc}, and check whether the values are common defaults.",
+   "cases": []
+  },
+  {
+   "slug": "text-l2",
+   "name": "Unfilled number in results",
+   "family": "Placeholders and leftovers",
+   "familyKey": "placeholders",
+   "recheck": "Open the PDF at {loc} and read the result sentence or table cell for an unfilled number such as XX%.",
+   "cases": [
+    {
+     "slug": "sparse-wam",
+     "submission": "uWsUyMqt1u",
+     "no": "Case #011",
+     "title": "Sparse-WAM: speedup and latencies are XXX on pages 1 and 6; the PDF has no results table",
+     "href": "../../cases/sparse-wam/"
+    },
+    {
+     "slug": "fathom-autoresearch",
+     "submission": "VQp3jlEBrM",
+     "no": "Case #012",
+     "title": "Fathom-AutoResearch: Figure 2 plots 89.23% and 37.28%, Table 1 holds \"–\", abstract gain is \"+X.X\"",
+     "href": "../../cases/fathom-autoresearch/"
+    }
+   ]
+  },
+  {
+   "slug": "text-l3",
+   "name": "Placeholder shown as result",
+   "family": "Placeholders and leftovers",
+   "familyKey": "placeholders",
+   "recheck": "Open the PDF at {loc}; read where the numbers are called placeholder or illustrative, then read where the same numbers are used as results.",
+   "cases": [
+    {
+     "slug": "memorbit",
+     "submission": "LkD8rlDSUB",
+     "no": "Case #013",
+     "title": "MemOrbit: p. 8 calls Figure 3(a)'s ablation values illustrative; p. 7 states them as gains",
+     "href": "../../cases/memorbit/"
+    }
+   ]
+  },
+  {
+   "slug": "refs-r",
+   "name": "References not found in databases",
+   "family": "References and baselines",
+   "familyKey": "references",
+   "recheck": "Take the cited titles at {loc} and search each one in public bibliographic databases (for example arXiv, DBLP, Crossref or OpenAlex).",
+   "cases": []
+  },
+  {
+   "slug": "text-p",
+   "name": "Verbatim passages across submissions",
+   "family": "Overlap between papers",
+   "familyKey": "overlap",
+   "recheck": "Open both PDFs; search for the passage at {loc} in each and compare it word by word.",
+   "cases": []
+  },
+  {
+   "slug": "claim-novelty",
+   "name": "Novelty claim already in the earlier paper",
+   "family": "Overlap between papers",
+   "familyKey": "overlap",
+   "recheck": "Open both papers; compare the novelty claim at {loc} with the earlier paper's text and its first public date.",
+   "cases": []
+  },
+  {
+   "slug": "text-agentph",
+   "name": "Illustration wording in result statements",
+   "family": "Placeholders and leftovers",
+   "familyKey": "placeholders",
+   "recheck": "Open the PDF at {loc} and read the authors' own result statement for wording that says the content is a placeholder or an illustration.",
+   "cases": []
+  },
+  {
+   "slug": "hidden-ptexinfo",
+   "name": "Figure file info says placeholder",
+   "family": "File traces",
+   "familyKey": "traces",
+   "recheck": "Open the PDF in a PDF library or a text editor; read the embedded figure file name and document info of the figure at {loc}.",
+   "cases": []
+  },
+  {
+   "slug": "hidden-aitone",
+   "name": "Figure metadata says values are not measured",
+   "family": "File traces",
+   "familyKey": "traces",
+   "recheck": "Extract the embedded figure file at {loc} from the PDF; read its metadata fields (title, subject, description, author) and check whether they say the plotted values are simulated, illustrative or adjusted, while the paper presents the figure as a measured result.",
+   "cases": []
+  },
+  {
+   "slug": "meta-srcmatch",
+   "name": "Figure file metadata matches the earlier paper",
+   "family": "Overlap between papers",
+   "familyKey": "overlap",
+   "recheck": "Extract the embedded figure files at {loc} from both PDFs and compare author field, original file name and creation time.",
+   "cases": []
+  },
+  {
+   "slug": "num-internal",
+   "name": "Numbers in the text differ from the tables",
+   "family": "Tables and numbers",
+   "familyKey": "tables",
+   "recheck": "Open the PDF at {loc}; compare the number or comparison in the text, caption or figure with the table it describes.",
+   "cases": []
+  },
+  {
+   "slug": "ver-diff",
+   "name": "Versions differ in rows or figure names",
+   "family": "File traces",
+   "familyKey": "traces",
+   "recheck": "Open the two versions on OpenReview or arXiv and compare the table rows, figure file names and citations at {loc}.",
+   "cases": []
+  },
+  {
+   "slug": "text-verbatim",
+   "name": "Verbatim text",
+   "family": "Overlap between papers",
+   "familyKey": "overlap",
+   "recheck": "Open both PDFs; find the passage at {loc} and compare the two texts word by word.",
+   "cases": []
+  },
+  {
+   "slug": "idea-sameapproach",
+   "name": "Same method description",
+   "family": "Overlap between papers",
+   "familyKey": "overlap",
+   "recheck": "Open both PDFs; read the passages at {loc} side by side and check whether they describe the same specific method step by step.",
+   "cases": []
+  },
+  {
+   "slug": "text-paraphrase",
+   "name": "Same text in other words",
+   "family": "Overlap between papers",
+   "familyKey": "overlap",
+   "recheck": "Open both PDFs; read the passages at {loc} side by side and compare sentence structure and content.",
+   "cases": []
+  },
+  {
+   "slug": "setup-same",
+   "name": "Same experimental setup",
+   "family": "Overlap between papers",
+   "familyKey": "overlap",
+   "recheck": "Open both PDFs; compare the setup (data, settings, protocol) described at {loc}.",
+   "cases": []
+  },
+  {
+   "slug": "formula-same",
+   "name": "Same formula",
+   "family": "Overlap between papers",
+   "familyKey": "overlap",
+   "recheck": "Open both PDFs; compare the formula at {loc} symbol by symbol.",
+   "cases": []
+  },
+  {
+   "slug": "tabfig-text",
+   "name": "Same table or figure description",
+   "family": "Overlap between papers",
+   "familyKey": "overlap",
+   "recheck": "Open both PDFs; compare the table or figure and its description at {loc}.",
+   "cases": []
+  },
+  {
+   "slug": "meta-srcresid",
+   "name": "Earlier paper's name left in figure file data",
+   "family": "Overlap between papers",
+   "familyKey": "overlap",
+   "recheck": "Extract the embedded figure file at {loc} from the PDF and read its metadata (author, title, file name); check whether it names the earlier paper's author or method while the submission neither mentions nor cites that paper.",
+   "cases": []
+  },
+  {
+   "slug": "ref-empty",
+   "name": "Empty reference list",
+   "family": "References and baselines",
+   "familyKey": "references",
+   "recheck": "Open the PDF and go to the references heading at {loc}; check whether the list is empty or missing, or whether the paper's title is the conference's example title.",
+   "cases": []
+  },
+  {
+   "slug": "tab-meanmix",
+   "name": "Average column mixes weighting schemes",
+   "family": "Tables and numbers",
+   "familyKey": "tables",
+   "recheck": "Open the table at {loc}; for each row compute the plain mean of the component scores, then for the rows that do not match it, compute the sample-size-weighted mean and compare it with the printed average.",
+   "cases": []
+  },
+  {
+   "slug": "tab-meanfw",
+   "name": "Total column does not follow its stated formula",
+   "family": "Tables and numbers",
+   "familyKey": "tables",
+   "recheck": "Open the table at {loc}; apply the stated weights (for example 0.8 x Quality + 0.2 x Semantic) to the component columns of the row and compare the result with the printed total.",
+   "cases": [
+    {
+     "slug": "vae-color-alignment",
+     "submission": "5SlwaJln5M",
+     "no": "Case #020",
+     "title": "VAE color alignment: Figures 7(a) (own AE) and 11(a) (pretrained VQ-f4) are one image",
+     "href": "../../cases/vae-color-alignment/"
+    }
+   ]
+  },
+  {
+   "slug": "num-rownoise",
+   "name": "Row equals another row plus seeded random numbers",
+   "family": "Tables and numbers",
+   "familyKey": "tables",
+   "recheck": "Open the PDF at {loc}; subtract the named reference row from the named row cell by cell, and compare the differences with the named public random generator and seed, scaled and shifted by the stated constants.",
+   "cases": []
+  }
+ ],
+ "pairTags": {}
+}

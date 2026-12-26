@@ -1,0 +1,105 @@
+{
+  "_comment": "One row per case page listed in cases/index.html, in alphabetical order by submission title; objective facts only. Which papers belong here is not final. n = rows. Fields: slug, reviewedKind (copied | approach, judged from the evidence on the case page), title (of the submission), submission (OpenReview id), overlaps (count shown on the case page), summary (the case headline), source (the earlier paper) and sourceUrl, href (case page).",
+  "concerns": [
+    {
+      "slug": "agrass-spectra",
+      "reviewedKind": "approach",
+      "title": "AGraSS: Understanding and Shaping Gradient Spectra for EEG Learning",
+      "submission": "Fl9oHqLJjH",
+      "source": "Spectra: Rethinking Optimizers for LLMs Under Spectral Anisotropy",
+      "sourceUrl": "https://arxiv.org/abs/2602.11185v1",
+      "overlaps": 5,
+      "summary": "For the same head size, AGraSS changes a model's weights by the same rule as the earlier Spectra, plus one step",
+      "href": "cases/agrass-spectra/"
+    },
+    {
+      "slug": "camoworld-chexworld",
+      "reviewedKind": "copied",
+      "title": "CamoWorld: Towards Image World Modeling for Camouflaged Object Understanding",
+      "submission": "BsS6OGsjc6",
+      "source": "CheXWorld: Exploring Image World Modeling for Radiograph Representation Learning",
+      "sourceUrl": "https://arxiv.org/abs/2504.13820v1",
+      "overlaps": 12,
+      "summary": "CamoWorld and CheXWorld report the same six test scores to two decimals, on different images",
+      "href": "cases/camoworld-chexworld/"
+    },
+    {
+      "slug": "clinadapt-traj-evolve",
+      "reviewedKind": "copied",
+      "title": "ClinAdapt: Self-Adaptive Multi-Agent Learning for Longitudinal Clinical Event Modeling in Lung Cancer Early Detection",
+      "submission": "92ouXXqGMR",
+      "source": "Traj-Evolve: A Self-Evolving Multi-Agent System for Patient Trajectory Modeling in Lung Cancer Early Detection",
+      "sourceUrl": "https://arxiv.org/abs/2606.02812v1",
+      "overlaps": 11,
+      "summary": "ClinAdapt’s overview figure carries an earlier system’s name, Traj-Evolve; the paper has no results",
+      "href": "cases/clinadapt-traj-evolve/"
+    },
+    {
+      "slug": "cops-longcodezip",
+      "reviewedKind": "copied",
+      "title": "COPS: First-Principles Long-Context Code Compression via Constructing Context Optimal Preservation Sets",
+      "submission": "rotsQfIXgZ",
+      "source": "LongCodeZip: Compress Long Context for Code Language Models",
+      "sourceUrl": "https://arxiv.org/abs/2510.00446v1",
+      "overlaps": 8,
+      "summary": "COPS and LongCodeZip report the same three run times, although they list different CPUs",
+      "href": "cases/cops-longcodezip/"
+    },
+    {
+      "slug": "fvvsplat-streamsplat",
+      "reviewedKind": "copied",
+      "checked": true,
+      "title": "FVVSplat: Feed-Forward Streamable Free-Viewpoint Video Reconstruction from Uncalibrated Inputs",
+      "submission": "4oYY4myL6i",
+      "source": "StreamSplat: Towards Online Dynamic 3D Reconstruction from Uncalibrated Video Streams",
+      "sourceUrl": "https://arxiv.org/abs/2506.08862v2",
+      "overlaps": 6,
+      "summary": "FVVSplat's contribution list says \"We introduce StreamSplat\", the earlier paper's method name",
+      "href": "cases/fvvsplat-streamsplat/"
+    },
+    {
+      "slug": "grasafe-spf",
+      "reviewedKind": "approach",
+      "title": "GraSafe: Mitigating Gradient Conflicts for Preserving LLM Safety during Fine-tuning",
+      "submission": "NWepz4imFH",
+      "source": "Understanding and Preserving Safety in Fine-Tuned LLMs",
+      "sourceUrl": "https://arxiv.org/abs/2601.10141v1",
+      "overlaps": 11,
+      "summary": "GraSafe and SPF: an algorithm-box line that fits only SPF’s formula, and a similar overview figure",
+      "href": "cases/grasafe-spf/"
+    },
+    {
+      "slug": "graphage-19837",
+      "reviewedKind": "copied",
+      "title": "Learning Multi-Relational Graph Representations for DNA Methylation-Based Biological Age Estimation",
+      "submission": "lVrvhkPGBU",
+      "source": "GraphAge: Unleashing the power of Graph Neural Network to Decode Epigenetic Aging",
+      "sourceUrl": "https://arxiv.org/abs/2408.00984v1",
+      "overlaps": 5,
+      "summary": "RelAge-GNN and GraphAge: the same eight input features, explained with the same six references in the same order",
+      "href": "cases/graphage-19837/"
+    },
+    {
+      "slug": "repo-terminal-universe",
+      "reviewedKind": "copied",
+      "title": "REPO: Replay-Enabled Policy Optimization for Terminal Agents via Trajectory-Reconstructed Environments",
+      "submission": "8mMskG1Bhb",
+      "source": "Terminal-Universe: Turning Agent Trajectories into Scalable Terminal Environments",
+      "sourceUrl": "https://arxiv.org/abs/2609.04148v1",
+      "overlaps": 27,
+      "summary": "REPO’s pilot or provisional tables and 18 self-measured scores match Terminal-Universe’s",
+      "href": "cases/repo-terminal-universe/"
+    },
+    {
+      "slug": "tace-rlsd",
+      "reviewedKind": "copied",
+      "title": "TACE: Two-Stage Advantage and Credit Estimation for Multimodal Reinforcement Learning with Verifiable Rewards",
+      "submission": "utAuISmDJh",
+      "source": "Self-Distilled RLVR",
+      "sourceUrl": "https://arxiv.org/abs/2604.03128v2",
+      "overlaps": 12,
+      "summary": "TACE and RLSD report the same six results for their own methods, though TACE's has an extra stage",
+      "href": "cases/tace-rlsd/"
+    }
+  ]
+}

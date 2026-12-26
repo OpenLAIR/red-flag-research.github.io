@@ -1,0 +1,123 @@
+{
+  "_comment": "SAMPLE DATA ONLY: placeholder rows for the layout of the 'Flagged' list and the pair page. Not results, not real papers. Replace with board-index.json (same shape, no 'sample' key) when the data is ready. Row fields: pairId, submission (OpenReview forum id), number, title, authors (list, or null when not public), status, source (earlier paper title), sourceArxiv, sourceUrl, sourceAuthors, sourceFirstPublic, cites, longestRunWords, matchingPassages, identicalWords, ideaPoints, detail (path of the per-submission file under data/; passages [{id, kind, words, submission{page,section,quote}, source{page,section,quote}, truncated}], passagesShown, passagesTotal).",
+  "sample": true,
+  "generated": "sample",
+  "note": "Sample data: placeholder rows that show the layout. They are not results and do not describe real papers.",
+  "counts": {
+    "pairs": 5,
+    "submissions": 5
+  },
+  "pairs": [
+    {
+      "pairId": "sample-1",
+      "submission": null,
+      "number": null,
+      "title": "Sample submission 1",
+      "authors": [
+        "Sample Author 1A",
+        "Sample Author 1B"
+      ],
+      "status": "submitted",
+      "source": "Sample earlier paper 1",
+      "sourceArxiv": null,
+      "sourceUrl": null,
+      "sourceAuthors": [
+        "Sample Source Author 1"
+      ],
+      "sourceFirstPublic": "2000-01-01",
+      "cites": "unknown",
+      "longestRunWords": 41,
+      "matchingPassages": 6,
+      "identicalWords": 420,
+      "ideaPoints": 1,
+      "detail": "pairs-sample/sample-1.json"
+    },
+    {
+      "pairId": "sample-2",
+      "submission": null,
+      "number": null,
+      "title": "Sample submission 2",
+      "authors": [
+        "Sample Author 2A",
+        "Sample Author 2B"
+      ],
+      "status": "submitted",
+      "source": "Sample earlier paper 2",
+      "sourceArxiv": null,
+      "sourceUrl": null,
+      "sourceAuthors": [
+        "Sample Source Author 2"
+      ],
+      "sourceFirstPublic": "2000-01-01",
+      "cites": "unknown",
+      "longestRunWords": 18,
+      "matchingPassages": 2,
+      "identicalWords": 150,
+      "ideaPoints": 2,
+      "detail": null
+    },
+    {
+      "pairId": "sample-3",
+      "submission": null,
+      "number": null,
+      "title": "Sample submission 3",
+      "authors": null,
+      "status": "submitted",
+      "source": "Sample earlier paper 3",
+      "sourceArxiv": null,
+      "sourceUrl": null,
+      "sourceAuthors": [
+        "Sample Source Author 3"
+      ],
+      "sourceFirstPublic": "2000-01-01",
+      "cites": "unknown",
+      "longestRunWords": 27,
+      "matchingPassages": 4,
+      "identicalWords": 200,
+      "ideaPoints": 0,
+      "detail": null
+    },
+    {
+      "pairId": "sample-4",
+      "submission": null,
+      "number": null,
+      "title": "Sample submission 4",
+      "authors": null,
+      "status": "submitted",
+      "source": "Sample earlier paper 4",
+      "sourceArxiv": null,
+      "sourceUrl": null,
+      "sourceAuthors": [
+        "Sample Source Author 4"
+      ],
+      "sourceFirstPublic": "2000-01-01",
+      "cites": "unknown",
+      "longestRunWords": 9,
+      "matchingPassages": 1,
+      "identicalWords": 40,
+      "ideaPoints": 1,
+      "detail": null
+    },
+    {
+      "pairId": "sample-5",
+      "submission": null,
+      "number": null,
+      "title": "Sample submission 5",
+      "authors": null,
+      "status": "submitted",
+      "source": "Sample earlier paper 5",
+      "sourceArxiv": null,
+      "sourceUrl": null,
+      "sourceAuthors": [
+        "Sample Source Author 5"
+      ],
+      "sourceFirstPublic": "2000-01-01",
+      "cites": "unknown",
+      "longestRunWords": 63,
+      "matchingPassages": 9,
+      "identicalWords": 880,
+      "ideaPoints": 2,
+      "detail": null
+    }
+  ]
+}

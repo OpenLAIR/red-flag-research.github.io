@@ -1,0 +1,413 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pair · Red-flag Research</title>
+<link rel="canonical" href="https://red-flag-research.org/concerns/">
+<meta name="description" content="One ICLR 2027 submission next to an earlier paper: what is the same, quoted from both, and whether the submission cites the earlier paper.">
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/png" sizes="32x32" href="../icons/favicon-32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="../icons/favicon-48.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="concerns.css">
+<link rel="stylesheet" href="../cases/fp-cards.css">
+<link rel="stylesheet" href="pair.css">
+<script src="concerns.js"></script>
+</head>
+<body class="pvp">
+<a class="skip" href="#main">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="flagw" viewBox="0 0 32 32"><path d="M10 5v23" stroke="#fff4f2" stroke-width="2.6" stroke-linecap="round" fill="none"/><path fill="#fff4f2" d="M11 6.5c3.5-1.8 6.5 1.6 10 0s4.5-.8 4.5-.8v10.3s-1.4 1-4.5.8-6.5-2.4-10 0z"/></symbol>
+</svg>
+
+<header class="top">
+  <div class="wrap topbar">
+    <div class="lockup">
+      <a class="brand" href="../" aria-label="Red-flag Research home"><span class="tile"><svg class="mark wave" width="26" height="26" aria-hidden="true"><use href="#flagw"/></svg></span><span data-bind="productName">Red-flag Research</span></a>
+      <span class="sep" aria-hidden="true"></span>
+      <p class="by"><span>by</span> <a class="org" data-href="orgUrl" href="https://openlair.github.io/"><span class="otile"><img src="../icons/openlair-logo.png" width="24" height="24" alt=""></span><span>OpenLAIR</span></a><span aria-hidden="true">·</span><a class="org" data-href="authorUrl" href="https://leozz04.github.io/" target="_blank" rel="noopener"><span data-bind="author">Ziqian Zhang</span></a></p>
+    </div>
+    <nav class="nav" aria-label="Site"><a class="nv" href="../" aria-label="Back to the project page"><span aria-hidden="true">←</span><span class="long">Back to the project page</span><span class="short">Home</span></a><a class="nv" href="../feedback.html?page=concerns/pair.html">Feedback</a></nav>
+  </div>
+</header>
+
+<main class="wrap pv" id="main">
+  <a class="crumb" href="./" id="crumb">← Flagged</a>
+  <div id="view"><p class="state">Loading…</p></div>
+  <noscript><p class="nojs">This page needs JavaScript to load.</p></noscript>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div class="c-fine">
+        <a class="brand" href="../"><span class="tile sm"><svg class="mark" width="20" height="20" aria-hidden="true"><use href="#flagw"/></svg></span><span data-bind="productName">Red-flag Research</span></a>
+        <p class="fine">Submission metadata is public on OpenReview. This site does not host papers or the benchmark.</p>
+      </div>
+      <div>
+        <p class="fh">Project</p>
+        <ul>
+          <li><a href="../">Project page</a></li>
+          <li><a href="../cases/">Case pages</a></li>
+          <li><a href="./" aria-current="page">Flagged</a></li>
+          <li><a href="../feedback.html">Send feedback</a></li>
+          <li><a href="../privacy.html">Privacy policy</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="fh">A research project of</p>
+        <div class="credit"><a data-href="orgUrl" href="https://openlair.github.io/" tabindex="-1" aria-hidden="true"><span class="otile lg"><img src="../icons/openlair-logo.png" width="40" height="40" alt=""></span></a><span><a data-href="orgUrl" href="https://openlair.github.io/"><b>OpenLAIR</b></a><small>By <a data-href="authorUrl" href="https://leozz04.github.io/" target="_blank" rel="noopener" data-bind="author">Ziqian Zhang</a></small></span></div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+(async () => {
+  const $ = (id) => document.getElementById(id);
+  const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+  const ext = (a) => { a.target = '_blank'; a.rel = 'noopener'; return a; };
+  const NOTE = "This pair is an automated match from our screening; no person has read it, and we do not characterise it. The screening can also flag legitimate overlap, such as shared benchmark or dataset descriptions, evaluation prompts, standard definitions, or a submission's own earlier preprint. Pairs where the two papers share authors have not all been excluded: we can compare authors only where OpenReview shows them, and each pair page says whether it does. If you are an author of either paper and this pair should not be listed, use the claim form below.";
+  const CITES = { 'in text': 'Yes, in the text', 'reference list only': 'Only in the reference list', no: 'No', unknown: 'Could not check' };
+  const KIND = { 'identical text': 'Identical text', 'located passage': 'Matching passage', located: 'Matching passage', 'table or figure': 'Table or figure', formula: 'Formula', setup: 'Setup', 'same specific approach': 'Same specific approach', idea: 'Same specific approach', 'idea point': 'Same specific approach' };
+  const view = $('view');
+  // An unlisted pair: pair.html#k=<key>. Its data is data/u/<first 32 hex of SHA-256(key)>.bin, AES-256-GCM (tools/unlisted_page.py in the experiment repo). The key is in the
+  // part after # only, which the browser does not send to any server; the list, the index and the repository never hold it.
+  const KEY = /^#k=([A-Za-z0-9_-]{43})$/, K = (KEY.exec(location.hash) || [])[1];
+  if (K) addEventListener('hashchange', () => { if (KEY.test(location.hash)) location.reload(); else history.replaceState(null, '', '#k=' + K); });   // a jump inside the page must not lose the key
+  const openUnlisted = async () => {
+    const raw = Uint8Array.from(atob(K.replace(/-/g, '+').replace(/_/g, '/') + '='), (c) => c.charCodeAt(0));
+    const name = [...new Uint8Array(await crypto.subtle.digest('SHA-256', raw))].map((b) => b.toString(16).padStart(2, '0')).join('').slice(0, 32);
+    const res = await fetch('../data/u/' + name + '.bin', { cache: 'no-cache' }); if (!res.ok) throw new Error('HTTP ' + res.status);
+    const buf = await res.arrayBuffer(), key = await crypto.subtle.importKey('raw', raw, 'AES-GCM', false, ['decrypt']);
+    return JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({ name: 'AES-GCM', iv: buf.slice(0, 12) }, key, buf.slice(12))));
+  };
+  let U = null;
+  if (K) { try { U = await openUnlisted(); } catch (e) { view.textContent = ''; view.appendChild(el('p', 'state err', 'This page could not be opened. The link may be incomplete, or the page was removed.')); return; } }
+  const SUB = U ? 'Later paper' : 'Submission';
+  const id = U ? U.row.pairId : new URLSearchParams(location.search).get('id') || '';
+  let D;
+  try { D = U ? { cases: [], pairs: [{ ...RF.fromPair(U.row), venue: U.row.venue, labels: [] }], pairsPublic: true } : await RF.load(); } catch (e) { view.textContent = ''; view.appendChild(el('p', 'state err', 'Could not load the data (' + e.message + ').')); return; }
+  const r = [...D.cases, ...D.pairs].find((x) => x.id === id);
+  view.textContent = '';
+  if (!r) { view.appendChild(el('h1', null, 'Pair not found')); view.appendChild(el('p', 'lead', 'No pair has the id "' + id + '". It may have been removed from the list.')); return; }
+  const isSample = D.pairs.includes(r) && D.sample;
+  document.title = RF.plain(r.title) + ' · Red-flag Research';
+
+  const link = (text, href) => ext(Object.assign(el('a', null, text), { href }));
+  const box = (kind, title, rows) => {
+    const b = el('section', 'box paper'); b.appendChild(el('p', 'k', kind)); { const h = el('h2'); h.appendChild(RF.tex(title)); b.appendChild(h); }
+    const dl = el('dl'); rows.filter(([, v]) => v != null && v !== '' && !(Array.isArray(v) && !v.length)).forEach(([k, v]) => { dl.appendChild(el('dt', null, k)); const dd = el('dd'); if (v instanceof Node) dd.appendChild(v); else dd.textContent = Array.isArray(v) ? v.join(', ') : v; dl.appendChild(dd); });
+    b.appendChild(dl); return b;
+  };
+  // Discussion: the optional "discussion" of this pair in data/pairs/<submission>.json, shown like an issue timeline: statements and replies as comment boxes,
+  // events in between (listed, agreed, revised, status changed), oldest first. Both sides' words are posted as written; text is set with textContent
+  // (blank line = new paragraph), never as HTML. The page only shows; nothing is typed or sent here.
+  const ROLES = { earlier: 'I am an author of the earlier paper', submission: 'I am an author of the submission' };
+  let composer = null;
+  const SIDE = { submission: { who: 'Submission authors', role: 'Submission', icon: 'doc' }, source: { who: 'Authors of the earlier paper', role: 'Earlier paper', icon: 'paper' } };
+  const paras = (parent, cls, text) => String(text || '').split(/\n\s*\n/).filter((t) => t.trim()).forEach((t) => parent.appendChild(el('p', cls, t.trim())));
+  const discussion = (x) => {
+    if (!['open', 'corrected', 'resolved'].includes(x.state)) return null;
+    const sk = RF.statusKey(x.state), items = [];
+    if (x.listed) items.push({ date: x.listed, rank: 0, ev: ['flagged', 'Red-flag Research listed this pair'] });
+    if (x.opened) items.push({ date: x.opened, rank: 1, ev: ['discussion', 'Both sides agreed to a public discussion'] });
+    if (x.revised) items.push({ date: x.revised, rank: 1, ev: ['corrected', 'The submission was revised', true] });
+    (x.entries || []).filter((e) => SIDE[e.side]).forEach((e) => items.push({ date: e.date || '', rank: 2, e }));
+    if (x.state !== 'open') items.push({ date: x.closed || x.updated || '', rank: 3, ev: [sk, 'Status changed to ' + RF.STATUS[sk].label, false, sk] });
+    items.forEach((it, i) => { it.i = i; });
+    items.sort((a, b) => String(a.date).localeCompare(String(b.date)) || a.rank - b.rank || a.i - b.i);
+    const s = el('section', 'disc'); s.id = 'discussion'; s.appendChild(el('h2', null, 'Discussion'));
+    s.appendChild(el('p', 'dintro', 'Both sides agreed to this discussion. Statements are posted as written, after we checked that they come from the authors. We do not judge who is right.'));
+    if (x.note) { const n = el('div', 'dnote'); paras(n, null, x.note); s.appendChild(n); }
+    const tl = el('div', 'tl'); let n = 0;
+    items.forEach((it) => {
+      const row = el('div', 'tli');
+      if (it.ev) {
+        const [ic, text, , st] = it.ev, mark = st ? RF.dot(st) : el('span', 'evi'); if (!st) mark.appendChild(RF.icon(ic));
+        row.classList.add('evt'); row.appendChild(mark);
+        const p = el('p', null, text); if (it.date) { p.appendChild(document.createTextNode(' · ')); p.appendChild(el('time', null, it.date)); } row.appendChild(p);
+      } else {
+        const e = it.e, sd = SIDE[e.side], id = 'c' + (++n), reply = e.kind === 'reply';
+        row.classList.add('cm', 'side-' + e.side); row.id = id; row.appendChild(el('span', 'av')).appendChild(RF.icon(sd.icon));
+        const box = el('div', 'cbox'), hd = el('div', 'chd');
+        hd.appendChild(el('b', null, RF.signer(e, sd))); hd.appendChild(el('span', 'chip', sd.role)); hd.appendChild(el('span', 'what', reply ? 'replied' : 'posted a statement'));
+        const a = el('a', 'when', e.date || 'Link'); a.href = '#' + id; a.title = 'Link to this ' + (reply ? 'reply' : 'statement'); hd.appendChild(a);
+        const bd = el('div', 'cbd'); paras(bd, null, e.text); box.append(hd, bd); row.appendChild(box);
+      }
+      tl.appendChild(row);
+    });
+    // Where a comment box would be: statements are not typed here. They are sent to us, we check who sent them and post them as written.
+    if (x.state === 'open') {
+      const row = el('div', 'tli cm cmp'); row.appendChild(el('span', 'av')).appendChild(RF.icon('person'));
+      const box = el('div', 'cbox'), hd = el('div', 'chd'); hd.appendChild(el('b', null, 'Add a statement'));
+      const bd = el('div', 'cbd'); bd.appendChild(el('p', null, 'Authors of either paper can add a statement here. You do not type it on this page: send it to us from your institutional e-mail address, we check that it comes from the authors, and we post it here as written.'));
+      const acts = el('div', 'claims'); Object.entries(ROLES).forEach(([k, label]) => { const b = el('button', 'btn btn-ghost', label); b.type = 'button'; b.dataset.role = k; acts.appendChild(b); }); bd.appendChild(acts);
+      box.append(hd, bd); row.appendChild(box); tl.appendChild(row);
+      composer = acts;
+    }
+    s.appendChild(tl); return s;
+  };
+  if (isSample) view.appendChild(el('p', 'sample', D.sample));
+  // Title area: the status of the pair, large, at the top right (above the title on a phone); what it means in one line under it.
+  const stat = el('div', 'pstat');
+  const paintStat = (k) => { stat.textContent = ''; stat.dataset.state = k; stat.appendChild(RF.pill(k)); stat.appendChild(el('p', 'pdesc', (!r.single && RF.STATUS[k].pair) || RF.STATUS[k].text)); const kd = k === 'reviewed' && RF.KINDS[r.reviewedKind]; if (kd) { const p = el('p', 'pkind'); p.appendChild(el('b', null, kd.label)); p.appendChild(document.createTextNode(' ' + kd.text)); stat.appendChild(p); } };
+  paintStat(RF.statusOf(r));
+  { const hd = el('div', 'phead'), h = el('h1', 'rise'); h.appendChild(RF.tex(r.title)); hd.append(stat, h); view.appendChild(hd); }
+  if (r.casePage) { const d = el('div', 'topact'); const a = el('a', 'btn btn-primary', 'Read the case page'); a.href = '../' + r.casePage; d.appendChild(a); d.appendChild(el('p', 'hint', r.checked ? 'This page was made by program. For this pair an AI model also checked both PDFs: the case page adds figures, what is different and how the submission cites the earlier paper.' : 'This page was made by program. For this pair we also read both papers in full: the case page adds tables, figures, what is different and how the submission cites the earlier paper.')); view.appendChild(d); }
+  else if (!r.reported && !U) view.appendChild(el('p', 'hint', RF.pairHint(r)));
+  if (U) { $('crumb').hidden = true; view.appendChild(el('p', 'listnote', 'This page is not on our public list; it opens only with its full link. This pair is an automated match from our screening, and we do not characterise it. There may be an ordinary explanation.')); }
+  else if (D.pairsPublic) view.appendChild(el('p', 'listnote', r.closed ? 'This pair is closed. The discussion below stays public.' : r.reported ? NOTE.slice(NOTE.indexOf('Pairs where')) : (!r.checked && (r.casePage || r.reviewed)) ? NOTE.replace('is an automated match from our screening; no person has read it, and we do not characterise it', 'is from our screening and a person has read both papers; we do not characterise the overlap') : NOTE));
+  const papers = el('div', 'papers');
+  if (U) papers.appendChild(box('Later paper', r.title, [
+    ['DOI', link(U.row.doi, 'https://doi.org/' + U.row.doi)],
+    ['Published in', U.row.journal],
+    ['First public', U.row.firstPublic],
+    ['Cites the earlier paper', CITES[r.cites] || r.cites],
+    ['Text compared', U.row.textVersion],
+  ]));
+  else papers.appendChild(box('ICLR 2027 submission', r.title, [
+    ['OpenReview', r.subId ? link(r.subId, RF.orUrl(r.subId)) : ''],
+    ['Submission number', r.subNumber != null ? String(r.subNumber) : ''],
+    ['Submission status', r.status],
+    ['Cites the earlier paper', CITES[r.cites] || r.cites],
+    ['Text compared', 'Submission text as posted on OpenReview in October 2026'],
+    ['Authors', r.subAuthors.length ? r.subAuthors : 'Not public on OpenReview'],
+  ]));
+  papers.appendChild(box('Earlier paper', r.srcTitle, [
+    [U ? 'DOI' : 'arXiv', U ? link(U.row.sourceDoi, 'https://doi.org/' + U.row.sourceDoi) : r.srcArxiv ? link(r.srcArxiv, r.srcUrl || RF.arxivUrl(r.srcArxiv)) : (r.srcUrl ? link(r.srcUrl, r.srcUrl) : '')],
+    ['First public', r.srcFirstPublic],
+    ['Venue', RF.venueLabel(r).replace(/^Published: /, '')],
+    ['Version compared', r.srcVersion],
+    ['Authors', U ? '' : r.srcAuthors.length ? r.srcAuthors : 'Not listed here'],
+  ]));
+  { const tg = el('p', 'tags'); if (r.status) tg.appendChild(el('span', 'chip', 'Submission: ' + r.status)); if (CITES[r.cites]) tg.appendChild(el('span', 'chip', 'Cites the earlier paper: ' + CITES[r.cites].replace(/^Yes, in the text$/, 'yes, in the text').replace(/^No$/, 'no').replace(/^Only in the reference list$/, 'only in the reference list').replace(/^Could not check$/, 'could not check'))); if (tg.childNodes.length) view.appendChild(tg); if ((r.labels || []).length) { const mk = el('p', 'tags marks'); mk.appendChild(el('span', 'ml', 'Marks')); r.labels.forEach((l) => { const a = el('a', 'chip', l.name); a.href = './?mark=' + encodeURIComponent(l.name); mk.appendChild(a); }); view.appendChild(mk); const d = el('div', 'rc'); d.appendChild(el('p', null, 'Marks on this pair, and how to recompute each:')); const ul = el('ul'); r.labels.forEach((l) => { const li = el('li'); li.appendChild(el('b', null, l.name)); li.appendChild(document.createTextNode(' · ' + l.recheck)); ul.appendChild(li); }); d.appendChild(ul); view.appendChild(d); } }
+  view.appendChild(papers);
+  if (r.stats.length) {
+    const c = el('div', 'counts');
+    r.stats.forEach((s) => { const d = el('div'); d.appendChild(el('b', null, String(s.value))); d.appendChild(el('span', null, s.label)); c.appendChild(d); });
+    view.appendChild(c);
+  }
+  if (r.note) view.appendChild(el('p', 'lead', r.note));
+  // Passages: one file per submission, fetched when the page is opened. Quotes are set as text, never as HTML.
+  // A passage with page crops (p.img) shows the original PDF page region of each paper, with the matching words shaded; one without shows the quote.
+  if (U || r.detail) {
+    try {
+      const e = U ? U.detail : ((await RF.get('../data/' + r.detail)).pairs || []).find((x) => x.pairId === r.id);
+      // A person's read of both papers (optional, on the pair's detail row): what is the same, and what is different here.
+      if (e && e.read) {
+        const rs = el('section', 'evidence');
+        rs.appendChild(el('h2', null, 'What is the same, and what is different here'));
+        [['What is the same', e.read.same], ['Different here', e.read.different]].forEach(([h, items]) => {
+          rs.appendChild(el('h3', null, h)); const ul = el('ul', 'readlist');
+          items.forEach((x) => { const i = x.indexOf('. '), li = el('li'); if (i > 0 && i < 90) { li.appendChild(el('b', null, x.slice(0, i + 1))); li.appendChild(document.createTextNode(x.slice(i + 1))); } else li.appendChild(document.createTextNode(x)); ul.appendChild(li); });
+          rs.appendChild(ul);
+        });
+        view.appendChild(rs);
+      }
+      // a pair whose passages were all taken off (generic text) but whose evidence list still has entries shows that list alone
+      if (e && ((e.passages && e.passages.length) || (e.pack && e.pack.some((x) => x.sub)))) {
+        e.passages = e.passages || [];
+        const IMG = '../data/pairimg/' + encodeURIComponent(r.id) + '/';
+        const hasImg = e.passages.some((p) => p.img), s = el('section', 'evidence'), grouped = r.reviewed === true || !!r.casePage; s.appendChild(el('h2', null, 'What is the same'));
+        s.appendChild(el('p', 'hint', 'Showing the ' + (e.passagesShown ?? e.passages.length) + ' longest of ' + (e.passagesTotal ?? e.passages.length) + '.' + (hasImg ? ' Each passage is shown on the original page of both papers.' : '')));
+        const bar = el('div', 'bar'), bi = el('div', 'in'); bi.appendChild(el('span', null, SUB)); bi.appendChild(el('span', null, 'Earlier paper'));
+        const tg = el('label', 'toggle'); const cb = el('input'); cb.type = 'checkbox'; cb.id = 'shade'; cb.checked = true; tg.append(cb, document.createTextNode(' Mark what overlaps'));
+        bi.appendChild(tg); bar.appendChild(bi); s.appendChild(bar);
+        s.appendChild(el('p', 'key', hasImg ? 'Shaded: the identical words. Outlined: the place where another kind of match is.' + (e.passages.some((p) => p.img && [...(p.img.s || []), ...(p.img.e || [])].some((c) => c.cells)) ? ' In a table, shaded cells are the same numbers.' : '') + ' ' + (e.imgT === 'screened' ? 'Page images come from the PDFs: the submission as posted on OpenReview when we screened it, and the earlier paper from arXiv.' : 'Page images come from the PDFs as fetched on December 21, 2026: the submission from OpenReview (it can have been revised since the text we compared was captured, so page numbers are those of this PDF) and the earlier paper from arXiv.') : 'Shaded: the words that match.'));
+        const shot = (c, who, x, identical) => {
+          const a = el('a', 'shot'); a.href = IMG + c.f; a.target = '_blank'; a.rel = 'noopener'; a.setAttribute('aria-label', 'Open full size: ' + who + ', p. ' + c.pg);
+          const fr = el('span', 'frame'), im = el('img'); im.src = IMG + c.f; im.width = c.w; im.height = c.h; im.style.setProperty('--cw', c.w); im.loading = 'lazy'; im.decoding = 'async';
+          im.alt = who + ', p. ' + c.pg + ': ' + (x.quote || '').slice(0, 160); fr.appendChild(im);
+          // identical text: each matching line is shaded; the other kinds of match get one outline round the place
+          const sh = identical || c.cells, rs = sh ? c.r : [[Math.min(...c.r.map((q) => q[0])), Math.min(...c.r.map((q) => q[1])), 0, 0, Math.max(...c.r.map((q) => q[0] + q[2])), Math.max(...c.r.map((q) => q[1] + q[3]))]].map((q) => [q[0], q[1], q[4] - q[0], q[5] - q[1]]);
+          rs.forEach((q) => { const i = el('i', sh ? 'hl' : 'hl out'); i.style.cssText = 'left:' + q[0] + '%;top:' + q[1] + '%;width:' + q[2] + '%;height:' + q[3] + '%'; fr.appendChild(i); });
+          a.appendChild(fr); a.appendChild(el('span', 'zoom', 'Open full size')); return a;
+        };
+        // an appendix without its own heading keeps the last heading before it (Acknowledgments, Conclusion, References): show no name rather than that one
+        const BADSEC = /acknowledg|conclusion|^references|bibliograph/i;
+        const leaf = (who, cls, x, crops, identical) => {
+          const f = el('figure', 'leaf ' + cls), cap = el('figcaption');
+          const pages = crops ? [...new Set(crops.map((c) => c.pg))] : (x.page != null ? [x.page] : []);
+          cap.appendChild(el('b', null, who)); cap.appendChild(el('span', null, (pages.length ? 'p. ' + pages.join(', ') : '') + (x.section && !BADSEC.test(x.section) ? (pages.length ? ', ' : '') + x.section : '')));
+          f.appendChild(cap);
+          if (crops) {
+            crops.forEach((c) => f.appendChild(shot(c, who, x, identical)));
+            const dt = el('details'); dt.appendChild(el('summary', null, 'Show the text')); dt.appendChild(el('blockquote', null, x.quote || '')); f.appendChild(dt);
+          } else {
+            const q = el('blockquote'), tx = (x.quote || '').replace(/<\/?(?:t[dhr]|table|thead|tbody)[^>]*>/gi, ' ').replace(/[ \t]{2,}/g, ' ').trim(); if (identical) q.appendChild(el('mark', null, tx)); else q.textContent = tx; f.appendChild(q);
+          }
+          return f;
+        };
+        const arts = [];
+        e.passages.forEach((p, n) => {
+          const art = el('article', 'ev'); art.id = p.id; art.dataset.kind = p.kind; art.dataset.group = RF.groupOf(p); arts.push(art);
+          const h = el('div', 'ev-h'), t = el('h3'); t.appendChild(el('span', 'n', String(n + 1))); t.appendChild(document.createTextNode(KIND[p.kind] || p.kind)); h.appendChild(t);
+          if (p.words && p.kind === 'identical text') { const m = el('p', 'measure'); m.appendChild(el('b', null, p.words + ' words')); if (p.truncated) m.appendChild(document.createTextNode(' · first 160 shown')); h.appendChild(m); }
+          art.appendChild(h);
+          // one line on what is the same in a 'same specific approach' passage (what_same.py): above the two quotes
+          if (p.what) { const w = el('p', 'pwhat'); w.appendChild(el('b', null, 'What is the same: ')); w.appendChild(document.createTextNode(p.what)); art.appendChild(w); }
+          const g = el('div', 'leaves'), im = p.img || {}, same = p.kind === 'identical text';
+          g.append(leaf(SUB, 'sub', p.submission || {}, im.s, same), leaf('Earlier paper', 'ear', p.source || {}, im.e, same)); art.appendChild(g); if (!grouped) s.appendChild(art);
+        });
+        // A pair that a person has read (reviewed: true, or a case page) shows its passages in groups, as the case pages do: Text, Tables, Figures, Ideas, each with a small heading and its count,
+        // the submission and the earlier paper side by side. The others keep the type filter. A group comes from p.group (text | table | figure | idea) when the data says it, else from a
+        // "Table 3" / "Figure 2" heading of the passage, else from its kind (a table-or-figure passage with a number like 77.67 or 12% is a table, else a figure).
+        const LIMIT = 8;
+        if (grouped) {
+          const GROUPS = [['text', 'Text'], ['table', 'Tables'], ['figure', 'Figures'], ['idea', 'Ideas']];
+          const sec = [], nav = el('p', 'tags kinds');
+          GROUPS.forEach(([k, label]) => {
+            const as = arts.filter((a) => a.dataset.group === k); if (!as.length) return;
+            const g = el('section', 'eg'); g.id = 'g-' + k;
+            const gh = el('h3', 'egh'); gh.appendChild(document.createTextNode(label)); gh.appendChild(el('span', 'egn', String(as.length))); g.appendChild(gh);
+            as.forEach((a, i) => { a.querySelector('.ev-h .n').textContent = String(i + 1); g.appendChild(a); });
+            const more = el('button', 'btn btn-ghost more-btn'); more.type = 'button'; g.appendChild(more);
+            let limit = LIMIT;
+            const show = () => { as.forEach((a, i) => { a.hidden = i >= limit; }); const left = Math.max(0, as.length - limit); more.hidden = !left; more.textContent = 'Show the other ' + left + ' passage' + (left === 1 ? '' : 's'); };
+            more.addEventListener('click', () => { limit += 1000; show(); }); show();
+            s.appendChild(g); sec.push(k);
+            const a = el('a', 'chip', label + ' (' + as.length + ')'); a.href = '#g-' + k; nav.appendChild(a);
+          });
+          if (sec.length > 1) s.insertBefore(nav, bar);
+        } else {
+          // Type filter and a short first screen: the first 8 passages, the rest on request.
+          let kind = '', limit = LIMIT;
+          const more = el('button', 'btn btn-ghost more-btn'); more.type = 'button'; s.appendChild(more);
+          const kinds = [...new Set(e.passages.map((p) => p.kind))];
+          const chips = el('div', 'tags kinds');
+          const apply = () => {
+            let shown = 0, left = 0;
+            arts.forEach((a) => { const ok = !kind || a.dataset.kind === kind; if (ok && shown < limit) { a.hidden = false; shown++; } else { a.hidden = true; if (ok) left++; } });
+            more.hidden = !left; more.textContent = 'Show the other ' + left + ' passage' + (left === 1 ? '' : 's');
+            [...chips.children].forEach((b) => b.setAttribute('aria-pressed', String((b.dataset.kind || '') === kind)));
+          };
+          if (kinds.length > 1) {
+            [['', 'All (' + e.passages.length + ')'], ...kinds.map((k) => [k, (KIND[k] || k) + ' (' + e.passages.filter((p) => p.kind === k).length + ')'])].forEach(([k, label]) => { const b = el('button', 'chip', label); b.type = 'button'; b.dataset.kind = k; b.addEventListener('click', () => { kind = k; limit = LIMIT; apply(); }); chips.appendChild(b); });
+            s.insertBefore(chips, bar);
+          }
+          more.addEventListener('click', () => { limit += 1000; apply(); });
+          apply();
+        }
+        // The list of what corresponds, by type: every entry quotes both papers word for word (checked by program before it was put here); one line says where it came from.
+        if (e.pack && e.pack.some((x) => x.sub)) {
+          const pk = el('section', 'pack'); pk.appendChild(el('h2', null, 'What corresponds, by type'));
+          pk.appendChild(el('p', 'hint', 'Each entry puts a place in the ' + SUB.toLowerCase() + ' next to a place in the earlier paper. Quotes are taken from the extracted text of both papers, so layout and the way formulas are written can differ from the PDF.'));
+          const TYPES = [['method', 'Method chain'], ['formula', 'Formulas and algorithms'], ['constants', 'Constants and settings'], ['experiment', 'Experiments and analysis'], ['results', 'Results'], ['figure', 'Figures'], ['problem', 'Problem setting and evaluation sets'], ['claims', 'Contribution statements'], ['citation', 'Citation']];
+          TYPES.forEach(([k, label]) => {
+            const xs = e.pack.filter((x) => x.type === k); if (!xs.length) return;
+            const g = el('section', 'eg'); const gh = el('h3', 'egh'); gh.appendChild(document.createTextNode(label)); if (k !== 'citation') gh.appendChild(el('span', 'egn', String(xs.length))); g.appendChild(gh);
+            xs.forEach((x) => {
+              const art = el('article', 'ev');
+              if (k === 'citation') { art.appendChild(el('p', 'lead', x.note)); g.appendChild(art); return; }
+              if (x.what) art.appendChild(el('p', 'pk-what', x.what));
+              // an entry found by comparing pictures can come without a quote: then each side is the page crop of the picture
+              const side = (who, cls, y) => {
+                if (!y.img) return leaf(who, cls, y, null, false);
+                const f = el('figure', 'leaf ' + cls), cap = el('figcaption'), pg = y.page != null ? 'p. ' + y.page : '';
+                cap.appendChild(el('b', null, who)); cap.appendChild(el('span', null, pg + (y.section ? (pg ? ', ' : '') + y.section : ''))); f.appendChild(cap);
+                const a = el('a', 'shot'); a.href = IMG + y.img.f; a.target = '_blank'; a.rel = 'noopener'; a.setAttribute('aria-label', 'Open full size: ' + who + (pg ? ', ' + pg : ''));
+                const fr = el('span', 'frame'), im = el('img'); im.src = IMG + y.img.f; im.width = y.img.w; im.height = y.img.h; im.loading = 'lazy'; im.decoding = 'async'; im.alt = who + (pg ? ', ' + pg : '') + (y.section ? ', ' + y.section : '');
+                fr.appendChild(im); a.appendChild(fr); a.appendChild(el('span', 'zoom', 'Open full size')); f.appendChild(a); return f;
+              };
+              const lv = el('div', 'leaves'); lv.append(side(SUB, 'sub', x.sub || {}), side('Earlier paper', 'ear', x.src || {})); art.appendChild(lv);
+              art.appendChild(el('p', 'pk-from', 'Listed by: ' + (x.from || []).join(', ')));
+              g.appendChild(art);
+            });
+            pk.appendChild(g);
+          });
+          view.appendChild(pk);
+        }
+        // Where the overlaps are: the page map of the case pages, drawn by program from the passages' pages (see RF.pageMap). A page bar or a line jumps to its evidence card.
+        const pm = e.passages.length ? RF.pageMap(e.passages, r.pages) : null;
+        if (pm) {
+          const NS = 'http://www.w3.org/2000/svg', sv = (t, a) => { const x = document.createElementNS(NS, t); Object.entries(a).forEach(([k, v]) => x.setAttribute(k, v)); return x; };
+          const mp = el('section', 'map'); mp.appendChild(el('h2', null, 'Where the overlaps are'));
+          const fg = el('figure', 'pagemap');
+          const lab = (who, n, known) => { const p = el('p', 'lab'); p.appendChild(el('b', null, who)); p.appendChild(el('span', null, (known ? '' : 'at least ') + n + ' pages')); return p; };
+          fg.appendChild(lab(SUB, pm.ns, pm.known.s));
+          const svg = sv('svg', { class: 'threads', viewBox: '0 0 1000 300', preserveAspectRatio: 'none', 'aria-hidden': 'true' });
+          [['s', pm.ns, 0], ['e', pm.ne, 244]].forEach(([k, n, y]) => { for (let i = 1; i <= n; i++) { const hitId = pm.hit[k].has(i) ? pm.first[k].get(i) : null; const b = sv('rect', { class: 'pg' + (hitId ? ' hit' : ''), x: ((i - 1) * pm.step).toFixed(1), y, width: pm.w.toFixed(1), height: 56, rx: 0 }); if (hitId) b.dataset.t = hitId; svg.appendChild(b); } });
+          pm.lines.forEach((l) => {
+            const d = 'M' + l.xs.toFixed(1) + ' 56C' + l.xs.toFixed(1) + ' 150 ' + l.xe.toFixed(1) + ' 150 ' + l.xe.toFixed(1) + ' 244';
+            const a = sv('a', { href: '#' + l.id, tabindex: -1, 'data-e': l.id, 'data-t': l.id }); a.appendChild(sv('path', { class: 'hitarea', d })); a.appendChild(sv('path', { class: 'th', d })); svg.appendChild(a);
+          });
+          fg.appendChild(svg); fg.appendChild(lab('Earlier paper', pm.ne, pm.known.e));
+          fg.appendChild(el('figcaption', null, 'Each bar is one page. Light bars have an overlap on them, dark bars do not. Each line joins the two places of one overlap. Click a line or a light bar to see it.'));
+          for (const type of ['pointerover', 'focusin']) svg.addEventListener(type, (ev) => { const id = ev.target.closest && ev.target.closest('[data-e]'); svg.querySelectorAll('[data-e]').forEach((x) => x.classList.toggle('on', x === id)); });
+          svg.addEventListener('pointerleave', () => svg.querySelectorAll('.on').forEach((x) => x.classList.remove('on')));
+          svg.addEventListener('click', (ev) => {
+            const t = ev.target.closest && ev.target.closest('[data-t]'); if (!t) return; ev.preventDefault();
+            const art = document.getElementById(t.dataset.t); if (!art) return;
+            // the card may sit behind "Show the other N passages" or another type filter
+            if (art.hidden) { const mb = art.closest('.eg') ? art.closest('.eg').querySelector('.more-btn') : s.querySelector('.more-btn'); if (mb && !mb.hidden) mb.click(); }
+            if (art.hidden) { const all = s.querySelector('.kinds .chip[data-kind=""]'); if (all) all.click(); const mb = s.querySelector('.more-btn'); if (art.hidden && mb && !mb.hidden) mb.click(); }
+            art.scrollIntoView({ behavior: 'smooth', block: 'start' }); if (!U) history.replaceState(null, '', '#' + art.id);
+          });
+          mp.appendChild(fg); view.appendChild(mp);
+        }
+        if (e.passages.length) view.appendChild(s);
+      }
+      const dz = e && e.discussion && discussion(e.discussion); if (dz) { view.appendChild(dz); paintStat(RF.statusKey(e.discussion.state, !!r.casePage || r.reviewed === true)); if (/^#c\d+$/.test(location.hash)) document.getElementById(location.hash.slice(1))?.scrollIntoView(); }
+    } catch (err) { /* the comparison above stands without the passages */ }
+  }
+
+  // Claim form: opens the visitor's own mail app, like feedback.html. Nothing is sent from this page.
+  // The two buttons: under the last statement of an open discussion (composer), else here; a closed discussion has none.
+  const claims = el('div', 'claims'); claims.hidden = r.closed || !!composer || !!U;
+  Object.entries(ROLES).forEach(([k, label]) => { const b = el('button', 'btn btn-ghost', label); b.type = 'button'; b.dataset.role = k; claims.appendChild(b); });
+  view.appendChild(claims);
+  const form = el('form', 'claimform'); form.id = 'claim'; form.hidden = true; form.noValidate = true;
+  form.innerHTML = `<h2>Authorship claim</h2>
+    <p>This opens an e-mail to <span class="mail"></span> with the subject <b>Authorship claim: <span class="pid"></span></b>. Send it from your institutional e-mail address (for example a .edu address) so that we can verify it. We remove the pair from the list once we have verified that the overlap is not improper reuse, or that both papers are by the same authors. Nothing is sent from this page.</p>
+    <div class="fld"><label for="c-role">Your role</label><select id="c-role"><option value="earlier">${ROLES.earlier}</option><option value="submission">${ROLES.submission}</option></select></div>
+    <div class="fld"><label for="c-name">Name</label><input id="c-name" type="text" autocomplete="name"><p class="errmsg" id="e-name" hidden>Please enter your name.</p></div>
+    <div class="fld"><label for="c-paper">Paper</label><input id="c-paper" type="text" readonly></div>
+    <div class="fld"><label for="c-mail">Institutional e-mail</label><input id="c-mail" type="email" autocomplete="email"><p class="errmsg" id="e-mail" hidden>Please enter an e-mail address.</p><p class="hint" id="h-mail">Use the address you will send the e-mail from.</p></div>
+    <div class="fld"><label for="c-stmt">Statement</label><select id="c-stmt"><option>Both papers are ours</option><option>The two papers share authors</option><option>We agreed to this reuse</option><option value="other">Other (write it below)</option></select></div>
+    <div class="fld"><label for="c-line">One line of detail<span class="req">optional unless Other</span></label><input id="c-line" type="text" maxlength="200"><p class="errmsg" id="e-line" hidden>Please write the statement in one line.</p></div>
+    <div class="actions"><button class="btn btn-primary" type="submit">Open e-mail</button><button class="btn btn-ghost" type="button" id="c-copy">Copy message</button><span class="status" id="c-status" role="status"></span></div>
+    <div class="preview" id="c-prev" aria-live="polite"></div>`;
+  view.appendChild(form);
+  const f = (s) => form.querySelector(s);
+  f('.pid').textContent = r.id;
+  f('.mail').textContent = D.email;
+  const FREE = /@(gmail|googlemail|outlook|hotmail|live|yahoo|icloud|qq|163|126|proton|protonmail)\./i;
+  function paperFor() { const sub = f('#c-role').value === 'submission'; return sub ? { title: r.title, ident: r.subId ? 'OpenReview ' + r.subId : '' } : { title: r.srcTitle, ident: r.srcArxiv ? 'arXiv ' + r.srcArxiv : '' }; }
+  function syncPaper() { f('#c-paper').value = paperFor().title; }
+  f('#c-role').addEventListener('change', syncPaper);
+  if (composer) composer.addEventListener('click', (e) => { const b = e.target.closest('button[data-role]'); if (!b) return; location.href = 'mailto:' + D.email + '?subject=' + encodeURIComponent('Statement: ' + r.id) + '&body=' + encodeURIComponent('Pair: ' + r.id + '\n' + ROLES[b.dataset.role] + '.\nName (not shown for the submission side): \n\nStatement (up to 500 words, about the two papers only):\n\n'); });
+  [claims].filter(Boolean).forEach((c) => c.addEventListener('click', (e) => { const b = e.target.closest('button[data-role]'); if (!b) return; f('#c-role').value = b.dataset.role; syncPaper(); form.hidden = false; f('#c-name').focus(); form.scrollIntoView({ block: 'nearest' }); }));
+  f('#c-mail').addEventListener('input', () => { f('#h-mail').textContent = FREE.test(f('#c-mail').value) ? 'This looks like a personal address. We can verify a claim only from an institutional address.' : 'Use the address you will send the e-mail from.'; });
+  function compose() {
+    const p = paperFor(), role = ROLES[f('#c-role').value], stmt = f('#c-stmt').value === 'other' ? '' : f('#c-stmt').value;
+    const body = ['Authorship claim', '', 'Pair: ' + r.id, 'Role: ' + role, 'Name: ' + f('#c-name').value.trim(), 'Institutional e-mail: ' + f('#c-mail').value.trim(),
+      'Paper: ' + p.title, 'Paper identifier: ' + p.ident, 'Statement: ' + stmt, 'Detail: ' + f('#c-line').value.trim(), '',
+      'Submission: ' + r.title + (r.subId ? ' (OpenReview ' + r.subId + ')' : ''), 'Earlier paper: ' + r.srcTitle + (r.srcArxiv ? ' (arXiv ' + r.srcArxiv + ')' : ''), '',
+      'Sent with the Red-flag Research claim form. Please send this from your institutional (for example .edu) e-mail address so that it can be verified.'].join('\n');
+    return { subject: 'Authorship claim: ' + r.id, body };
+  }
+  function valid() {
+    const checks = [['name', f('#c-name').value.trim().length > 1, '#c-name'], ['mail', /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(f('#c-mail').value.trim()), '#c-mail'], ['line', f('#c-stmt').value !== 'other' || f('#c-line').value.trim().length > 4, '#c-line']];
+    let first = null;
+    checks.forEach(([k, ok, sel]) => { f('#e-' + k).hidden = ok; f(sel).setAttribute('aria-invalid', String(!ok)); if (!ok && !first) first = sel; });
+    if (first) f(first).focus();
+    return !first;
+  }
+  const show = (m) => { const { subject, body } = compose(); f('#c-prev').textContent = 'To: ' + D.email + '\nSubject: ' + subject + '\n\n' + body; f('#c-prev').classList.add('show'); return { subject, body }; };
+  form.addEventListener('submit', (e) => { e.preventDefault(); if (!valid()) return; const { subject, body } = show(); f('#c-status').textContent = 'Opening your e-mail app…'; location.href = 'mailto:' + D.email + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body); });
+  f('#c-copy').addEventListener('click', async () => { if (!valid()) return; const { subject, body } = show(); try { await navigator.clipboard.writeText('To: ' + D.email + '\nSubject: ' + subject + '\n\n' + body); f('#c-status').textContent = 'Copied. Paste it into an e-mail to ' + D.email + '.'; } catch { f('#c-status').textContent = 'Select the message below and copy it.'; } });
+  // concerns/pair.html?id=<id>#claim (the "Authorship claim" link on a list row) opens the form at once; the role can be changed in the form.
+  if (location.hash === '#claim' && !r.closed) { f('#c-role').value = 'earlier'; syncPaper(); form.hidden = false; f('#c-name').focus(); form.scrollIntoView({ block: 'nearest' }); }
+  // Back to the list with the same search.
+  if (U) { const c = document.querySelector('.c-fine .fine'); if (c) c.textContent = 'This site does not host papers. To correct something here, reply to our e-mail.'; }
+  const back = sessionStorage.getItem('concernsBack'); if (back) $('crumb').href = back;
+})();
+</script>
+<!-- Cloudflare Web Analytics, not on an unlisted pair (its key is in the address) --><script>if (!location.hash.startsWith('#k=')) { const s = document.createElement('script'); s.type = 'module'; s.src = 'https://static.cloudflareinsights.com/beacon.min.js'; s.dataset.cfBeacon = '{"token": "fe75552b59814ce9bebdbb30fa772231"}'; document.body.appendChild(s); }</script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
